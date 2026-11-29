@@ -28,3 +28,13 @@ Site: https://projetoindustrial.github.io/eventos-industriais/
 `modo`: online, presencial ou hibrido. `selo`: gratuito, inscricao, seletivo, restrito, pago ou verificar. Eventos passados somem da Agenda sozinhos.
 
 Nomes e links pertencem às instituições citadas. Confirme data, horário e vagas na página oficial.
+
+<!-- relacionados:inicio -->
+## Relacionados
+
+- [IndústriaEDU](https://projetoindustrial.github.io/industriaedu/): trilhas, perfis CNCT e empresas
+- [Painel de Vagas](https://projetoindustrial.github.io/vagas/): vagas e canais de candidatura do setor
+- [Catálogo de cursos gratuitos](https://projetoindustrial.github.io/catalogo-cursos-gratuitos/): 13 mil cursos em 62 trilhas
+
+Índice geral: [Projeto Industrial](https://projetoindustrial.github.io/)
+<!-- relacionados:fim -->

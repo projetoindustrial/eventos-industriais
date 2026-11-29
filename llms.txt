@@ -12,3 +12,13 @@ A agenda com datas (`eventos.json`) é preenchida por rodadas de coleta e pode e
 ## Projeto Industrial
 - [Portal](https://projetoindustrial.github.io/): início do ecossistema
 - [Sitemap](https://projetoindustrial.github.io/eventos-industriais/sitemap.xml)
+
+<!-- relacionados:inicio -->
+## Relacionados
+
+- [IndústriaEDU](https://projetoindustrial.github.io/industriaedu/): trilhas, perfis CNCT e empresas
+- [Painel de Vagas](https://projetoindustrial.github.io/vagas/): vagas e canais de candidatura do setor
+- [Catálogo de cursos gratuitos](https://projetoindustrial.github.io/catalogo-cursos-gratuitos/): 13 mil cursos em 62 trilhas
+
+Índice geral: [Projeto Industrial](https://projetoindustrial.github.io/)
+<!-- relacionados:fim -->
