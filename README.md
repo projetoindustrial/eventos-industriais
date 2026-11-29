@@ -33,8 +33,9 @@ Nomes e links pertencem às instituições citadas. Confirme data, horário e va
 ## Relacionados
 
 - [IndústriaEDU](https://projetoindustrial.github.io/industriaedu/): trilhas, perfis CNCT e empresas
-- [Painel de Vagas](https://projetoindustrial.github.io/vagas/): vagas e canais de candidatura do setor
 - [Catálogo de cursos gratuitos](https://projetoindustrial.github.io/catalogo-cursos-gratuitos/): 13 mil cursos em 62 trilhas
+- [Portal Rede Federal](https://projetoindustrial.github.io/portal-rede-federal/): cursos e instituições da Rede Federal EPCT
+- [Painel de Vagas](https://projetoindustrial.github.io/vagas/): vagas e canais de candidatura do setor
 
 Índice geral: [Projeto Industrial](https://projetoindustrial.github.io/)
 <!-- relacionados:fim -->
