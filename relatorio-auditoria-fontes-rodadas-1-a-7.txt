@@ -658,3 +658,246 @@ RESUMO EXECUTIVO DO CICLO 11–13
 - Páginas individuais confirmadas: ABIMO NR-1 e tribologia; ABB módulo IRC5; Orkan TIA Portal; IQA APQP e IATF; DIVERSIBRAM; Tailings Brazil; BRAMINVEST; SIC 2027; ABRAPCH.
 - Agendas/catálogos que exigem cuidado: ABENDI exames, ABIFA Capacita, ABRACO catálogo, IQA calendário, Kalatec, IBRAM agenda e calendários agregadores.
 - Nenhum registro de fontes.json ou eventos.json foi alterado. Somente este relatório TXT foi atualizado.
+
+
+============================================================
+CICLO DE SPRINTS 14 A 16 — EXECUTADOS EM LOTE
+Data de referência: 30/11/2026
+============================================================
+Três Sprints adicionais foram executados no mesmo ciclo. A pesquisa priorizou atividades de dezembro/2026 a junho/2027 e páginas oficiais individuais. Quando a fonte é agenda ou catálogo, isso fica explicitamente marcado.
+
+------------------------------------------------------------
+SPRINT 14 — QUÍMICA, PETROQUÍMICA, PETRÓLEO, GÁS E OFFSHORE
+------------------------------------------------------------
+Fontes pesquisadas: IBP, ONIP, ABIQUIM, FPSO Network / IQPC, Editora Brasil Energia.
+
+1) ABIQUIM — Formação de Auditor Interno do SASSMAQ Rodoviário – 4ª edição 2026
+27–29/01/2027, online, 08h30–17h. Investimento: R$ 1.430 para associadas e R$ 2.140 para não associadas. Inscrições até 18/01/2027; a página informa pré-inscrição e cobrança posterior. Página do curso no catálogo da Academia ABIQUIM (não permalink individual):
+https://abiquim.org.br/academia/cursos/
+A página apresenta detalhes completos da turma, preço e prazo, mas permanece uma página de catálogo/oferta.
+
+2) IBP — 28º Encontro de Asfalto: Desempenho em Foco – Cenário Internacional
+09/12/2026, formato híbrido. Consta na agenda oficial do IBP. Não foi recuperada nesta busca página individual de inscrição; usar somente como referência de agenda até obter landing page própria:
+https://www.ibp.org.br/eventos/agenda/
+https://www.ibp.org.br/eventos/
+
+3) IBP — 22º Seminário de Gás Natural
+12–13/05/2027, presencial, Hotel Fairmont, Copacabana, Rio de Janeiro/RJ. Evento bienal do IBP, com foco na cadeia de valor do gás natural. A programação completa e a abertura das inscrições ainda serão divulgadas; a página individual já está ativa:
+https://seminariodegasnatural.ibp.org.br/
+Preço: não divulgado. A página informa que não haverá venda de ingresso no local e que o certificado será disponibilizado aos participantes.
+
+4) IBP — Rio Pipeline & Logistics 2027
+14–16/09/2027, conferência e exposição. Consta na agenda institucional, mas não foi recuperada página individual de 2027 nesta rodada:
+https://www.ibp.org.br/eventos/agenda/
+Status: agenda institucional; landing page individual pendente.
+
+5) IBP — OTC Brasil 2027
+26–28/10/2027, conferência e exposição. Consta na agenda institucional. Página individual/inscrição 2027 não localizada:
+https://www.ibp.org.br/eventos/agenda/
+Status: agenda institucional; confirmar datas e página oficial do organizador antes de cadastrar.
+
+6) ONIP — Radar de eventos de petróleo e gás
+A agenda da ONIP lista FPSO Brazil Congress 2027 (23–26/02/2027, Rio de Janeiro/RJ), Vitória PetroShow 2027 (07–09/04/2027, Vitória/ES), Seminário de Gás Natural/IBP (12–13/05/2027, Rio de Janeiro/RJ) e FPSO Expo Brasil 2027 (18–20/05/2027, ExpoRio Cidade Nova, Rio de Janeiro/RJ). A ONIP atua como agenda/curadoria, não necessariamente organizadora:
+https://www.onip.org.br/agenda-oleo-e-gas/
+
+7) FPSO Brazil Congress 2027
+23–26/02/2027, Rio de Janeiro/RJ. Página individual do organizador FPSO Network/IQPC, com agenda 2027, palestrantes e chamadas para compra de passe:
+https://www.fpsonetwork.com/events-fpsobrazilcongress
+Preço: página apresenta venda de passes, mas valor não ficou exposto no conteúdo consultado. A agenda ONIP indica a data como 23–26/02; a página do organizador confirma os quatro dias.
+
+8) Editora Brasil Energia — agenda setorial complementar
+A agenda lista, entre outros, Workshop on SMRs and MMRs (26–27/01/2027, Rio de Janeiro), IBEM – International Meeting on Brazil's Energy Markets (24–26/02/2027, Salvador) e SPT Brazil – Subsea Pipeline Technology Congress (06–07/04/2027, Rio de Janeiro). Fonte secundária de descoberta, não página de inscrição:
+https://www.editorabrasilenergia.com/eventos
+Não cadastrar eventos dessa agenda sem validação individual no site de cada organizador.
+
+------------------------------------------------------------
+SPRINT 15 — ALIMENTOS, BEBIDAS, EMBALAGENS, PAPEL E CELULOSE
+------------------------------------------------------------
+Fontes pesquisadas: ABRE, ITAL/CETEA, ABAS/OneCan, Latampaper Brasil.
+
+1) ABRE — Pós-COP31: o que muda para a indústria de embalagens?
+01/12/2026. Consta na agenda de eventos da ABRE. A agenda apresenta o título e a data, mas não foi recuperada página individual detalhada/inscrição nesta rodada:
+https://www.abre.org.br/eventos-abre/
+Status: agenda geral; link individual pendente.
+
+2) ABRE — ABRE Innovation Day: Embalagens Farmacêuticas: Segurança, Tecnologia e Inovação
+18/02/2027. Consta na agenda oficial da ABRE, mas a página individual não foi recuperada:
+https://www.abre.org.br/eventos-abre/
+Status: agenda geral; link individual pendente.
+
+3) ABRE — PPWR: Impactos, Requisitos e Estratégias para Adequação das Embalagens ao Mercado Europeu
+25–26/02/2027, curso online, 9h–12h, 6h. Página de agenda de cursos com botão “Saiba mais”; link individual não foi exposto no resultado consultado:
+https://www.abre.org.br/agenda-de-cursos/
+Status: ficha detalhada na agenda; página individual ainda pendente.
+
+4) ABRE — Fundamentos e Desenvolvimento de Embalagens
+10–12/03/2027, 9h–12h, 9h de carga horária. Agenda de cursos:
+https://www.abre.org.br/agenda-de-cursos/
+Link individual: não recuperado.
+
+5) ABRE — Redução de Custos em Embalagens: Técnicas, Desafios e Soluções
+24–25/03/2027, 9h–12h, 6h. Agenda:
+https://www.abre.org.br/agenda-de-cursos/
+Link individual: não recuperado.
+
+6) ABRE — Design Estrutural de Embalagens para Reciclagem
+07–08/04/2027, 9h–12h, 6h. Agenda:
+https://www.abre.org.br/agenda-de-cursos/
+Link individual: não recuperado.
+
+7) ABRE — Regulamentação e Rotulagem de Embalagem para Alimentos
+06–07/05/2027, 9h–12h, 6h. Agenda:
+https://www.abre.org.br/agenda-de-cursos/
+Link individual: não recuperado.
+
+8) ABRE — Especificações de Materiais de Embalagens
+19, 20 e 31/05/2027, 9h–12h, 9h. Agenda:
+https://www.abre.org.br/agenda-de-cursos/
+Link individual: não recuperado.
+
+9) ABRE — BPF: Boas Práticas de Fabricação para Alimentos
+02–04/06/2027, 9h–12h, 9h. Agenda:
+https://www.abre.org.br/agenda-de-cursos/
+Link individual: não recuperado.
+
+10) ABRE — Embalagens Farmacêuticas: Desenvolvimento, Especificações, Controle de Qualidade e Requisitos Regulatórios
+29–30/06/2027, 9h–12h, 6h. Agenda:
+https://www.abre.org.br/agenda-de-cursos/
+Link individual: não recuperado.
+
+11) ABRE — Eventos adicionais no 1º trimestre de 2027
+Pós NRF 2027 (02/02); webinar Lideranças Femininas e Perspectivas Regionais (09/03); Estudo ABRE Macroeconômico da Indústria de Embalagens (24/03); webinar IA aplicada à inteligência de mercado (30/03). Todos constam na agenda institucional:
+https://www.abre.org.br/eventos-abre/
+Não tratar a agenda como landing page individual.
+
+12) ITAL/CETEA — Regulamentos da Anvisa sobre embalagens e materiais plásticos destinados ao contato com alimentos
+10–11/03/2027, 16h, 08h–17h, preço estimado R$ 2.800. Voltado a fabricantes de embalagens, insumos e indústria de alimentos/bebidas. A página oficial do CETEA descreve programa, público e objetivo; há botão “Saiba mais”, mas permalink individual não foi recuperado:
+https://www.ital.sp.gov.br/cetea/eventos
+
+13) ITAL — Conferência Internacional sobre Reciclagem de Embalagens
+04–06/05/2027, 08h30–17h30, 16h, valor estimado R$ 2.000. Conteúdo sobre reciclagem mecânica e química, materiais complexos, equipamentos e requisitos regulatórios. Página de agenda oficial:
+https://www.ital.sp.gov.br/cetea/eventos
+Link individual: não recuperado.
+
+14) ITAL — Curso Avaliação da Qualidade Tecnológica da Farinha de Trigo
+05–06/05/2027, 08h30–17h30, 16h, valor estimado R$ 2.300. Inclui análises reológicas (Falling Number, Glutomatic, farinografia, extensografia, alveografia e amido danificado). Agenda oficial:
+https://www.ital.org.br/eventos
+Link individual: não recuperado.
+
+15) ITAL — Curso híbrido Embalagens Plásticas: Materiais e Propriedades
+11–13/05/2027, 08h30–17h30, 18h. Valores estimados: presencial R$ 1.855 não associado / R$ 1.485 associado; online R$ 1.340 não associado / R$ 1.070 associado. Página de agenda oficial:
+https://www.ital.sp.gov.br/cetea/eventos
+Link individual: não recuperado.
+
+16) ITAL — Curso Teórico-Prático Métodos de Análise Microbiológica de Alimentos
+17–21/05/2027. Consta na programação de eventos; botão de acesso/inscrição disponível na agenda, mas o endereço individual não foi recuperado:
+https://www.ital.org.br/eventos
+
+17) ITAL — Curso on-line sobre fabricação de iogurtes, bebidas lácteas fermentadas e bebidas vegetais fermentadas por bactérias láticas
+10/11/2027, 08h–16h30, 7h30, valor estimado R$ 350. Público-alvo: indústria de alimentos e laticínios. Página de agenda oficial:
+https://www.ital.org.br/eventos
+Link individual: não recuperado.
+
+18) ITAL — Outras atividades 2027 no calendário oficial
+Cultivo Celular (16–18/03); Projeto Sanitário EHEDG (06–08/04); Elaboração de linguiças (14–16/04); Fabricação de drageados de chocolate (29/04); Qualidade Tecnológica da Farinha (05–06/05); Processo Industrial de Fabricação de Chocolate (19–20/05); Produtos de Panificação (09–10/06); Processamento de Produtos Cárneos Empanados (09–11/06); Queijos Fundidos (16/06); Industrialização de Palmito (22–24/06); Microencapsulação (23–24/06); Embalagens Metálicas (29/06–01/07); Alimentos Enlatados/BPCS (16–20/08); Projeto Sanitário EHEDG (17–19/08); TAPPI/CETEA Embalagens Flexíveis (14–16/09); Projeto Sanitário para Indústrias de Alimentos (22–23/09); Semana Tecnológica Cereal Chocotec (04–08/10); Cálculo de Processos de Esterilização (05–07/10); Embalagens Celulósicas (14/10); Shelf Life (26–28/10); Embalagens Farmacêuticas (26–27/10); Produtos Cárneos Fermentados e Defumados (17–19/11); Qualidade de Farinha e Proteínas Vegetais (24–25/11). A maior parte consta como “em breve”/sem inscrição liberada. Agenda:
+https://www.ital.org.br/eventos
+
+19) ABAS / OneCan — Metal Can Expo & Summit 2027
+06–08/04/2027, 10h–19h, Distrito Anhembi, São Paulo/SP. Feira e congresso para a cadeia de embalagens metálicas, latas, aerossóis, equipamentos, insumos e marcas. A ABAS é uma das associações fundadoras, junto com Abeaço e Abralatas; a organizadora da feira é Koelnmesse Brasil. Página individual oficial:
+https://onecan.com.br/
+Página da ABAS com explicação do papel da associação:
+https://abas.eco.br/onecan/
+Cadastro de visitante/expositor no site oficial; valores de visitação não identificados na página consultada.
+
+20) Latampaper Brasil — Latampaper Brasil 2027
+20–21/10/2027, evento internacional para celulose, papel, tissue, papelão ondulado, cartão e embalagens. A informação foi encontrada no perfil oficial da organizadora no LinkedIn, que indica o site:
+https://brasil.latampaper.com
+Fonte de descoberta:
+https://br.linkedin.com/company/latampaper.brasil
+Não foi recuperada landing page individual 2027 nesta rodada. O LATAMCORR Brasil de 12/11/2026 já ocorreu antes da data de referência.
+
+------------------------------------------------------------
+SPRINT 16 — CONSTRUÇÃO, INFRAESTRUTURA, ELÉTRICA, INSPEÇÃO E SANEAMENTO
+------------------------------------------------------------
+Fontes pesquisadas: CREA-RJ, SOBES-RIO, ABENDI, ABCP, Ycon Formação Continuada.
+
+1) SOBES-RIO / CREA-RJ — 12º Curso de Elaboração de Projetos de Segurança Contra Incêndio e Pânico e Instruções para Cadastramento e Registro no CBMERJ
+03–22/12/2026, online ao vivo via Zoom, 42h, aulas das 18h às 21h. Realização SOBES-RIO, apoio CREA-RJ. Página individual do evento no CREA-RJ, com link direto para formulário de inscrição:
+https://www.crea-rj.org.br/evento/12o-curso-de-elaboracao-de-projetos-de-seguranca-contra-incendio-e-panico-e-instrucoes-para-cadastramento-e-registro-cbmerj/
+Formulário:
+https://docs.google.com/forms/d/e/1FAIpQLSe7OGjOk2G-hxMAjhHxbDeXRmSAnzSahYMqria8HNHDD2jZdg/viewform
+Preço não informado na página consultada.
+
+2) CREA-RJ — Seminário Regional da Comissão de Análise e Prevenção de Acidentes (CAPA)
+03/12/2026, 13h–18h, presencial na sede do CREA-RJ, Rua Buenos Aires, 40, Centro, Rio de Janeiro/RJ. Conteúdo de análise de acidentes, prevenção de riscos e segurança nas atividades técnicas. Página individual:
+https://www.crea-rj.org.br/evento/seminario-regional-da-comissao-de-analise-e-prevencao-de-acidentes/
+Notícia complementar:
+https://www.crea-rj.org.br/crea-rj-promove-seminario-regional-da-comissao-de-analise-e-prevencao-de-acidentes-do-conselho/
+Preço não informado.
+
+3) CREA-RJ / buildingSMART — 1º Congresso Ibero-Latino-Americano de openBIM e tecnologias digitais na construção civil
+10–11/12/2026, Casa Firjan, Botafogo, Rio de Janeiro/RJ. Temas: interoperabilidade digital, padrões abertos, digitalização de obras de infraestrutura, gêmeos digitais, IA, formação e certificação. Página individual no CREA-RJ:
+https://www.crea-rj.org.br/evento/congresso-internacional-de-openbim-e-a-ampliacao-do-uso-de-tecnologias-digitais-na-construcao-civil/
+Inscrição Sympla:
+https://www.sympla.com.br/evento/1-congresso-ibero-latino-americano-de-openbim-r/3590848
+Preço não confirmado.
+
+4) CREA-RJ — IV ENAPROGEO 2026
+07–09/12/2026, 09h–18h30, sede do CREA-RJ, Rio de Janeiro/RJ. Consta na agenda oficial, mas não foi recuperada página individual de inscrição nesta rodada:
+https://www.crea-rj.org.br/eventos/
+Status: agenda geral; página individual pendente.
+
+5) CREA-RJ — I Encontro Brasileiro de Mulheres Florestais
+04–06/12/2026, Rio de Janeiro/RJ. Consta na agenda do CREA-RJ; evento de setor florestal e engenharia. Não foi recuperada página individual:
+https://www.crea-rj.org.br/eventos/
+Status: agenda geral; link individual pendente.
+
+6) ABENDI — CONAENDI 2027
+25–27/08/2027, São Paulo/SP. Congresso Nacional de Ensaios Não Destrutivos e Inspeção. Página inicial da ABENDI apresenta evento e link “Saiba mais”, mas landing page individual não foi recuperada nesta rodada:
+https://www1.abendi.org.br/
+Status: evento confirmado em página oficial, URL individual pendente.
+
+7) ABENDI — Programação de treinamentos 2027
+O calendário oficial mostra turmas em janeiro (18/01–14/04), fevereiro (15/02–05/03; 15/02–10/03; 15/02–19/03; 16/02–03/03) e março (08–19/03; 08–12/03; 08–17/03; 29/03–06/04), em formatos online, presencial e in-company. A agenda consultada não expõe o título de todos os cursos no trecho visível; não associar datas a um curso específico sem abrir a ficha correspondente:
+https://www1.abendi.org.br/treinamentos/
+Status: calendário geral, páginas individuais/títulos pendentes.
+
+8) ABCP — cursos de cimento, concreto e pavimentação
+O portal oficial confirma oferta de cursos técnicos presenciais e online e possibilidade de treinamento in-company, mas a grade pública consultada ainda apresentava últimas turmas de 2026 e não confirmou turmas datadas de 2027. Portal de cursos:
+https://cursos.abcp.org.br/
+Notícia sobre cursos de 2026 (já passados):
+https://abcp.org.br/voce-esta-preparado-para-as-paredes-de-concreto/
+Status: sem turma 2027 individual confirmada nesta rodada; manter em monitoramento.
+
+9) Ycon Formação Continuada — Leitura e Interpretação de Projetos na Construção Civil
+04–05/12/2026, curso online ao vivo. A listagem de cursos informa inscrições abertas, mas não exibe preço no resumo. Página do catálogo de cursos (não página individual):
+https://www.ycon.com.br/cursos/
+Link individual da turma não recuperado.
+
+10) Ycon — Planejamento e Gerenciamento de Obras com Inteligência Artificial
+Início 30/11/2026, encontros 30/11, 07/12 e 14/12, online ao vivo. Curso já iniciado na data de referência; catálogo:
+https://www.ycon.com.br/cursos/
+Link individual pendente.
+
+11) Ycon — Gestão de Contratos Administrativos na Construção Civil
+30/11 a 21/12/2026, online ao vivo. Curso já iniciado na data de referência; catálogo:
+https://www.ycon.com.br/cursos/
+Link individual pendente.
+
+12) Ycon — cursos adicionais de dezembro/2026
+Incorporação Imobiliária: Estratégia, Gestão e IA (05/12); Gestão de Obras de Reformas de Apartamentos com IA (presencial, datas não completamente visíveis no trecho consultado). Agenda/catálogo:
+https://www.ycon.com.br/cursos/
+Não tratar a listagem como página individual.
+
+------------------------------------------------------------
+RESUMO EXECUTIVO DO CICLO 14–16
+------------------------------------------------------------
+- Sprint 14: IBP, ONIP, ABIQUIM, FPSO Network/IQPC e Editora Brasil Energia.
+- Sprint 15: ABRE, ITAL/CETEA, ABAS/OneCan e Latampaper Brasil.
+- Sprint 16: CREA-RJ, SOBES-RIO, ABENDI, ABCP e Ycon.
+- Páginas individuais confirmadas: Seminário de Gás Natural IBP 2027; FPSO Brazil Congress; OneCan; curso CBMERJ; Seminário CAPA CREA-RJ; Congresso openBIM.
+- Agendas/catálogos sem permalink individual: ABIQUIM/SASSMAQ, agenda IBP para Encontro de Asfalto e Rio Pipeline/OTC, ABRE, ITAL, calendário de treinamentos ABENDI, agenda CREA-RJ, Ycon e cursos ABCP.
+- Eventos com inscrição ainda não aberta: Seminário de Gás Natural 2027; parte das atividades do ITAL; ABRE e Latampaper 2027.
+- Eventos com início muito próximo ou já iniciado: curso CBMERJ começa em 03/12; Pós-COP31 ABRE em 01/12; cursos Ycon com início em 30/11.
+- A atribuição do organizador foi preservada: ABAS é associação fundadora da OneCan, enquanto Koelnmesse Brasil organiza a feira; SOBES-RIO realiza o curso CBMERJ com apoio do CREA-RJ; ONIP e Editora Brasil Energia funcionam como fontes de agenda/descoberta, não como organizadores de todos os eventos listados.
+- Nenhuma alteração foi feita em fontes.json ou eventos.json. Somente o relatório TXT foi atualizado.
