@@ -29,6 +29,9 @@ Site: https://projetoindustrial.github.io/eventos-industriais/
 
 Nomes e links pertencem às instituições citadas. Confirme data, horário e vagas na página oficial.
 
+## Atualização
+Veja `ROTINA.md`: ingestão de candidatos a fontes e eventos (`scripts/rotina.py`), validação e registro de cada rodada em `registros/`.
+
 <!-- relacionados:inicio -->
 ## Relacionados
 

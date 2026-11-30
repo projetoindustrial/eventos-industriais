@@ -1,0 +1,14 @@
+name: validar-dados
+on:
+  push:
+    paths: ["fontes.json", "eventos.json", "scripts/**"]
+  pull_request:
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 scripts/rotina.py validar

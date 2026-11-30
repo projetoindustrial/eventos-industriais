@@ -1,0 +1,12 @@
+[
+ {
+  "fonte_id": "IE-005",
+  "titulo": "Nome do evento",
+  "inicio": "2027-05-12T19:00:00-03:00",
+  "fim": "2027-05-12T20:30:00-03:00",
+  "modo": "online",
+  "link": "https://pagina-individual-do-evento",
+  "selo": "verificar",
+  "verificado_em": "2026-11-30"
+ }
+]
