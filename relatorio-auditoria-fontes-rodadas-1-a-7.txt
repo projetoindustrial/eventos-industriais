@@ -271,3 +271,141 @@ RESUMO DA RODADA 8
 - Pendências de identidade/URL ou de comprovação: INT, ABRAC/Remesp, Comunidade Indústria 4.0, ABRAGEL, ABRAMAT e ABT.
 - As atividades, preços e condições devem ser reconfirmados diretamente com os organizadores antes de eventual publicação/inscrição, pois datas, vagas e valores podem mudar.
 - Nenhum registro de fontes.json ou eventos.json foi alterado nesta rodada; somente este relatório foi atualizado.
+
+
+============================================================
+RODADA 9 — NOVAS FONTES E ATUALIZAÇÕES (30/11/2026)
+============================================================
+Esta rodada ampliou a busca para federações industriais, conselhos profissionais, associações técnicas, SENAI e entidades de engenharia. Os links estão classificados como página individual, agenda/catálogo ou pendência.
+
+1) ABIFA — atualização de fonte já cadastrada
+ABIFA Capacita publicou em 09/11/2026 a grade de cursos para 2027. Temas incluem Fundição Inteligente: Governança de Dados e IA para Decisão e Operação (previsto para fevereiro/2027), projeto de ferramentais em CAD 3D, fabricação de ferros fundidos, tratamento térmico, análise de defeitos, controle de qualidade e gestão. Cursos online; associadas têm bolsas de 50%. A notícia e o catálogo são páginas de programação geral, não páginas individuais de cada turma:
+https://abifa.org.br/site/abifa-capacita-programacao-de-novos-cursos-para-2027-ja-se-encontra-disponivel/
+Catálogo:
+https://abifa.org.br/site/cursos/
+
+2) ISPE Brasil
+Treinamento Online Inteligência Artificial Aplicada à Indústria – Da Teoria à Prática, 01–02/12/2026, 16h, online. Valores: associado R$ 1.250 e não associado R$ 1.650 (a tarifa antecipada de R$ 920/R$ 1.520 venceu em 10/10). Página individual:
+https://ispe.org.br/evento/treinamento-online-inteligencia-artificial-aplicada-a-industria-da-teoria-a-pratica-3/
+Treinamento Estruturação da Gestão da Calibração, 03–04/12/2026, 8h, online. Valores: associado R$ 620 e não associado R$ 800 (antecipados R$ 460/R$ 640 expiraram em 10/10). Página individual:
+https://ispe.org.br/evento/treinamento-online-estruturacao-da-gestao-da-calibracao-3/
+Webinar gratuito Bate Papo sobre a RDC 430 – Evoluções do Mercado Farma e dos Órgãos Regulatórios, 03/12/2026, 14h–16h, online. Página individual:
+https://ispe.org.br/evento/webinar-gratuito-bate-papo-sobre-a-rdc-430-evolucoes-do-mercado-farma-e-dos-orgaos-regulatorios/
+Observação: a agenda geral contém os registros, mas as páginas individuais acima foram recuperadas para os três eventos.
+
+3) ISA São Paulo
+Encontro com Especialista – Como preparar seus Dados para IA: UNS e Arquiteturas de Gêmeos Digitais, 02/12/2026, 10h–11h, online e gratuito. Página individual:
+https://isasp.org.br/evento/encontro-com-especialista-uns-e-gemeos-digitais-dez-26/
+Inscrição Teams:
+https://events.teams.microsoft.com/event/
+Treinamento virtual EC54V – Projeto e Verificação de Nível de Integridade de Segurança (SIL) Avançado, 07/12/2026. A atividade aparece na agenda da ISA, mas não foi recuperada página individual com detalhes de preço/inscrição nesta rodada; manter como pendência.
+Confraternização de 04/12 é exclusiva para membros, não classificar como capacitação aberta.
+Agenda:
+https://isasp.org.br/
+
+4) FIEP — Federação das Indústrias do Estado do Paraná
+EPMAIS – Encontro Paranaense de Meio Ambiente Industrial e Sustentabilidade, 04/12/2026, 08h–13h, presencial no Campus da Indústria/Sistema Fiep, Curitiba. Página individual com inscrição e programação:
+https://digital.fiepr.org.br/agendas/eventos/82/inscricao
+Selo Clima Paraná 2026, 04/12/2026, 15h–17h, presencial no Campus da Indústria, Curitiba. Cerimônia da 12ª edição, coordenada pela Sedest, reconhece organizações com práticas de mensuração e redução de emissões. Página individual:
+https://digital.fiepr.org.br/agendas/eventos/193/inscricao
+Webinars regionais sobre jornada 6x1 para 5x2 em 30/11 e 01/12; atividade de gestão empresarial, sem foco técnico-industrial direto. Agenda:
+https://digital.fiepr.org.br/agendas/eventos
+A FIEP também lista o Curso de Reforma Tributária com acesso a gravações mediante inscrição até 31/12; não é curso técnico-industrial.
+Rodada de Negócios Multissetorial em 03/12; evento comercial, não capacitação.
+Página de eventos:
+https://digital.fiepr.org.br/agendas/eventos
+
+5) FIESC — Federação das Indústrias do Estado de Santa Catarina
+Agenda geral lista Workshop Avaliação da Maturidade Internacional e Competitividade Global em 01/12/2026, online; Festival SESI de Robótica em 04–08/12/2026, São Bento do Sul; Plástico Brasil 2027 e EXPOMAFE 2027. Não foi recuperada página individual dos eventos FIESC nesta rodada; marcar como agenda/listagem:
+https://fiesc.com.br/pt-br/eventos
+
+6) CREA-RJ
+Agenda geral para dezembro inclui Seminário Regional da Comissão de Análise e Prevenção de Acidentes em 03/12, 13h–18h; curso online de Elaboração de Projetos de Segurança Contra Incêndio e Pânico, 03–22/12; IV ENAPROGEO, 07–09/12; Congresso Internacional de openBIM e tecnologias digitais na construção civil, 10–11/12, Casa Firjan. A página consultada é agenda geral e não substitui links individuais:
+https://www.crea-rj.org.br/eventos/
+
+7) CREA-PR / CREA-PR Conecta
+Agenda apresenta curso Instalação e Manutenção de Sistemas Fotovoltaicos, 14–16/12/2026, Bandeirantes/PR; Microgeração Fotovoltaica – Legislação e Dimensionamento de Sistemas Fotovoltaicos, 12/12, Bandeirantes; 2ª Semana do Conhecimento, 10–11/12, Santo Antônio da Platina; 32ª Semana da Engenharia – IEP, 07–12/12, Curitiba. Também lista Curso de Perícia Judicial para Engenheiros Agrônomos em múltiplas datas de dezembro, online, R$ 1.247. A página é uma agenda/listagem; links individuais não foram extraídos para todos:
+https://conecta.crea-pr.org.br/capacitacao-e-aperfeicoamento/cursos-e-eventos/
+
+8) Firjan SESI
+Congresso Saúde Talks 2026, 02/12/2026, Casa Firjan, Botafogo, Rio de Janeiro. Gratuito, inscrições limitadas; voltado a gestores e profissionais de ESG, RH, SST e saúde integral da indústria. Página individual:
+https://firjan.com.br/eventos/saude-talks-2026-firjan.htm
+
+9) FIESP / CIESP
+Congresso da Micro, Pequena e Média Indústria (MPI 2026), edição de 20 anos, 01/12/2026, 08h–18h, sede da FIESP, São Paulo. Gratuito, mediante inscrição e disponibilidade de vagas; prevê certificado. Página individual/inscrição:
+https://hotsite.fiesp.com.br/mpi/2026/
+A informação foi localizada em notícia setorial publicada em novembro; confirmar disponibilidade de vagas no hotsite antes de divulgar:
+https://www.movenews.com.br/fiesp-e-ciesp-promovem-congresso-gratuito-sobre-os-desafios-da-industria-para-2027/
+
+10) Lallemand Biofuels & Distilled Spirits
+Biofuels Academy (BFA) Brasil 2026, 02–03/12/2026, presencial no Grand Mercure/Pullman Vila Olímpia, São Paulo. Evento pago, ingressos parceláveis; preço específico depende do lote/ingresso na plataforma. Página individual de inscrição (Sympla; produtor Lallemand):
+https://www.sympla.com.br/evento/lgc/3539401
+
+11) ABM Brasil — atualização de fonte já cadastrada
+Catálogo de cursos indica, para dezembro/2026, cursos online por demanda: Operação de Fornos Elétricos a Arco; Desoxidação de Aços; Refino Secundário dos Aços; Fundamentos do Processo de Laminação. As páginas indicam fechamento quando atingido número mínimo de interessados, sem data fixa de turma. Catálogo geral, não páginas individuais:
+https://www.abmbrasil.com.br/cursos/
+
+12) SENAI-SP — Escola SENAI Anchieta / unidade Vila Mariana
+A unidade publicou turmas gratuitas presenciais: Gerenciamento de Energia Elétrica, 01–16/12/2026, 19h–22h; Excel Básico com IA Generativa, 08–17/12/2026, 19h–22h; Microsoft 365 e Administração de IA Microsoft AB-900, 04–08/01/2027; e várias turmas de IA, programação e energia em janeiro/março de 2027. A lista consultada é a página da unidade e os links de “mais informações” levam a busca filtrada de cursos/turmas, não a uma página única de inscrição por data.
+Página da unidade:
+https://www.sp.senai.br/unidade/conectividade/dicas-do-mes
+Consulta filtrada Gerenciamento de Energia:
+https://www.sp.senai.br/cursos/cursos-livres/0?bairro=vila-mariana&gratuito=1&modalidade=1&pag=1&pesquisa=Gerenciamento+de+Energia+El%C3%A9trica
+Consulta filtrada Excel/IA:
+https://www.sp.senai.br/cursos/cursos-livres/0?bairro=vila-mariana&gratuito=1&modalidade=1&pag=1&pesquisa=excel+b%C3%A1sico+com+ia+generativa
+Cursos gratuitos de janeiro incluem IA generativa aplicada à programação, Deep Learning e IA generativa aplicada, Power BI e análise de dados com IA, entre outros. A disponibilidade deve ser reconfirmada no filtro de turmas.
+
+13) SENAI CETIQT
+Curso Introdução à Gestão de Projetos, com acesso EAD e prazo de realização até 30/12/2026; a página informa data de início 31/03/2026 e fim 27/11/2026, mas também indica inscrições abertas e prazo de realização até 30/12, portanto há divergência temporal. Não tratar como nova turma confirmada sem validação com o CETIQT. Página individual:
+https://cursos.cetiqt.senai.br/introducao-a-gestao-de-projetos-1.html
+
+14) SAE BRASIL
+Agenda geral lista Curso Embreagem Veicular em dezembro/2026 (a distância) e curso Conceitos Gerais sobre Torque, Processos de Aperto e Metodologia para Controle do Torque – Teoria e Prática, em parceria com Instituto Mauá, 05 e 12/12/2026, híbrido. Não foi possível recuperar página individual por bloqueio/403; manter como agenda geral:
+https://saebrasil.org.br/agenda-geral/
+
+15) SQLBRASIL
+Gestão de Risco na Prática, 08, 10, 15 e 17/12/2026, online ao vivo, 12h, quatro noites. Preço não apresentado na agenda consultada; inscrição por link próprio na listagem. Página de agenda/catálogo (não página individual):
+https://www.sqlbrasil.com.br/cursos
+Calendário 2027 inclui Análise de Falhas na Prática (fevereiro), Introdução ao RCM (março), Análise de Falhas (abril), Gestão de Riscos (maio), Gestão de Ativos (junho), entre outros. Links de inscrição individual estão disponíveis na agenda acima.
+
+16) Clube de Engenharia do Brasil
+Encontro Modelagem em Centrífuga: Tecnologia de Ponta a Serviço da Engenharia Geotécnica, 08/12/2026, 18h–19h30, encontro sobre os 30 anos do Laboratório Multiusuário de Modelagem Centrífuga. Página individual:
+https://portalclubedeengenharia.org.br/evento/modelagem-em-centrifuga-tecnologia-de-ponta-a-servico-da-engenharia-geotecnica/
+Agenda mensal:
+https://portalclubedeengenharia.org.br/eventos/mes/2026-12/
+
+17) FIEB / Sebrae Bahia — evento identificado por boletim de oportunidades
+Fórum da Circularidade e Inovação na Indústria Plástica da Bahia, 09/12/2026, FIEB, Salvador. Inscrição gratuita até 09/12. A referência encontrada é boletim PDF do Sebrae com link QR para página Sympla; o link individual foi indicado no próprio boletim:
+https://www.sympla.com.br/evento/forum-da-circularidade-e-inovacao-na-industria-plastica-da-bahia/3619044
+Boletim de referência:
+https://sebrae.com.br/content/dam/portal-sebrae/ce/midias/documentos/pdfs/boletim-de-inova%C3%A7%C3%A3o/Boletim%20de%20Inova%C3%A7%C3%A3o%20-%20Dezembro%202026.pdf
+Atenção: o boletim encontrado está hospedado em área do Sebrae Ceará, mas o evento é na FIEB, Bahia; não atribuir a organização ao Sebrae Ceará.
+
+18) Lallemand / Biofuels Academy já listada acima; Sympla é apenas plataforma de inscrição, não organizadora.
+
+19) FIESP / CIESP, FIEP, FIESC e Firjan são federações/sistemas industriais com agendas próprias. Não confundir com os organizadores de eventos de terceiros que aparecem como apoiadores ou locais.
+
+20) Fundacentro — verificação complementar
+Agenda consultada confirma eventos em 03/12 (Curitiba), 08/12 (São Paulo) e XIII Semana da Pesquisa em 15–17/12/2026. Nesta rodada, não foram obtidas páginas individuais oficiais adicionais para as atividades de 03/12 e 08/12; manter os links individuais pendentes. Curso Básico de SST em 09–11/12 já registrado na Rodada 8:
+https://www.gov.br/fundacentro/pt-br/centrais-de-conteudo/cursos-e-eventos/calendario-de-cursos-e-eventos-2026-1
+
+21) ABM / cursos de dezembro
+As ofertas acima estão marcadas como “por demanda”; não inferir que a inscrição já garante uma turma em data específica.
+
+22) FIESC / eventos apoiados
+A agenda da FIESC lista Plástico Brasil 2027 e EXPOMAFE 2027, mas essas feiras não são organizadas pela FIESC; tratá-las como divulgação/agenda, não eventos próprios.
+
+23) SAE BRASIL, ABM, CREA-RJ, CREA-PR, FIESC e Fundacentro
+Para as atividades sem página individual recuperada, manter “link individual não localizado” e usar a agenda geral somente como referência de descoberta, não como destino final de cadastro do evento.
+
+24) Fontes consultadas sem página individual de atividade técnica futura confirmada
+Não foram incluídas novas atividades individuais da ABIPLA, ABINEE, ABNT ou ABIMAQ nesta rodada; as buscas não retornaram página oficial individual suficientemente verificável dentro do escopo e janela temporal desta rodada.
+
+============================================================
+RESUMO DA RODADA 9
+============================================================
+- Páginas individuais confirmadas: ABIFA (notícia de calendário 2027, catálogo geral); ISPE Brasil (3 atividades); ISA São Paulo (encontro de IA); FIEP (EPMAIS e Selo Clima); Firjan SESI (Saúde Talks); FIESP/CIESP (MPI 2026); Lallemand (Biofuels Academy); Clube de Engenharia (Modelagem em Centrífuga); FIEB/boletim Sebrae (Fórum da Circularidade, link Sympla); SENAI-SP (consultas filtradas por turma, não landing individual única).
+- Catálogos/agendas sem link individual completo: FIESC, CREA-RJ, CREA-PR, ABM Brasil, SAE Brasil, SQLBRASIL, Fundacentro e parte dos cursos SENAI.
+- Divergências ou ressalvas: SENAI CETIQT tem datas conflitantes; ABM oferece cursos por demanda sem data fixa; alguns eventos FIEP/FIESC são promovidos por parceiros/órgãos públicos e não devem ser atribuídos à federação; Sympla é plataforma e não organizador.
+- Os eventos de dezembro estão próximos à data de referência; confirmar vagas, inscrições, valores e eventuais alterações diretamente com o organizador.
+- Nenhuma alteração foi feita em fontes.json ou eventos.json nesta rodada; somente este relatório foi atualizado.
