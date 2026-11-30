@@ -901,3 +901,159 @@ RESUMO EXECUTIVO DO CICLO 14–16
 - Eventos com início muito próximo ou já iniciado: curso CBMERJ começa em 03/12; Pós-COP31 ABRE em 01/12; cursos Ycon com início em 30/11.
 - A atribuição do organizador foi preservada: ABAS é associação fundadora da OneCan, enquanto Koelnmesse Brasil organiza a feira; SOBES-RIO realiza o curso CBMERJ com apoio do CREA-RJ; ONIP e Editora Brasil Energia funcionam como fontes de agenda/descoberta, não como organizadores de todos os eventos listados.
 - Nenhuma alteração foi feita em fontes.json ou eventos.json. Somente o relatório TXT foi atualizado.
+
+
+============================================================
+CICLO DE SPRINTS 17 A 19 — EXECUTADOS EM LOTE
+Data de referência: 30/11/2026
+============================================================
+Três Sprints executados no mesmo ciclo. Agenda de terceiros é apenas fonte de descoberta; não substitui página oficial individual.
+
+------------------------------------------------------------
+SPRINT 17 — LOGÍSTICA, TRANSPORTE, PORTOS, SUPPLY CHAIN E INTRALOGÍSTICA
+------------------------------------------------------------
+1) Intermodal South America 2027 — 13–15/04/2027, Distrito Anhembi, São Paulo/SP, visitação 13h–21h. Feira internacional de logística, transporte, intralogística, tecnologia e comércio exterior. Site oficial:
+https://www.intermodal.com.br/
+Pré-registro para desconto de 20% no passe quando abrir a venda:
+https://www.intermodal.com.br/es/pre-registro/
+Congresso Intermodal + Conferência Nacional de Logística (CNL), quinta edição, 13–15/04; programação ainda “em breve”:
+https://www.intermodal.com.br/congresso/
+Preço final do passe não confirmado.
+
+2) Fórum ILOS 2027 + Expo.Logística — 18–19/08/2027, Golden Hall do Sheraton WTC, São Paulo/SP. 33ª edição; previsão de aproximadamente 100 palestras e 50 expositores. Temas previstos: reforma tributária, escala de trabalho, custos de frete e supply chain. Notícia oficial Abralog:
+https://www.abralog.com.br/noticias/forum-ilos-confirma-edicao-de-2027-para-agosto-em-sao-paulo/
+Site do evento:
+https://forumilos.com.br/
+Preço/inscrição não confirmados.
+
+3) INTRA-LOG EXPO South America 2027 — 28–30/09/2027, Expo Center Norte, São Paulo/SP. Feira e fórum internacional de intralogística e automação, armazenagem, operações, expedição e logística. Site oficial:
+https://intralogexpo.com.br/
+Página oficial indexada confirma datas e local; detalhes de credenciamento/valores não identificados.
+
+4) LABEL & PACK EXPO 2027 — 28–30/09/2027, Expo Center Norte, São Paulo/SP. Feira e congresso de embalagens industriais, etiquetas, rastreamento e supply chain. Site oficial:
+https://labelpackexpo.com.br/
+Congresso LABEL & PACK com curadoria da ABRE. Preço não confirmado.
+
+5) Expo Robotics & Automation 2027 — 28–30/09/2027, simultânea à INTRA-LOG e LABEL & PACK, Expo Center Norte, São Paulo/SP. Lançamento para robótica, automação e IA aplicadas a operações industriais e logísticas. Anúncio oficial:
+https://labelpackexpo.com.br/
+Landing page independente ainda não localizada.
+
+6) Logistique 2027 — 10–12/08/2027, Expocentro, Balneário Camboriú/SC. Feira de logística e transporte identificada em calendário setorial; página individual do organizador não confirmada. Fonte secundária:
+https://agendadefeiras.com.br/feiras/setor/logistica-e-transporte
+Status: radar, validar antes de cadastrar.
+
+7) IAME Brazil 2027 — 05–09/07/2027, Fundação Getulio Vargas, Praia de Botafogo, Rio de Janeiro/RJ. Annual Conference of the International Association of Maritime Economists. Identificado em calendário setorial; página individual e inscrições não recuperadas:
+https://agendadefeiras.com.br/feiras/setor/logistica-portos
+Status: fonte secundária, validar com IAME/FGV.
+
+------------------------------------------------------------
+SPRINT 18 — AGRONEGÓCIO, MÁQUINAS AGRÍCOLAS, FERTILIZANTES E BIOINSUMOS
+------------------------------------------------------------
+1) Fertilizer Latino Americano 2027 — 17–20/01/2027, Windsor Oceânico Hotel, Barra da Tijuca, Rio de Janeiro/RJ. Conferência internacional de fertilizantes e nutrição vegetal. Página individual:
+https://fertilizerlatinoamericano.events.crugroup.com/
+Agenda ABAG/Acontece no Agro:
+https://acontecenoagro.com.br/agenda/
+HB Advisory indicou US$ 2.110 + impostos (early bird até 30/10/2026) e US$ 2.299 + impostos após 31/10; confirmar com organizador, pois o prazo inicial passou:
+https://hb-advisory.com.br/pt/eventos
+
+2) Expodireto Cotrijal 2027 — 08–12/03/2027, Parque da Expodireto, Não-Me-Toque/RS. Feira de tecnologia agropecuária, máquinas, armazenagem e agricultura digital. Site oficial:
+https://www.expodireto.cotrijal.com.br/
+Programação 2027 ainda não publicada:
+https://www.expodireto.cotrijal.com.br/programacao/inicial
+Notícia oficial sobre ampliação de 42 mil m²:
+https://www.expodireto.cotrijal.com.br/imprensa/noticia/4883/expodireto-cotrijal-amplia-area-de-exposicao-em-42-mil-metros-quadrados-para-2027
+Credenciamento e preço ainda “em breve”.
+
+3) Agrishow 2027 — 26–30/04/2027, 08h–18h, Ribeirão Preto/SP. Feira de tecnologia agrícola, máquinas, implementos, armazenagem, irrigação, fertilizantes, software e agricultura de precisão. Site oficial:
+https://www.agrishow.com.br/
+FAQ com data/local:
+https://www.agrishow.com.br/visitar/perguntas-frequentes/
+Formulário de participação/visitante:
+https://www.agrishow.com.br/formularios/formulario30aedicao/
+Preço de ingresso não confirmado.
+
+4) 8th BioAgTech World Congress & Expo (BAW 2027) — 01–04/06/2027, Royal Palm Hall, Campinas/SP. Congresso e feira internacional de bioinsumos, bioestimulantes, biopesticidas e biofertilizantes. Synergy Summits em 01/06, workshops e GBA Conclave em 02/06, Congress & Expo em 03–04/06. Site do organizador:
+https://www.bioagworld.com/
+Detalhes também listados pela curadoria setorial:
+https://hb-advisory.com.br/pt/eventos
+Preço/inscrição sob consulta.
+
+5) 4ª Bio Soluções para o Agro — 09–10/06/2027, Campo Grande/MS. Evento de biológicos e bioestimulantes, networking e atualização técnica. Listagem:
+https://hb-advisory.com.br/pt/eventos
+Página individual e inscrição não recuperadas; pendente de validação pelo organizador Desafios Agro/Instituto Desafios Agro.
+
+6) Inova Agro Tour Campinas — 03/12/2026, Hub Techoá, Campinas/SP. Encontro de startups, investidores, produtores e empresas do agro, idealizado e produzido pela Sociedade Nacional de Agricultura e SNASH. Página individual:
+https://inovaagrotour.com.br/
+Agenda:
+https://acontecenoagro.com.br/agenda/
+Preço/modalidade não confirmados.
+
+7) Fruit Attraction São Paulo 2027 — 06–08/04/2027, Distrito Anhembi, São Paulo/SP. Feira internacional de frutas e hortaliças, cadeia produtiva, tecnologia, logística e distribuição. Agenda:
+https://acontecenoagro.com.br/agenda/
+Site internacional do organizador:
+https://www.ifema.es/fruit-attraction
+Landing page brasileira 2027 e preço não confirmados.
+
+8) 11ª DATAGRO Abertura de Safra Cana, Açúcar e Etanol — 03–04/03/2027, Taiwan Centro de Eventos, Ribeirão Preto/SP. Foco em intensidade de carbono, mercado e biocombustíveis. Fonte de descoberta:
+https://acontecenoagro.com.br/agenda/
+Página individual/inscrição não recuperada; validar com DATAGRO.
+
+9) Radar agro adicional — calendário setorial lista Agrisummit Brasil (02–04/03/2027, Campinas); Expoagro Afubra (22–25/03, Rio Pardo/RS); Show Safra Mato Grosso (22–25/03, Lucas do Rio Verde/MT); Tecnoshow Comigo (05–09/04, Rio Verde/GO); Simpósio Brasil Sul de Avicultura (06–08/04, Chapecó/SC); Femec (12–16/04, Uberlândia/MG); Parecis SuperAgro (14–16/04, Campo Novo do Parecis/MT); Norte Show (20–23/04, Sinop/MT). Fonte secundária:
+https://zappevents.com.br/feiras/setor/agro
+Não cadastrar como eventos individuais sem validação nos organizadores.
+
+------------------------------------------------------------
+SPRINT 19 — TECNOLOGIA INDUSTRIAL, IA, IOT, AUTOMAÇÃO E MANUFATURA AVANÇADA
+------------------------------------------------------------
+1) Brasil Manufacturing Summit 2027 — 18–19/08/2027, Grand Mercure SP Itaim Bibi, São Paulo/SP. 7ª edição, presencial e online, sobre manufatura avançada, Indústria 4.0, IA industrial, automação, Smart Factory, OEE, robótica, ESG e supply chain. Página oficial individual:
+https://brasilmanufacturingsummit.com/
+A página apresenta programação oficial, palestrantes e trilhas por dia. Preço não identificado; opção “Receber agenda”.
+
+2) GITEX AI LATAM 2027 — 16–17/03/2027, 09h–19h, Centro de Convenções Anhembi, São Paulo/SP. Tecnologia, IA, cibersegurança, infraestrutura digital, data centers, quantum/deep tech, fintech, AgriTech e smart cities. Site oficial em português:
+https://pt-br.gitexlatam.com/
+Home/FAQ e inscrição de visitantes:
+https://pt-br.gitexlatam.com/home
+Organização: KAOUN International/Dubai World Trade Centre. Acesso restrito a profissionais do setor e maiores de 18 anos. Preço não confirmado.
+
+3) GISEC LATAM 2027 — 16–17/03/2027, Centro de Convenções Anhembi, São Paulo/SP. Trilha/evento de cibersegurança associado à GITEX AI LATAM, com temas de segurança em nuvem, infraestrutura crítica, energia, telecom e manufatura. Página individual:
+https://pt-br.gitexlatam.com/gisec-latam
+Preço não confirmado.
+
+4) Expo Robotics & Automation 2027 — 28–30/09/2027, Expo Center Norte, São Paulo/SP, simultânea à INTRA-LOG e LABEL & PACK. Lançamento para robótica, automação e IA na indústria e logística. Anúncio oficial:
+https://labelpackexpo.com.br/
+Landing page independente não localizada.
+
+5) SAE Brasil — 19º Simpósio SAE Brasil de Máquinas Agrícolas — agosto/2027, Vale do Paraíba/SP. Agenda institucional informa evento e região, mas sem dia específico e sem página individual:
+https://saebrasil.org.br/eventos/
+
+6) SAE Brasil — 11º Simpósio SAE Brasil CarBody — 01/09/2027, São Paulo/SP. Simpósio de engenharia de carrocerias e cadeia automotiva. Agenda institucional:
+https://saebrasil.org.br/eventos/
+Página individual não recuperada.
+
+7) SAE Brasil — 19º Simpósio SAE Brasil de Manufatura (Seção Caxias do Sul) — 14–15/09/2027, Caxias do Sul/RS. Agenda oficial:
+https://saebrasil.org.br/eventos/
+Detalhes/inscrição ainda pendentes.
+
+8) SAE Brasil — 13º Simpósio SAE Brasil de Materiais — 05/11/2027, Minas Gerais. Evento técnico de materiais e engenharia. Agenda institucional:
+https://saebrasil.org.br/eventos/
+Local exato e página individual pendentes.
+
+9) Smart City Expo Curitiba 2027 — 17–19/03/2027, Curitiba/PR. Tecnologia urbana, dados, IA e infraestrutura digital. Identificado em agenda setorial:
+https://www.ianobrasil.com.br/eventos/
+Site oficial e página individual não recuperados nesta rodada; manter em radar.
+
+10) Web Summit Rio 2027 — 14–17/06/2027, Riocentro, Rio de Janeiro/RJ. Conferência de tecnologia e inovação, incluindo IA e transformação digital. Fonte de descoberta:
+https://www.ianobrasil.com.br/eventos/
+Landing page/inscrição oficial 2027 não recuperada; manter em radar.
+
+------------------------------------------------------------
+RESUMO EXECUTIVO DO CICLO 17–19
+------------------------------------------------------------
+- Sprint 17: Intermodal, Abralog/ILOS, INTRA-LOG, LABEL & PACK, Expo Robotics & Automation e radar de logística portuária.
+- Sprint 18: Fertilizer Latino Americano, Expodireto, Agrishow, BioAgTech World Congress, Bio Soluções para o Agro, Inova Agro Tour, Fruit Attraction e DATAGRO.
+- Sprint 19: Brasil Manufacturing Summit, GITEX AI LATAM, GISEC LATAM, Expo Robotics & Automation, SAE Brasil, Smart City Expo Curitiba e Web Summit Rio.
+- Páginas oficiais individuais confirmadas com datas: Intermodal, INTRA-LOG, LABEL & PACK, Fertilizer Latino Americano, Agrishow, Inova Agro Tour, Brasil Manufacturing Summit, GITEX AI LATAM e GISEC LATAM.
+- Páginas/agenda oficiais com detalhes ainda parciais: Expodireto, Fórum ILOS, BioAgTech World Congress, SAE Brasil.
+- Fontes secundárias/pendentes: Logistique, IAME Brazil, Bio Soluções para o Agro, Fruit Attraction SP, DATAGRO, Smart City Expo Curitiba e Web Summit Rio.
+- Preços não foram inferidos quando não publicados; confirmar no organizador antes de divulgar inscrições.
+- Nenhum arquivo fontes.json ou eventos.json foi alterado. Somente o relatório TXT cumulativo foi atualizado.
