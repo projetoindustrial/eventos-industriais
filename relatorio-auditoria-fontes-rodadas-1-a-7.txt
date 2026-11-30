@@ -183,3 +183,91 @@ NOTAS DE CONSOLIDACAO
 4. Fontes sem evento individual confirmado permanecem pendentes; ausencia de resultado nao prova ausencia de oferta.
 5. Ha nomes/entidades duplicados no cadastro original (por exemplo ABRAMAN, ABRAVA, ABAL, IBP/UnIBP e ISA). A contagem por rodada nao equivale a contagem de instituicoes unicas.
 6. Nenhuma alteracao foi feita em fontes.json ou eventos.json durante a criacao deste relatorio.
+
+
+============================================================
+RODADA 8 — FONTES REMANESCENTES E AMPLIAÇÃO SETORIAL
+============================================================
+Data da verificação: 30/11/2026. Esta rodada combina fontes ainda pendentes do cadastro e novas entidades setoriais encontradas durante a expansão. Páginas de agenda/catálogo estão identificadas como tal.
+
+FONTES REMANESCENTES DO CADASTRO / PENDÊNCIAS
+INT — Instituto Nacional de Tecnologia: não foi localizada, nesta busca, página individual de curso, webinar ou evento futuro com inscrição confirmada. Manter pendente; não concluir que a instituição não oferece capacitação.
+Interform — Plenária IA na Indústria, 15–18/09/2026, Expoville, Joinville/SC; gratuita. Workshop Hands-on de 4 horas, com certificado, pago. Datas já passadas na data de referência. Páginas individuais:
+https://interform.com.br/plenaria-ia/
+https://interform.com.br/workshop/
+ABRAC / Remesp — URL cadastrada (https://abriq.org.br/noticias/35/) não permitiu confirmar vínculo com a REMESP nem localizar evento/curso individual. Pendência de validação da entidade e da URL; não substituir por página de outra associação.
+Comunidade Indústria 4.0 — não foi localizada página oficial individual, organizador identificável ou data futura verificável para as lives técnicas descritas no cadastro. Manter pendente.
+ABRAVA e ABRAVA/SENAI — duplicatas já verificadas em rodadas anteriores; nesta rodada não foi incluída nova atividade individual além das anteriormente anotadas.
+
+NOVAS ENTIDADES / FONTES COMPLEMENTARES
+ABIHPEC — Diálogos ABIHPEC: O Legado das COPs 2026 e os Próximos Passos, 02/12/2026, 15h–16h30, online, gratuito e aberto ao público. Página individual:
+https://abihpec.org.br/agenda_abihpec/dialogos-abihpec-o-legado-das-cops-2026-e-os-proximos-passos/
+ABIHPEC — Papo de Mercado ABIHPEC & Circana: Tendências, Comportamentos e Oportunidades para Beleza em 2027, 09/12/2026, 10h–11h, online. Gratuito para associados ABIHPEC/SIPATESP e membros do BeautyCare Brazil; condição/preço para demais participantes não confirmada. Página individual:
+https://abihpec.org.br/agenda_abihpec/papo-de-mercado-abihpec-circana-tendencias-comportamentos-e-oportunidades-para-beleza-em-2027/
+ABIPLAST — 43º Encontro Nacional do Plástico, 04/12/2026, São Paulo/SP. Página individual existe, mas apresenta somente título, data e local; preço e inscrição não foram confirmados:
+https://www.abiplast.org.br/eventos/43o-encontro-nacional-do-plastico-anote-na-agenda/
+ABIPLAST — Plástico Brasil 2027, 15–19/03/2027, São Paulo Expo; feira internacional do plástico, com mais de mil marcas esperadas e conteúdo técnico/workshops. Página individual do centro de exposições:
+https://www.saopauloexpo.com.br/pt/evento-spe/feira-plastico-brasil-2027/?occurrence=2027-03-15
+ABTCP — calendário indica Mesa Redonda sobre Tissue em 02/12/2026. A informação disponível está em calendário geral, sem página individual de evento/inscrição:
+https://www.abtcp.org.br/gallery
+ABTCP — catálogo da Universidade Setorial lista cursos e webinars; não foi possível confirmar, nesta consulta, turma futura individual com data/inscrição ativa:
+https://www.universidadesetorialabtcp.org.br/
+ABRACE Energia — 22º Congresso Brasileiro de Eficiência Energética, 16–17/11/2026, São Paulo, já realizado. A página localizada é agenda geral; não foi localizada página individual para este evento:
+https://abrace.org.br/eventos/
+ABRAMAN — Gestão de Paradas – Tópicos Avançados, 07–10/12/2026, EAD ao vivo; R$ 1.420 não associado / R$ 994 associado. Página individual:
+https://abramanoficial.org.br/academia/trilhas-de-conhecimento/curso-ead-ao-vivo/gestao-de-paradas-topicos-avancados
+ABRAMAN — MS Project aplicado à Manutenção II (Paradas e Otimizações), 08, 09, 15 e 16/12/2026, EAD ao vivo; R$ 1.420 / R$ 994. Página individual:
+https://abramanoficial.org.br/academia/trilhas-de-conhecimento/curso-ead-ao-vivo/ms-project-aplicado-a-manutencao-ii-paradas-e-otimizacoes
+ABRAMAN — Planejamento, Programação e Controle de Manutenção (PPCM), turmas 07–11/12/2026 (noturna) e 14–18/12/2026; EAD ao vivo; R$ 1.420 / R$ 994. Página individual:
+https://abramanoficial.org.br/academia/trilhas-de-conhecimento/curso-ead-ao-vivo/planejamento-programacao-e-controle-de-manutencao-ppcm
+ABRAMAN — Intensivo em Gestão de Ativos, 14–18/12/2026; EAD ao vivo; R$ 2.625 / R$ 1.837. Página individual:
+https://abramanoficial.org.br/academia/trilhas-de-conhecimento/curso-ead-ao-vivo/intensivo-em-gestao-de-ativos
+ABRAMAN — Fundamentos da Gestão de Ativos, 14–15/12/2026; EAD ao vivo; R$ 1.420 / R$ 994. Página individual:
+https://abramanoficial.org.br/academia/trilhas-de-conhecimento/curso-ead-ao-vivo/fundamentos-da-gestao-de-ativos
+ABRAMAN — Introdução à ISO 55001, 16/12/2026; EAD ao vivo; R$ 998 / R$ 698. Página individual:
+https://abramanoficial.org.br/academia/trilhas-de-conhecimento/curso-ead-ao-vivo/introducao-a-iso-55001
+ABRAMAN — Competências de Avaliador e Avaliação da Maturidade em Gestão de Ativos (preparatório CAMA), 17–18/12/2026; EAD ao vivo; R$ 998 / R$ 698. Página individual:
+https://abramanoficial.org.br/academia/trilhas-de-conhecimento/curso-ead-ao-vivo/competencias-de-avaliador-e-avaliacao-da-maturidade-em-gestao-de-ativos-preparatorio-exame-cama
+ABRAMAN — Análise de Falhas/RCA aparece no catálogo com indicação de próxima turma em 08/12, mas a página individual consultada informa “novas turmas em breve” e não exibe turma aberta; manter como divergência/pendência, sem considerar inscrição confirmada:
+https://abramanoficial.org.br/academia/trilhas-de-conhecimento/curso-ead-ao-vivo/analise-de-falhas-para-caracterizacao-e-explicitacao-de-causa-raiz-rca
+ABRAPCH — 10ª Conferência Nacional de PCHs e CGHs, 22–24/03/2027, CentroSul, Florianópolis/SC. Página individual com link de inscrição Sympla; preço não confirmado:
+https://abrapch.org.br/evento/10a-conferencia-nacional-de-pchs-e-cghs/
+ABREN — MBA Executivo Energia de Resíduos, parceria ABREN + IBMEC, início previsto em 15/02/2027, 384 horas-aula, 24 meses, online ao vivo + encontros presenciais em São Paulo, 20–40 vagas. Investimento informado: R$ 30.000 (ou 24 parcelas de R$ 1.250); pré-inscrição:
+https://abren.org.br/mba-energia-de-residuos/
+ABES-SP / AIDIS — Curso internacional Avanços em Saneamento Urbano, 09–11/12/2026, 9h–16h + visita técnica, presencial em São Paulo, 45 vagas. Gratuito para associados ABES com anuidade em dia e inscritos no Congresso AIDIS; preço para outros não confirmado. Certificado AIDIS/GSGS. Página individual e formulário:
+https://www.abes-sp.org.br/curso-internacional-e-gratuito-para-associados-abes-avancos-em-saneamento-urbano/
+Formulário: https://forms.gle/ (link de inscrição incorporado na página oficial; conferir o botão “Inscreva-se aqui”).
+ABRAFAC — agenda consultada mostra Summit em 25/11 e jantar de premiação em 26/11/2026, ambos já passados. Catálogo de cursos lista formações anteriores, sem nova turma futura confirmada:
+https://abrafac.org.br/eventos/
+https://abrafac.org.br/cursos/
+Fundacentro — Curso Básico de SST, temática Saúde do Trabalhador no SUS e nova lista de doenças do trabalho, 09–11/12/2026, 14h–18h, 12 horas, presencial em São Paulo e online/Moodle/YouTube; gratuito, aberto ao público, com certificação mediante frequência/avaliação. Página individual:
+https://www.gov.br/fundacentro/pt-br/comunicacao/doencas-do-trabalho-e-atencao-a-saude-no-sus-sao-foco-de-curso-da-fundacentro
+Fundacentro — calendário também lista evento em Curitiba em 03/12, Dia Internacional das Pessoas com Deficiência em 08/12 e XIII Semana da Pesquisa em 15–17/12. Na consulta, não foi recuperada página individual para essas três atividades; usar somente como agenda geral:
+https://www.gov.br/fundacentro/pt-br/centrais-de-conteudo/cursos-e-eventos/calendario-de-cursos-e-eventos-2026-1
+ABICAB — página de eventos encontrada exibe atividades de 2025; nenhuma atividade futura 2026/2027 com página individual foi confirmada:
+https://abicab.org.br/eventos/
+ABRAGEL — site institucional descreve grupos de trabalho e representação do setor, mas não foi localizada agenda futura ou curso/evento individual:
+https://abragel.org.br/
+ABIMCI — Semana Internacional da Madeira e atividades associadas ocorreram em 14–17/09/2026; data passada. Não foi localizada próxima turma/atividade futura individual:
+https://abimci.com.br/semana-internacional-da-madeira-reune-os-principais-eventos-da-industria-madeireira/
+CTI Renato Archer — XV Encontro de Tecnologia e Inovação, 18/11/2026, Campinas/SP, sobre bioengenharia e materiais avançados; já realizado. O CTI informa encontros mensais, mas a próxima data futura não estava publicada na consulta:
+https://www.gov.br/cti/pt-br/assuntos/eventos-e-cursos/encontros-de-tecnologia-e-inovacao
+LNCC — Workshop Instituto de IA – LNCC 2026, 11/12/2026, Petrópolis/RJ. Página individual informa 11h–21h30, mas a programação detalhada inicia às 8h; há divergência de horário dentro da própria página, confirmar com o organizador. Inscrições abertas:
+https://www.gov.br/lncc/pt-br/assuntos/eventos/seminarios/workshop-instituto-de-ia-lncc-2026/workshop-instituto-de-ia-lncc-2026
+SBM — Sociedade Brasileira de Metrologia: calendário online/aovivo lista Calibração de Instrumentos – Temperatura de Contato, 30/11–01/12/2026, e Calibração de Instrumentos para Grandezas Elétricas, 01–03/12/2026. A página individual aberta pelo catálogo não expôs os detalhes de turma/preço; links individuais:
+https://metrologia.org.br/wpsite/presencial-calibracao-de-instrumentos-area-temperatura/
+https://metrologia.org.br/wpsite/pre_calibracao_instrumentos_grandezas_eletricas/
+Calendário/listagem:
+https://metrologia.org.br/wpsite/calendario_online_aovivo/
+ABRAMAT — não foi localizada página individual de curso/evento futuro em busca direcionada; manter pendente.
+ABT — Associação Brasileira de Tribologia: não foi localizada atividade futura com data e página individual verificáveis; manter pendente.
+
+============================================================
+RESUMO DA RODADA 8
+============================================================
+- Atividades futuras com página individual confirmada: ABIHPEC (2 encontros), ABIPLAST (Plástico Brasil 2027; a página do Encontro Nacional é individual, mas contém poucos detalhes), ABRAMAN (várias turmas), ABRAPCH (Conferência 2027), ABREN (MBA 2027), ABES-SP (curso de saneamento), Fundacentro (curso SST) e LNCC (workshop IA).
+- Atividades futuras identificadas apenas em agenda/listagem: ABTCP (Tissue em 02/12), Fundacentro (outras datas do calendário) e SBM (detalhes individuais incompletos).
+- Atividades passadas/históricas ou sem evidência futura: Interform, ABRACE Energia, ABRAFAC, ABICAB, ABIMCI, CTI Renato Archer.
+- Pendências de identidade/URL ou de comprovação: INT, ABRAC/Remesp, Comunidade Indústria 4.0, ABRAGEL, ABRAMAT e ABT.
+- As atividades, preços e condições devem ser reconfirmados diretamente com os organizadores antes de eventual publicação/inscrição, pois datas, vagas e valores podem mudar.
+- Nenhum registro de fontes.json ou eventos.json foi alterado nesta rodada; somente este relatório foi atualizado.
