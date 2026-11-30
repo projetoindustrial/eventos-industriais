@@ -533,3 +533,128 @@ RESUMO DA RODADA 10
 - Atividades futuras com destaque: ABTCP SAFE (03/12), Omron ACE 4/V+ (02/12), Introdução à Automação Industrial SENAI (04–09/12), SAPE UERJ (15–17/12), Grupo Lean 40º Fórum (março/2027), Lean Institute Brasil Formação Lean Indústria (março/2027; turma individual divergente), e radar de feiras 2027.
 - Não usar páginas gerais de calendário, hubs Even3, Sympla ou catálogos como se fossem landing pages individuais; sempre manter identificada a natureza do link e atribuir corretamente a organização.
 - Nenhuma alteração foi feita em fontes.json ou eventos.json nesta rodada; somente o relatório TXT foi atualizado.
+
+
+============================================================
+CICLO DE SPRINTS 11 A 13 — EXECUTADOS EM LOTE
+Data de referência: 30/11/2026
+============================================================
+A partir deste ciclo, a auditoria passa a ser organizada por Sprints temáticos. Três Sprints executados no mesmo ciclo, abrangendo associações industriais, treinamento técnico, automação/qualidade e energia/mineração/infraestrutura. Agenda geral e catálogo não substituem página individual.
+
+------------------------------------------------------------
+SPRINT 11 — ASSOCIAÇÕES INDUSTRIAIS E CAPACITAÇÃO SETORIAL
+------------------------------------------------------------
+Instituições: ABIMO, ABENDI, ABIFA, ABRACO, ABRAPCH.
+
+ABIMO — NR-1 na Prática: Gestão dos Riscos Psicossociais, 11, 12, 18 e 19/01/2027, online via Zoom, 12h, R$ 625, 20 vagas, material e certificado. Página individual:
+https://abimo.org.br/?cursos=nr1012027
+Preço promocional até 30/11/2026.
+
+ABIMO — Desgaste em Implantes Ortopédicos: Segurança e Desempenho, 13/01, 20/01, 17/02, 24/02, 03/03, 10/03, 17/03 e 24/03/2027, online, 16h, R$ 1.130, 20 vagas, certificado. Conteúdo de tribologia, superfícies e simulação laboratorial. Página individual:
+https://abimo.org.br/?cursos=dio012027
+Preço promocional até 30/11/2026.
+
+ABIMO — CAPA: Como Tratar Não Conformidades com Eficácia, 14, 15, 20 e 21/01/2027, online, 12h, R$ 860 promocional. Página individual não recuperada; a agenda/catalogo é apenas referência:
+https://abimo.org.br/cursos/agenda-de-cursos/
+
+ABIMO — Outras turmas do 1º trimestre de 2027: UDI (18–20/01); Códigos de Eventos Adversos do IMDRF (19–20/01); Tecnovigilância Básico (01–04/02); Dossiê Técnico de Dispositivos Médicos (02, 04, 16 e 18/02); Gestão da Qualidade/Auditores Internos/BPF (15–24/02); Investigação Clínica (16, 18, 23 e 25/02); Avaliação de Risco Toxicológico (17 e 19/02); Qualificação de Equipamentos Térmicos (24–25/02); Fundamentos de Licitações (02–05/03); Revisão Sistemática da Literatura (09, 11, 16 e 18/03); Gerenciamento de Risco de Dispositivos Médicos Intensivo (15–24/03). Valores promocionais indicados no catálogo entre R$ 438 e R$ 1.350. Páginas individuais precisam ser extraídas do catálogo antes de cadastrar:
+https://abimo.org.br/cursos/agenda-de-cursos/
+
+ABENDI — Treinamento de Inspetor de Equipamentos (IEQ) 2027, nova estrutura de 554h + 64h bônus, semipresencial, início previsto em 29/03/2027, com atividades presenciais em São Paulo/SP, Canoas/RS e Rio de Janeiro/RJ. Inscrições anunciadas como abertas; link encontrado é notícia explicativa, não formulário individual:
+https://www1.abendi.org.br/blog-abendi-digital-ieq-2027-conheca-as-mudancas-no-treinamento-de-inspetor-de-equipamentos-da-abendi/
+ABENDI — Calendário de exames teóricos de certificação 2027 para petróleo, petroquímico, químico e siderúrgico. Janeiro: N1/N2 em São Paulo (16/01), Rio (22/01), Recife (23/01), Maceió (29/01), Fortaleza (30/01). Calendário geral, não evento individual:
+https://www.abendici.org.br/programacao-de-atividades/2027/certificacao.html
+
+ABIFA — ABIFA Capacita 2027 inclui fundição, ferramentais, IA, metalurgia, qualidade e gestão. Notícia e catálogo gerais, sem permalink individual por turma:
+https://abifa.org.br/site/abifa-capacita-programacao-de-novos-cursos-para-2027-ja-se-encontra-disponivel/
+https://abifa.org.br/site/cursos/
+
+ABRACO — Inspetor de Pintura Industrial Nível 1: 18/01/2027 híbrido/noturno (inscrições em breve); 08/03/2027 presencial em São Paulo (inscrições abertas); 05/04/2027 presencial em Salvador (inscrições abertas). 88h. Página de listagem por curso, não página individual de cada turma:
+https://abraco.org.br/tipocurso/cursos-abraco/
+
+ABRAPCH — 10ª Conferência Nacional de PCHs e CGHs, 22–24/03/2027, CentroSul, Florianópolis/SC. Página individual com inscrição; preço não confirmado:
+https://abrapch.org.br/evento/10a-conferencia-nacional-de-pchs-e-cghs/
+
+------------------------------------------------------------
+SPRINT 12 — AUTOMAÇÃO, QUALIDADE, MANUTENÇÃO E TREINAMENTO TÉCNICO
+------------------------------------------------------------
+Instituições: ABB Robótica, Orkan Automação Industrial, IQA/Academia IQA, Kalatec.
+
+ABB Robótica — Programação I OmniCore (BRR301), 14–18/12/2026, Sorocaba/SP; catálogo indicava 6 vagas.
+Agenda/catálogo:
+https://app2.edoobox.com/br/ABBBR/Treinamento
+ABB — Operação Básica IRC5 (BRR200), 18–19/01 e 25–26/01/2027, Sorocaba/SP; Manutenção Mecânica IRB6700 (BRR220), 20–22/01, Sorocaba; Programação I IRC5 (BRR201), 27–29/01, Sorocaba. Página de módulo:
+https://app2.edoobox.com/br/ABBBR/Treinamento%20de%20Opera%C3%A7%C3%A3o%20-%20IRC5/Course.ed.cc0df486479a_7646923277.Opera%C3%A7%C3%A3o%20B%C3%A1sica%20IRC5%20-%20BRR200
+A reserva só é confirmada após e-mail de confirmação e envio de pedido de compras. Vagas mostradas no sistema podem mudar.
+ABB — Fevereiro/2027: Operação Básica IRC5 (01–02/02 e 15–16/02), Manutenção Elétrica IRC5 (03–05/02), entre outras:
+https://app2.edoobox.com/br/ABBBR/Treinamentos%20Programa%C3%A7%C3%A3o
+
+Orkan — STEP7 300/400 Básico (Manager), 18–29/01/2027, presencial em São Bernardo do Campo/SP, 19h–22h; TIA Portal 1500/1200 Básico, 18–29/01, EAD ao vivo, 19h–22h. Página individual do curso TIA Portal:
+https://www.orkan.com.br/cursos/tia-portal-basico
+Agenda completa:
+https://www.orkan.com.br/cursos
+Orkan — Fevereiro/2027: STEP7 básico em Joinville (01–05/02); ControlLogix e TIA Portal básicos em São Bernardo do Campo (01–05/02); ControlLogix avançado EAD (10–12/02); TIA Portal avançado EAD (15–19/02); STEP7 avançado (22–26/02). A agenda possui links por programa, mas não necessariamente uma página por turma/data:
+https://www.orkan.com.br/cursos
+
+IQA — APQP – Planejamento Avançado da Qualidade do Produto + Plano de Controle, 02–04/12/2026, online, 24h, R$ 1.870 individual / R$ 1.775 por pessoa para grupos de 3+. Página individual:
+https://academiaiqa.org.br/treinamento/apqp-planejamento-avancado-da-qualidade-do-produto-3a-edicao-plano-de-controle-1a-edicao-24h/
+IQA — IATF 16949 – Qualificação de Auditor de 1ª e 2ª Parte (ID211), 02–04/12/2026, online, 24h, R$ 2.495 individual / R$ 2.375 em grupo. Página individual:
+https://academiaiqa.org.br/treinamento/iatf-16949-qualificacao-de-auditor-de-1a-e-2a-parte/
+IQA — VDA 2 – Garantia da Qualidade de Fornecimentos, 03–04/12, online, 16h, R$ 1.825 / R$ 1.730 em grupo; agenda:
+https://academiaiqa.org.br/calendario-de-treinamentos/
+IQA — Outras turmas em dezembro: Automotive SPICE 4.0 (07–08/12, R$ 1.550), PPCP (09–10/12, R$ 1.405), Interpretação de Certificados de Calibração (10–11/12, R$ 731,50), LFMEA (14–15/12, R$ 1.025).
+IQA — Janeiro/2027: PFMEA AIAG-VDA (08/01, R$ 1.020); VDA Ferramentas da Qualidade para Auditores (11–12/01, R$ 1.370); CDX (11/01, R$ 875); Plano de Controle (26/01, R$ 1.050); VDA 6.8 (26–29/01, R$ 4.655); Incerteza de Medição em Pesagem (26–29/01, R$ 1.100); FMEA AIAG-VDA Básico (27–29/01, R$ 1.365). Março/maio também têm PFMEA, CQI 29, MSA e ISO 31000. Agenda e links individuais:
+https://academiaiqa.org.br/calendario-de-treinamentos/
+
+Kalatec — agenda lista Intermach (13–16/07/2027), Semana Industrial Mineira (14–17/09), Fispal (22–25/06) e EXPOMAFE (04–08/05). Não foi localizada turma futura individual da própria Kalatec; página é agenda geral:
+https://www.kalatec.com.br/eventos/
+Treinamentos online de servo motores (29/10) e CLP/IHM (27/10) encontrados na agenda são passados.
+
+------------------------------------------------------------
+SPRINT 13 — MINERAÇÃO, ENERGIA E INFRAESTRUTURA INDUSTRIAL
+------------------------------------------------------------
+Entidades/organizadores: IBRAM, Brasil Mineral (agenda setorial), Compass/SIC, ABRAPCH, calendário setorial de feiras.
+
+IBRAM — DIVERSIBRAM 2027, 07/04/2027, Belo Horizonte/MG, gratuito e sujeito à disponibilidade de lugares. Página individual oficial:
+https://ibram-eventos.com.br/event-landing-page/264/pt
+Informação complementar:
+https://brasilmineral.com.br/eventos/diversibram-2027
+
+IBRAM — Tailings Brazil 2027, 05–06/05/2027, Belo Horizonte/MG, 9h–17h30. Página individual de inscrição: não associado R$ 2.480 (1º lote até 31/01/2027); associado IBRAM R$ 1.612; ingresso 1 dia R$ 1.240; estudantes e profissionais 60+ R$ 1.240:
+https://ibram-eventos.com.br/enrollment/P/tailings-brazil-2027/268
+Informação complementar:
+https://brasilmineral.com.br/eventos/tailings-brazil-2027
+
+IBRAM — Congresso Internacional de Direito Minerário 2027, 02–03/06/2027, São Paulo; consta na agenda oficial, mas página individual não recuperada:
+https://ibram.org.br/eventos/
+IBRAM — Seminário Internacional de Minerais Críticos e Estratégicos, 18–19/08/2027, Brasília; consta na agenda oficial, página individual pendente:
+https://ibram.org.br/eventos/
+
+Brasil Mineral — BRAMINVEST 2027, 17–19/02/2027, Centro de Convenções de Goiânia/GO. Congresso de investimento em ativos minerais, com workshops, rodadas de negócios e conteúdo técnico sobre industrialização de minerais críticos. Organizador: Expert Brasil Mining, em parceria com ABPM e Brasil Mineral. Página individual:
+https://brasilmineral.com.br/eventos/braminvest-2027
+Inscrições/valores geridos pelo organizador:
+https://braminvest.com.br/
+
+Compass — Simpósio Internacional da Confiabilidade (SIC 2027), 09–11/06/2027, Actuall Convention Hotel, Contagem/Belo Horizonte/MG. Engenharia da confiabilidade, gestão de ativos, eficiência operacional, cases e conteúdo técnico. Página oficial individual:
+https://simposiodeconfiabilidade.com.br/
+Preço/inscrição ainda não confirmados na página consultada.
+
+ABRAPCH — 10ª Conferência Nacional de PCHs e CGHs, 22–24/03/2027, Florianópolis/SC; registrada também no Sprint 11:
+https://abrapch.org.br/evento/10a-conferencia-nacional-de-pchs-e-cghs/
+
+RADAR DE FEIRAS E CONGRESSOS 2027 — datas de calendário, validar sempre com o organizador:
+Fertilizer Latino Americano (17–20/01, Rio); BRAMINVEST (17–19/02, Goiânia); Marmomac Brazil (02–04/03, São Paulo); Plástico Brasil (15–19/03, São Paulo); FEICON (06–09/04, São Paulo); Intermodal South America (13–15/04, São Paulo); Automec (20–24/04, São Paulo); Agrishow (26–30/04, Ribeirão Preto); EXPOMAFE (04–08/05, São Paulo); FCE Pharma (08–10/06, data estimada, São Paulo); Fispal Tecnologia/TecnoCarne (22–25/06, São Paulo); Intermach (13–16/07, Joinville); Intersolar South America (24–26/08, São Paulo); FIEE/Febrava (14–17/09, São Paulo); EXPOSIBRAM (20–23/09, Belém); Metalurgia (21–24/09, Joinville); ABRAFATI Show (28–30/09, São Paulo); Mercopar (19–22/10, data estimada, Caxias do Sul); OTC Brasil e Fenasan (26–28/10, Rio e São Paulo); Wire Brasil/Tubotech (27–29/10, São Paulo); M&T Expo (16–19/11, São Paulo).
+Fontes de descoberta/calendário, não substituir por landing pages individuais:
+https://fornecedores.ind.br/feiras-industriais/
+https://www.zappevents.com.br/feiras/setor/industria
+
+------------------------------------------------------------
+RESUMO EXECUTIVO DO CICLO 11–13
+------------------------------------------------------------
+- Três Sprints foram pesquisados no mesmo ciclo.
+- Sprint 11: ABIMO, ABENDI, ABIFA, ABRACO e ABRAPCH.
+- Sprint 12: ABB Robótica, Orkan, IQA/Academia IQA e Kalatec.
+- Sprint 13: IBRAM, Brasil Mineral, Compass/SIC e radar de feiras setoriais.
+- Páginas individuais confirmadas: ABIMO NR-1 e tribologia; ABB módulo IRC5; Orkan TIA Portal; IQA APQP e IATF; DIVERSIBRAM; Tailings Brazil; BRAMINVEST; SIC 2027; ABRAPCH.
+- Agendas/catálogos que exigem cuidado: ABENDI exames, ABIFA Capacita, ABRACO catálogo, IQA calendário, Kalatec, IBRAM agenda e calendários agregadores.
+- Nenhum registro de fontes.json ou eventos.json foi alterado. Somente este relatório TXT foi atualizado.
