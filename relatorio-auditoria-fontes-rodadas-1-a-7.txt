@@ -409,3 +409,127 @@ RESUMO DA RODADA 9
 - Divergências ou ressalvas: SENAI CETIQT tem datas conflitantes; ABM oferece cursos por demanda sem data fixa; alguns eventos FIEP/FIESC são promovidos por parceiros/órgãos públicos e não devem ser atribuídos à federação; Sympla é plataforma e não organizador.
 - Os eventos de dezembro estão próximos à data de referência; confirmar vagas, inscrições, valores e eventuais alterações diretamente com o organizador.
 - Nenhuma alteração foi feita em fontes.json ou eventos.json nesta rodada; somente este relatório foi atualizado.
+
+
+============================================================
+RODADA 10 — AMPLIACAO DE FONTES E ATIVIDADES (30/11/2026)
+============================================================
+Nesta rodada foram ampliadas as fontes para entidades de melhoria contínua, automação, celulose e papel, ensino profissional, mineração, química, engenharia e tecnologia. Diferenciar página individual, agenda geral e anúncio secundário. A data de referência permanece 30/11/2026.
+
+1) ABTCP — Associação Brasileira Técnica de Celulose e Papel
+Webinar de lançamento ABTCP SAFE, 03/12/2026, 14h–15h, online via Zoom, gratuito e aberto ao público. Apresenta programa de capacitação em segurança industrial para celulose e papel, NRs, fábricas, paradas gerais e operação. Página individual de inscrição Sympla; produtor indicado é ABTCP / Universidade Setorial:
+https://www.sympla.com.br/evento-online/webinar-abtcp-safe/3661603
+
+2) Lean Institute Brasil
+Workshop Fundamentos do Lean, 01–02/12/2026, presencial, São Paulo/SP, 12h. Página de calendário com acesso aos detalhes/inscrição, mas o link individual não foi recuperado nesta consulta:
+https://www.lean.org.br/leanweb/calendario-treinamentos-lean?modalidade=presencial
+Programa Prático de Formação Lean – Indústria, turma indicada no calendário para 07–08/12/2026, online ao vivo, 24h. A página individual de programa, porém, informa próxima turma em 05/03 (março/2027), duração de 4 meses, 112h, investimento ativo de R$ 9.490 (2º lote até 14/12/2026) e inscrições até 03/03/2027. Há divergência entre o calendário (turma 07/12/2026) e a página individual (próxima turma março/2027); não assumir que a turma de dezembro está confirmada sem validação:
+https://www.lean.org.br/leanweb/leanweb/programa-formacao-lean-industria/2
+Calendário:
+https://www.lean.org.br/leanweb/calendario-treinamentos-lean?modalidade=presencial
+
+3) HDI Brasil
+Treinamento de certificação internacional Inteligência Artificial para Centros de Suporte (HDI IA), 01–02/12/2026, online ao vivo, 9h–18h (horário de Brasília), R$ 3.193, parcelável em até 12 vezes sem juros; descontos para grupos de 2 a 4 (5%), 5 a 8 (8%) e 9+ (10%). Página de calendário com ficha completa e inscrição; não foi localizado permalink separado da turma:
+https://www.hdibrasil.com.br/cursos/calendario-de-cursos
+
+4) Omron Eletrônica do Brasil
+Treinamento online Software ACE 4 e Programação V+ para os Robôs Fixos, 02/12/2026, 8h, em ambiente de simulação. Página individual do evento:
+https://www.yatari.com.br/encontros/ext-9dd31f670ce9c12b3f06
+A página informa que o conteúdo é oferecido pela Omron; a plataforma Yatari reúne os dados do encontro.
+Treinamento Programação de CLP em Simulação com IHM – Plataforma CX-One, 07/12/2026, listado como online no hub Even3; página individual não foi recuperada nesta rodada.
+Treinamento Programação de IHM da família NB, 09/12/2026, listado como online; página individual pendente.
+Treinamento Programação de MAC em Simulação com IHM – Plataforma Sysmac Studio, 10/12/2026, listado como online; página individual pendente.
+O hub Even3 lista as quatro datas e títulos; usar como descoberta, não como página individual:
+https://www.even3.com.br/s/eventos/categoria/engenharias/modalidade/online/
+
+5) Prefeitura de Pirassununga / SENAI-SP
+Curso gratuito Introdução à Automação Industrial, 04–09/12/2026, 18h30–21h30, 12h, presencial no SENAI Pirassununga – Atílio Favaro. Requisitos: Ensino Fundamental completo, idade mínima 16 anos e conhecimentos básicos de informática. Inscrições por formulário online; vagas limitadas:
+https://www.pirassununga.sp.gov.br/noticias/comunicado/curso-gratuito-introducao-a-automacao-industrial
+Formulário:
+https://forms.cloud.microsoft/r/9mfxukeGta
+Curso gratuito Fundamentos de Instrumentação e Controle, 27/11–03/12/2026, 18h30–21h30, 14h, presencial no SENAI Pirassununga. Requisitos incluem conclusão do curso de Introdução à Automação Industrial ou experiência/conhecimento equivalente, Ensino Fundamental completo e idade mínima 16 anos. A página indicava inscrições online; confirmar disponibilidade pois a turma já começou:
+https://www.pirassununga.sp.gov.br/noticias/comunicado/curso-gratuito-do-senai-fundamentos-de-instrumentacao-e-controle
+Formulário:
+https://forms.cloud.microsoft/r/Wc3KC7TxRX
+
+6) Prefeitura de Sorocaba / Uniten / SENAI
+Programa de cursos gratuitos de qualificação profissional, com vagas anunciadas para turmas de dezembro/2026 a fevereiro/2027. Cursos diretamente ligados à indústria:
+- Leitura e Interpretação de Desenho Técnico Mecânico, 02/12/2026–19/02/2027, 60h, quartas e sextas, 18h–22h, Uniten.
+- Leitura e Interpretação de Desenho Técnico Mecânico Aplicada ao Setor Aeroespacial, 02/12/2026–19/02/2027, 60h, quartas e sextas, 13h–17h, Uniten.
+- Metrologia Aplicada à Mecânica, 01/12/2026–23/02/2027, 60h, terças e quintas, 13h–17h, Uniten.
+- Metrologia Dimensional Aplicada ao Setor Aeroespacial, 01/12/2026–23/02/2027, 60h, terças e quintas, 18h–22h, Uniten.
+- Soldador de Tubulação de Eletrodo Revestido em Aço Carbono, 05/12/2026–06/02/2027, 48h, sábados, 8h–17h, SENAI Itavuvu.
+- Soldagem de Manutenção, 01/12/2026–23/02/2027, 60h, terças e quintas, 13h–17h, SENAI Itavuvu.
+- Polimento Técnico Automotivo, 01/12/2026–02/02/2027, 40h, terças e quintas, 18h–22h, SENAI Itavuvu.
+A notícia indica 20 vagas por curso e requisitos de idade mínima de 16 anos e Ensino Fundamental completo, com exigências adicionais para polimento automotivo. O prazo geral de inscrição divulgado era até 26/11/2026, portanto já expirou na data de referência; as turmas são listadas para fins de monitoramento, mas não anunciar como inscrição aberta sem confirmação de vagas remanescentes.
+Página da notícia (listagem de cursos, não páginas individuais):
+https://noticias.sorocaba.sp.gov.br/em-parceria-com-o-senai-e-senac-uniten-lanca-16-novos-cursos-gratuitos-de-qualificacao-profissional-com-inicio-ainda-em-2026/
+
+7) IPEN / CNEN
+Evento Terras Raras: História e Novas Perspectivas de Separação e Purificação, 01/12/2026, 14h–16h, presencial no Auditório Prof. Dr. Rômulo Ribeiro Pieroni, Cidade Universitária, São Paulo. Evento gratuito, com palestras e mesa-redonda sobre separação/purificação de terras raras. A página oficial informa prazo de inscrição até 27/11/2026 às 17h, já encerrado na data de referência; manter como evento futuro com inscrição encerrada, não oportunidade aberta:
+https://www.gov.br/ipen/pt-br/assuntos/mais-noticias/evento-mostra-tecnologias-disponiveis-no-brasil-para-separacao-e-purificacao-de-terras-raras
+
+8) Núcleo Caetité / palestra de mineração
+Palestra online Terras Raras: O Futuro da Mineração e a Transição Energética, 01/12/2026, 19h30–21h, com o engenheiro de minas André Carlos Silva. Página individual Even3:
+https://www.even3.com.br/s/eventos/terras-raras-o-futuro-da-mineracao-e-a-transicao-energetica-802322/
+Responsável listado: Coordenadoria de Projetos – Núcleo Caetité. Preço não informado na página consultada.
+
+9) UERJ — II SAPE, Semana Acadêmica de Petróleo e Energia
+II SAPE UERJ, 15–17/12/2026, online e gratuito, com certificado. Programação inclui palestras e minicursos sobre matrizes energéticas, sustentabilidade, geologia/geofísica, PD&I, operações e manutenção. Organizado por estudantes de engenharia da UERJ. Página individual:
+https://www.even3.com.br/sape-uerj-segunda-semana-academica-de-petroleo-e-energia-uerj-809302/
+
+10) Grupo Lean
+39º Fórum Nacional de Lean, 02/12/2026, Recife/PE, Mar Hotel. A página consultada é a agenda do organizador; link individual não recuperado nesta rodada:
+https://grupolean.com.br/eventos/
+Lean Tour Musashi, 03/12/2026, Igarassu/PE; Lean Tour Unilever, 03/12/2026, Ipojuca/PE; Workshop Quebra Zero – da Análise de Falhas às 5 Medidas para Quebra Zero, 01/12/2026, Cabo de Santo Agostinho/PE, na Aché Laboratórios Farmacêuticos. Os três constam na agenda geral, sem link individual recuperado:
+https://grupolean.com.br/eventos/
+40º Fórum Nacional de Lean, 22–23/03/2027, Vitória/ES, Golden Tulip Porto Vitória. Agenda geral:
+https://grupolean.com.br/eventos/
+Mesa Redonda Lean: Atvos, 27/01/2027, São Paulo/SP; Mesa Redonda Lean: Lear, 10/07/2027, Caçapava/SP. Agenda geral:
+https://grupolean.com.br/eventos/
+
+11) Workshop Inteligência Artificial Aplicada à Química
+Workshop online da Fator de Impacto Academy, com aulas de 30/11 a 03/12/2026, 19h–21h. Conteúdo de Python, Pandas, visualização de dados e modelos introdutórios de regressão/classificação com scikit-learn, aplicado a dados químicos. Inscrição gratuita oferece acesso ao vivo, notebooks e certificado de 6 horas; opções pagas incluem gravações e materiais adicionais. Página individual:
+https://www.even3.com.br/inteligencia-artificial-aplicada-a-quimica-804324/
+Nota: a página de busca do hub mostrava a data de 30/11 como início; a página individual confirma três aulas até 03/12. Atividade já iniciada na data de referência, mas ainda com sessões subsequentes.
+
+12) ONS / UFF — atualização de evento em andamento
+1º Simpósio Nacional de Transformação Energética e Digital, 30/11–02/12/2026, Auditório do ONS, Cidade Nova, Rio de Janeiro. Página individual confirma inscrições abertas e programação sobre IA aplicada, big data/open data setorial, subestações digitais, monitoramento/automação, cibersegurança e PD&I. Minicursos práticos em 30/11 e mesas-redondas nos dois dias seguintes:
+https://snted.ons.org.br/
+Observação: evento já começou na data de referência, mas segue até 02/12; verificar se ainda há credenciamento/inscrição disponível.
+
+13) Outras oportunidades de feiras e congressos para 2027 — radar, ainda sem páginas individuais confirmadas
+Calendário setorial secundário aponta:
+- Fertilizer Latino Americano 2027, 17–20/01, Rio de Janeiro/RJ.
+- DINAME 2027, 14–19/02, Manaus/AM.
+- MRO Latin America 2027, 17–18/02, Rio de Janeiro/RJ.
+- Plástico Brasil 2027, 15–19/03, São Paulo/SP.
+- EXPOMAFE 2027, 04–08/05, São Paulo/SP.
+- FCE Pharma 2027, 08–10/06, São Paulo/SP (data estimada).
+- Fispal Tecnologia 2027 e TecnoCarne 2027, 22–25/06, São Paulo/SP.
+- Intermach 2027, 13–16/07, Joinville/SC.
+- Mec Show 2027, 05–07/08, Serra/ES (data estimada).
+- Intersolar South America 2027, 24–26/08, São Paulo/SP.
+- EXPOSIBRAM 2027, 20–23/09, Belém/PA.
+- Metalurgia 2027, 21–24/09, Joinville/SC.
+- Mercopar 2027, 19–22/10, Caxias do Sul/RS.
+- OTC Brasil 2027, 26–28/10, Rio de Janeiro/RJ (data estimada).
+- Fenasan 2027, 26–28/10, São Paulo/SP.
+- M&T Expo 2027, 16–19/11, São Paulo/SP.
+Fontes secundárias de descoberta (não usar como página individual de inscrição):
+https://www.zappevents.com.br/feiras/setor/industria
+https://fornecedores.ind.br/feiras-industriais/
+Datas e locais devem ser confirmados nos sites oficiais dos organizadores antes de cadastro definitivo.
+
+14) Fontes adicionais sem evento individual futuro confirmado nesta rodada
+Não foram adicionadas atividades individuais verificáveis de ABIPLA, ABRAGEL, ABRAMAT ou ABT nesta busca. Permanecem pendentes, sem inferir ausência de oferta.
+
+============================================================
+RESUMO DA RODADA 10
+============================================================
+- Páginas individuais recuperadas: ABTCP SAFE (Sympla), Omron ACE 4/V+ (Yatari), curso Introdução à Automação Industrial (Prefeitura/SENAI com formulário), IPEN/CNEN (evento terras raras), palestra Terras Raras (Even3), SAPE UERJ (Even3), IA Aplicada à Química (Even3), ONS/UFF (site próprio).
+- Páginas com dados de turma e inscrição, mas em calendário/listagem: HDI Brasil, Lean Institute Brasil, Grupo Lean e SENAI/Uniten Sorocaba.
+- Eventos com prazo de inscrição encerrado ou já iniciados: cursos Uniten/SENAI Sorocaba (prazo divulgado até 26/11), IPEN Terras Raras (inscrições até 27/11), IA Aplicada à Química (começou 30/11), ONS/UFF (começou 30/11), Fundamentos de Instrumentação e Controle (começou 27/11).
+- Atividades futuras com destaque: ABTCP SAFE (03/12), Omron ACE 4/V+ (02/12), Introdução à Automação Industrial SENAI (04–09/12), SAPE UERJ (15–17/12), Grupo Lean 40º Fórum (março/2027), Lean Institute Brasil Formação Lean Indústria (março/2027; turma individual divergente), e radar de feiras 2027.
+- Não usar páginas gerais de calendário, hubs Even3, Sympla ou catálogos como se fossem landing pages individuais; sempre manter identificada a natureza do link e atribuir corretamente a organização.
+- Nenhuma alteração foi feita em fontes.json ou eventos.json nesta rodada; somente o relatório TXT foi atualizado.
