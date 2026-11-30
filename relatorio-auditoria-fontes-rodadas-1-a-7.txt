@@ -1262,3 +1262,99 @@ RESUMO EXECUTIVO DO CICLO 20–22
 - Fontes secundárias de radar: Agenda Mineral, CRQ-MG e GRM Engenharia. Não usar como link de inscrição.
 - Preços confirmados/estimados: Sindusfarma Jornada dos Medicamentos (R$ 3.600 associados / R$ 7.200 não associados); Biomedicina in Rio lote 1 (R$ 200 estudantes não associados / R$ 450 profissionais não associados); ITAL Cultivo Celular (estimado R$ 750). Demais valores não publicados ou não recuperados.
 - Nenhum arquivo fontes.json ou eventos.json foi alterado. Somente o relatório TXT cumulativo foi atualizado.
+
+
+============================================================
+CICLO DE SPRINTS 23 A 25 — EXECUTADOS EM LOTE
+Data de referência: 30/11/2026
+============================================================
+Links de calendários secundários são fontes de descoberta, não links individuais de inscrição. Páginas próprias e agendas gerais estão classificadas separadamente.
+
+------------------------------------------------------------
+SPRINT 23 — ENERGIA ELÉTRICA, RENOVÁVEIS, TRANSMISSÃO E DISTRIBUIÇÃO
+------------------------------------------------------------
+1) SENDI 2027 — XXVI Seminário Nacional de Distribuição e Inovação de Energia Elétrica + ExpoSENDI. 14–18/06/2027, Transamerica Expo Center, São Paulo/SP. Realização Instituto ABRADEE; temas: smart grids, transição energética, IA aplicada, regulação, trabalhos técnicos e segurança operacional. Página oficial individual: https://sendi.org.br/exposendi/ . A página publica programação preliminar e endereço. Preço de visitante não localizado; há contato para patrocínio/expositores.
+
+2) ENASE 2027 — 24ª edição, Encontro Nacional dos Agentes do Setor Elétrico. 16–17/06/2027, Hotel Windsor Oceânico, Barra da Tijuca, Rio de Janeiro/RJ. Encontro de negócios e conteúdo sobre geração, transmissão, distribuição, comercialização e regulação. Página oficial individual: https://www.enase.com.br/ . A página oferece interesse/patrocínio 2027; preço de participação não divulgado.
+
+3) Brazil Windpower 2027. 19–21/10/2027, São Paulo/SP. Congresso e feira eólica onshore/offshore promovidos pela ABEEólica. Página oficial individual: https://abeeolica.org.br/eventos/brazil-windpower-2027/ . Preço/inscrição de visitante não identificado.
+
+4) Encontro de Negócios ABEEólica 2027. 18/03/2027, Rio de Janeiro/RJ. Página individual: https://abeeolica.org.br/eventos/encontro-de-negocios-2027/ . Agenda oficial da associação: https://abeeolica.org.br/categoria/eventos/eventos-abeeolica/ . Preço e inscrição não identificados.
+
+5) Encontro Nacional ABSOLAR 2026. 02–03/12/2026, São Paulo/SP. Encontro da cadeia solar, com conteúdo, exposição e rodadas de negócios. Agenda oficial: https://eventos.absolar.org.br/agenda-2025/ . Página apresenta “SAVE THE DATE”, sem permalink individual, horário ou preço. Data próxima; validar com ABSOLAR.
+
+6) ABSOLAR Meeting, Storage Leaders, H2V e Armazenamento. A ABSOLAR mantém séries/roadshows sobre geração distribuída, mercado livre, hidrogênio verde e armazenamento, mas a agenda consultada não mostra datas brasileiras futuras de 2027. Catálogo: https://eventos.absolar.org.br/ . Monitorar; não criar atividades com data não publicada.
+
+7) 10ª Conferência Nacional de PCHs e CGHs. 22–24/03/2027, Florianópolis/SC. Conferência sobre pequenas centrais hidrelétricas, governança, investimentos e sustentabilidade. Fonte secundária: https://saneagora.com.br/agenda-eventos-oportunidades/ . Página individual/inscrição pendentes.
+
+8) Carbon Summit 2027. 04–05/05/2027, Curitiba/PR. Congresso de carbono e sustentabilidade, listado em agenda setorial: https://www.zappevents.com.br/feiras/setor/energia . Página do organizador não recuperada; radar secundário.
+
+9) Fórum de Mobilidade Elétrica 2027. 04–05/05/2027, Curitiba/PR. Listado em https://www.zappevents.com.br/feiras/setor/energia . Página individual e inscrições pendentes.
+
+10) Hyvolution Brasil 2027. 16–17/06/2027, Centro de Convenções Distrito Anhembi, São Paulo/SP. Evento de hidrogênio e cadeia de valor H2. Fonte de agenda: https://www.zappevents.com.br/feiras/setor/energia . Página oficial brasileira não localizada; validar datas com organizador.
+
+11) InterBESS Energy Storage Brasil 2027. 23–24/06/2027, Fortaleza/CE. Evento de armazenamento de energia. Fonte de agenda: https://www.zappevents.com.br/feiras/setor/energia . Página individual/inscrição pendentes.
+
+Nota: ENASE (16–17/06) e SENDI (14–18/06) são eventos diferentes, embora ocorram na mesma semana.
+
+------------------------------------------------------------
+SPRINT 24 — ÁGUA, SANEAMENTO, MEIO AMBIENTE E RESÍDUOS
+------------------------------------------------------------
+1) FIEMA Brasil 2027 — 11ª Feira de Negócios, Tecnologia e Conhecimento em Meio Ambiente. 18–20/05/2027, Parque de Eventos/Fundaparque, Bento Gonçalves/RS. Organizada pela Fundação Proamb; soluções para águas, efluentes, resíduos e energia. Página oficial: https://www.fiema.com.br/a-feira . Arena de Inovação (18–20/05, 9h–20h), com talks, painéis, pitches, mais de 30 startups e palestras gratuitas: https://www.fiema.com.br/eventos/arena-inovacao . Inscrição de visitantes: https://www.fiema.com.br/visitantes . Preço de visitação não identificado.
+
+2) IFAT Brasil 2027 — Feira Internacional de Tecnologias Ambientais. 23–25/06/2027, Expo Center Norte, São Paulo/SP, 13h–20h. Água e esgoto, drenagem, resíduos, biogás e waste-to-energy. Página oficial individual: https://ifatbrasil.com.br/ . Preço de credenciamento não localizado.
+
+3) 34º Congresso Brasileiro de Engenharia Sanitária e Ambiental (CBESA) + FITABES 2027. 08–11/08/2027, Centro de Convenções Poeta Ronaldo Cunha Lima, João Pessoa/PB. Congresso ABES e Feira Internacional de Tecnologias de Saneamento Ambiental. Página oficial: https://congressoabes.com.br/ . Data/local: https://congressoabes.com.br/data-local/ . Inscrições e preços: https://congressoabes.com.br/inscricoes/ . Lote 1 até 31/05/2027: profissional superior/técnico R$ 1.146,42 sócio / R$ 1.639,38 não sócio; nível médio R$ 836,89 / R$ 1.192,28; estudante R$ 395,51 / R$ 567,48. Envio de resumos até 03/12/2026: https://congressoabes.com.br/trabalhos-tecnicos/orientacoes-fase1/
+
+4) ECO Expo 2027 — Feira de Gestão de Resíduos Sólidos. 19–21/10/2027, Expo Center Norte, São Paulo/SP, 13h–20h. Resíduos, reciclagem, limpeza pública, saneamento urbano e energia sustentável. Página localizada: https://ecoexpo-staging.agenciabalteus.com.br/ . Reservas de área para expositores abertas. Atenção: endereço está em subdomínio staging; confirmar domínio definitivo antes de usar como link público de credenciamento. Preço não informado.
+
+5) FENASAN 2027 + 38º Encontro Técnico AESabesp. 26–28/10/2027, Expo Center Norte, São Paulo/SP. Feira e encontro técnico de saneamento, tecnologia, equipamentos e operação. Notícia oficial AESabesp confirma lançamento e datas: https://aesabesp.org.br/2026/10/02/ . Agenda setorial: https://saneamentoambiental.com.br/eventos . Página individual oficial de inscrição não recuperada.
+
+6) XV Congresso Brasileiro de Regulação — ABAR. 26–28/10/2027, Ulysses Centro de Convenções, Brasília/DF. Congresso de agências reguladoras, incluindo saneamento. Agenda: https://saneamentoambiental.com.br/eventos . Página individual ABAR/inscrição não recuperada; fonte secundária.
+
+7) 2027 Ocean Decade Conference. 07–09/04/2027, Pier Mauá, Rio de Janeiro/RJ. Ciência oceânica e sustentabilidade marinha. Fonte secundária: https://agendadefeiras.com.br/feiras/setor/meio-ambiente-saneamento . Página oficial/inscrição pendentes.
+
+8) InterPore2027 — 19th Annual Meeting. 10–13/05/2027, Windsor Barra Hotel, Rio de Janeiro/RJ. Meios porosos, recursos hídricos, geociências, energia e engenharia ambiental. Fonte: https://agendadefeiras.com.br/feiras/setor/meio-ambiente-saneamento . Página individual InterPore não recuperada.
+
+9) 3º Congresso Internacional de Resíduos e Saneamento (CIRS Búzios) 2027. 18–22/10/2027, Hotel Atlântico Búzios, Armação dos Búzios/RJ. Fonte: https://agendadefeiras.com.br/feiras/setor/meio-ambiente-saneamento . Página individual/inscrição pendentes.
+
+10) Congresso Nacional Universalizar — Aesbe 42 anos. 08–10/12/2026, Centro de Eventos do Ceará, Fortaleza/CE. Encontro das companhias estaduais de saneamento, painéis técnicos e exposição. Agenda: https://saneamentoambiental.com.br/eventos . Página individual Aesbe não recuperada.
+
+11) III Sanea Brasil — Congresso Internacional de Saneamento Rural. 07–09/12/2026, Juazeiro/BA. Fonte: https://laboratoriodaagua.com.br/eventos/ . Página individual oficial não recuperada.
+
+12) IV Simpósio de Meio Ambiente e Tecnologias Sustentáveis na Amazônia. 15–17/12/2026, Belém/PA. Fonte: https://agendadefeiras.com.br/feiras/setor/meio-ambiente-saneamento . Página oficial/inscrição não recuperada.
+
+------------------------------------------------------------
+SPRINT 25 — TELECOMUNICAÇÕES, DATA CENTERS, INFRAESTRUTURA DIGITAL E CIBERSEGURANÇA
+------------------------------------------------------------
+1) Abrint Global Congress (AGC) 2027. Abertura 26/04/2027; feira e congresso 27–29/04/2027, Distrito Anhembi, São Paulo/SP. Evento da Associação Brasileira de Provedores de Internet e Telecomunicações, com conectividade, redes, regulação e tecnologia. Página oficial: https://abrint.com.br/eventos/abrint-global-congress-2027/ . Site do evento: https://agc.abrint.com.br/ . Notícia oficial de 27/11/2026 confirma datas e abertura da comercialização de espaços: https://abrint.com.br/noticias/abrint-global-congress-2027-fortalece-seu-papel-como-hub-de-tecnologia-inovacao-e-negocios-na-america-latina/ . Chamada pública para palestrantes até 22/01/2027: https://abrint.com.br/noticias/abrint-lanca-chamada-publica-para-a-programacao-do-agc-2027/ . Preço de ingresso não identificado.
+
+2) Abrint Nordeste 2027. 28/10/2027, data indicada na agenda oficial: https://abrint.com.br/nossos-eventos/ . Local, horário, página individual e inscrição ainda não divulgados.
+
+3) Data Center World Brasil 2027. 05–07/10/2027, São Paulo Expo, São Paulo/SP. Feira e congresso de data centers e infraestrutura digital, organizada pela Informa Markets; inclui energia, UPS, baterias, refrigeração, conectividade, segurança e operação. Página oficial: https://datacenterworldbrasil.com.br/ . Pré-registro de visitação e interesse no congresso disponíveis; preço não confirmado.
+
+4) Futurecom 2027. 05–07/10/2027, São Paulo Expo, São Paulo/SP. Congresso e exposição de telecom, conectividade, 5G/6G, IoT, IA, cloud, cibersegurança, soberania e indústrias digitais. Página oficial: https://www.futurecom.com.br/ . FAQ: https://www.futurecom.com.br/faq/ . Evento presencial e pago; valor varia conforme ingresso e congresso. Horários: congresso 9h–18h e exposição 10h–20h. Futurecom e Data Center World Brasil ocorrem simultaneamente.
+
+5) Data Centers, AI & Cloud Summit 2027 — 4ª edição. 15/04/2027, São Paulo/SP, 8h–17h, conforme Guia Tele.Síntese: https://eventos.telesintese.com.br/event_listing_category/eventos-data-centers/ . Página individual do organizador/inscrição não recuperada; manter como agenda setorial.
+
+6) Smart City Expo Curitiba 2027. 17–19/03/2027, Arena da Baixada, Curitiba/PR, conforme Guia Tele.Síntese: https://eventos.telesintese.com.br/ . Página individual oficial/inscrição não recuperada.
+
+7) Abramulti 2027. 31/03–01/04/2027, Expominas, Belo Horizonte/MG. Evento para provedores de internet/telecom, listado no Guia Tele.Síntese: https://eventos.telesintese.com.br/ . Página individual oficial/inscrição pendentes.
+
+8) EdTechs 2027 — 5ª edição. 23/03/2027, Brasília/DF. Listado no Guia Tele.Síntese: https://eventos.telesintese.com.br/ . Relação mais ampla com tecnologia/educação; não priorizar como evento industrial de telecom.
+
+9) MWC Barcelona 2027. 01–04/03/2027, Barcelona, Espanha. Evento internacional de conectividade/telecom listado na agenda Abrint: https://abrint.com.br/nossos-eventos/ . Fora do Brasil; não incluir na agenda nacional sem opção de eventos internacionais.
+
+10) DCD Connect Brasil 2026. 03–05/11/2026, Sheraton São Paulo WTC Hotel. Evento já realizado na data de referência; registrar apenas como histórico. Fonte: https://eventos.telesintese.com.br/event_listing_category/eventos-data-centers/
+
+------------------------------------------------------------
+RESUMO EXECUTIVO DO CICLO 23–25
+------------------------------------------------------------
+- Sprint 23: SENDI 2027; ENASE 2027; Brazil Windpower 2027; Encontro de Negócios ABEEólica; Encontro Nacional ABSOLAR 2026; radar de PCH/CGH, carbono, mobilidade elétrica, hidrogênio e BESS.
+- Sprint 24: FIEMA Brasil; Arena de Inovação FIEMA; IFAT Brasil; 34º CBESA/FITABES; ECO Expo; FENASAN; Congresso Brasileiro de Regulação; Ocean Decade Conference; InterPore; CIRS Búzios; Universalizar; Sanea Brasil; Simpósio Amazônia.
+- Sprint 25: Abrint Global Congress; Abrint Nordeste; Data Center World Brasil; Futurecom; Data Centers AI & Cloud Summit; Smart City Expo Curitiba; Abramulti.
+- Páginas oficiais individuais mais sólidas: SENDI; ENASE; Brazil Windpower; Encontro de Negócios ABEEólica; FIEMA/Arena de Inovação; IFAT Brasil; 34º CBESA/FITABES (inclui inscrição e preços); Abrint Global Congress; Data Center World Brasil; Futurecom.
+- Agendas secundárias/pendentes: PCH/CGH, Carbon Summit, Fórum Mobilidade Elétrica, Hyvolution, InterBESS, XV Congresso ABAR, Ocean Decade, InterPore, CIRS Búzios, Universalizar, Sanea Brasil, Simpósio Amazônia, Data Centers AI & Cloud Summit, Smart City Expo Curitiba e Abramulti.
+- Preços confirmados: 34º CBESA/FITABES (tabela por categoria/associação); Futurecom (evento pago, valores dependem do ingresso); Arena de Inovação FIEMA (palestras gratuitas). Demais valores não publicados ou não recuperados.
+- Atenção: página da ECO Expo está em subdomínio staging; confirmar endereço final. Agenda ABSOLAR apresenta SAVE THE DATE sem permalink individual.
+- Nenhum arquivo fontes.json ou eventos.json foi alterado. Somente o relatório TXT cumulativo foi atualizado.
