@@ -1057,3 +1057,208 @@ RESUMO EXECUTIVO DO CICLO 17–19
 - Fontes secundárias/pendentes: Logistique, IAME Brazil, Bio Soluções para o Agro, Fruit Attraction SP, DATAGRO, Smart City Expo Curitiba e Web Summit Rio.
 - Preços não foram inferidos quando não publicados; confirmar no organizador antes de divulgar inscrições.
 - Nenhum arquivo fontes.json ou eventos.json foi alterado. Somente o relatório TXT cumulativo foi atualizado.
+
+
+============================================================
+CICLO DE SPRINTS 20 A 22 — EXECUTADOS EM LOTE
+Data de referência: 30/11/2026
+============================================================
+Pesquisa em três frentes. A classificação separa página individual, calendário oficial e fonte secundária. Não usar agendas gerais como links de inscrição.
+
+------------------------------------------------------------
+SPRINT 20 — MINERAÇÃO, SIDERURGIA, METALURGIA E MATERIAIS
+------------------------------------------------------------
+1) Metalurgia 2027 — Feira e Congresso Internacional de Tecnologia para Fundição, Siderurgia, Forjaria, Alumínio & Serviços. 21–24/09/2027, Expoville, Joinville/SC, 13h–20h. Organizada pela Messe Brasil; inclui Congresso CINTEC, rodada de negócios e workshops. Página oficial:
+https://metalurgia.com.br/
+Preço de visitante não identificado.
+
+2) SPCI-XIV — Simpósio Internacional sobre Ciência e Processamento de Ferro Fundido. 19–22/09/2027, Joinville/SC, paralelo à Metalurgia 2027. Organizado pela Tupy em parceria com SENAI SC, com inscrição própria. O site da Metalurgia aponta para o simpósio, mas o URL individual não foi recuperado:
+https://metalurgia.com.br/
+Status: confirmado pela organização da feira; link próprio pendente.
+
+3) EXPOSIBRAM 2027 — Expo & Congresso Brasileiro de Mineração. 20–23/09/2027, Hangar Centro de Convenções & Feiras da Amazônia, Belém/PA. Promovida pelo IBRAM. Página oficial individual:
+https://exposibram2027.ibram.org.br/
+Preço/credenciamento não identificado. Nota: há um bloco de texto reaproveitado na página que cita Expominas BH; o cabeçalho principal indica Belém/PA, a confirmar com o organizador.
+
+4) XXXI ENTMME — Encontro Nacional de Tratamento de Minérios e Metalurgia Extrativa. 17–21/10/2027, Águas de Lindóia/SP. Congresso técnico-científico sobre cominuição, concentração, hidro e pirometalurgia e meio ambiente. Página individual:
+https://brasilmineral.com.br/eventos/entmme-2027
+Site do organizador indicado na ficha: https://www.entmme.org/
+Local exato e inscrições em breve.
+
+5) BRASMIN 2027 — IV Feira da Indústria da Mineração. 15–17/06/2027, Centro de Convenções da PUC, Goiânia/GO. Consta em agenda do CRQ-MG e Agenda Mineral:
+https://www.crqmg.org.br/eventos
+https://brasilmineral.com.br/eventos
+Página individual/inscrição não recuperada; tratar como radar.
+
+6) 14º Congresso Brasileiro de Mina a Céu Aberto e Mina Subterrânea (CBMINA 2027). 13–15/07/2027, Belo Horizonte/MG. Promovido pelo IBRAM; agenda oficial confirma datas e local:
+https://ibram.org.br/noticia/ibram-lanca-agenda-de-eventos-2027/
+Página individual pendente.
+
+7) Seminário Internacional de Minerais Críticos e Estratégicos 2027. 18–19/08/2027, Brasília/DF. Promovido pelo IBRAM, com foco em minerais críticos, transição energética e novas demandas tecnológicas. Agenda oficial:
+https://ibram.org.br/noticia/ibram-lanca-agenda-de-eventos-2027/
+Landing page individual pendente.
+
+8) Tailings Brazil 2027. 05–06/05/2027, Belo Horizonte/MG. Gestão de rejeitos, tecnologias e segurança de barragens/pilhas. Página individual:
+https://ibram-eventos.com.br/enrollment/P/tailings-brazil-2027/268
+
+9) DIVERSIBRAM 2027. 07/04/2027, Belo Horizonte/MG. Diversidade, equidade e inclusão na mineração. Página individual:
+https://ibram-eventos.com.br/event-landing-page/264/pt
+
+10) Marmomac Brazil 2027. 02–04/03/2027, São Paulo/SP. Feira de rochas naturais. Consta na Agenda Mineral:
+https://brasilmineral.com.br/eventos
+Página oficial/inscrição individual não recuperada.
+
+11) Congresso Internacional de Direito Minerário 2027. 02–03/06/2027, São Paulo/SP. Agenda oficial IBRAM:
+https://ibram.org.br/eventos/
+Página individual pendente.
+
+------------------------------------------------------------
+SPRINT 21 — FARMACÊUTICA, QUÍMICA FINA, COSMÉTICOS E BIOTECNOLOGIA
+------------------------------------------------------------
+1) Curso Insumos Farmacêuticos Ativos (IFA) — Cadeia Produtiva, Suprimentos, Desenvolvimento, Qualificação de Fornecedores e Requisitos Regulatórios. Início 25/02/2027, online ao vivo, seis meses, 119h. Realização ABiquifi e Instituto Racine, apoio ABIFINA e CFQ. Notícia oficial detalhada:
+https://abiquifi.org.br/indice-de-noticia/abiquifi-e-instituto-racine-lancam-curso-intensivo-sobre-ifa-com-foco-em-cadeia-produtiva-qualificacao-de-fornecedores-e-regulacao/
+Inscrição via Instituto Racine; notícia informa racine.com.br, cursos@racine.com.br e WhatsApp (11) 3670-3499. Preço não divulgado. Não há permalink individual de matrícula recuperado.
+
+2) Sindusfarma — Jornada dos Medicamentos: da Regulação ao Mercado. 05/03–18/06/2027, online, 41h. R$ 3.600 associados / R$ 7.200 não associados. Calendário:
+https://sindusfarma.org.br/programa-educacional/calendario-atividades
+Agenda detalhada:
+https://sindusfarma.org.br/programa-educacional/programacao
+A página de inscrições abertas indicava inscrições encerradas no momento da consulta:
+https://sindusfarma.org.br/programa-educacional
+Status: calendário/ficha institucional, sem página individual confirmada.
+
+3) Sindusfarma — Oficina Prêmio Bumerangue: Gestão de Pessoas, janeiro/2027, online; data exata/preço pendentes. Agenda:
+https://sindusfarma.org.br/programa-educacional/programacao
+
+4) Sindusfarma — NR-1 e riscos psicossociais: prevenção, assédio e responsabilidades das lideranças, fevereiro/2027, online; dia/preço pendentes. Agenda:
+https://sindusfarma.org.br/programa-educacional/programacao
+
+5) Sindusfarma — Workshop Implementação do Common Technical Document (CTD) no Brasil, abril/2027, online; dia/preço/link individual pendentes:
+https://sindusfarma.org.br/programa-educacional/calendario-atividades
+
+6) Sindusfarma — Validação Analítica 360°, abril/2027, presencial/online, 13h; data/preço pendentes:
+https://sindusfarma.org.br/programa-educacional/calendario-atividades
+
+7) Sindusfarma — Aplicação de IA para Processos Regulatórios, agosto/2027; data exata/preço pendentes:
+https://sindusfarma.org.br/programa-educacional/calendario-atividades
+
+8) Sindusfarma — III Seminário Novos Materiais Sustentáveis na Indústria Farmacêutica, setembro/2027, presencial, 8h; data/preço pendentes:
+https://sindusfarma.org.br/programa-educacional/calendario-atividades
+
+9) Sindusfarma — TECHDAY 2027: Transformação Tecnológica na Indústria Farmacêutica, novembro/2027, presencial, 9h; data/preço pendentes:
+https://sindusfarma.org.br/programa-educacional/calendario-atividades
+
+10) FCE Pharma 2027 — feira e Arena Talk Science. 08–10/06/2027, São Paulo Expo, São Paulo/SP, 11h–19h. Arena com palestras gratuitas e programação contínua para visitantes credenciados. Página individual da Arena:
+https://fcepharma.com.br/arena-talk-science/
+Site da feira:
+https://fcepharma.com.br/
+Preço de credenciamento não confirmado.
+
+11) FCE Cosmetique 2027. 08–10/06/2027, São Paulo Expo, São Paulo/SP, 11h–19h. Feira cosmética; inclui Congresso Brasileiro de Cosmetologia, Arena Talk Science, Innovation Challenge e pavilhão aerossol. Páginas oficiais:
+https://fcecosmetique.com.br/visitar/
+https://fcecosmetique.com.br/experiencias/
+Preço de credenciamento não confirmado.
+
+12) Congresso Consulfarma 2027. 01–03/07/2027, Distrito Anhembi, São Paulo/SP. Evento de farmácia magistral, cosmetologia, nutrição e estética; anuncia cerca de 90 cursos e palestras. Página oficial:
+https://congresso.consulfarma.com/
+Políticas do evento confirmam datas e formatos:
+https://congresso.consulfarma.com/politicas-do-evento
+Preços variam por passe/curso e não foram consolidados.
+
+13) Business Integration Symposium (BIS 2027). 29/04/2027, São Paulo/SP, 08h30–17h30, presencial com transmissão digital exclusiva para convidados VIP. Encontro de inovação e competitividade da indústria cosmética. Página oficial:
+https://businessintegration.com.br/
+Preço/inscrição não identificados.
+
+14) Biomedicina in Rio 2027. 21–24/04/2027, Riocentro, Rio de Janeiro/RJ. Reúne congresso de educação em biomedicina, congresso regional, saúde estética e Encontro Carioca. Página individual:
+https://biomedicinainrio27.com.br/
+Lote 1: estudantes não associados R$ 200; biomédicos e outras especialidades não associados R$ 450. Inscrições anunciadas como “em breve”. Temas incluem atuação do biomédico na indústria, biologia molecular, toxicologia e pesquisa.
+
+15) 12º Congresso Brasileiro de Cultura de Tecidos de Plantas (12º CBCTP). 27/09–01/10/2027, Centro de Convenções, Campos dos Goytacazes/RJ. Promovido pela ABCTP; palestras, minicursos e trabalhos sobre biotecnologia vegetal, micropropagação, edição gênica, IA e bioprodução. Página individual UENF:
+https://eventos.uenf.br/event/12o-congresso-brasileiro-de-cultura-de-tecidos-de-plantas/
+Preço/inscrições não identificados.
+
+16) ITAL — Curso Cultivo Celular: Metodologias Essenciais e Aplicações na Pesquisa, Biotecnologia e Medicina. 16–18/03/2027, 08h–18h, 16h, valor estimado R$ 750. Agenda oficial detalhada:
+https://www.ital.org.br/eventos
+Botão “Saiba mais”, mas permalink individual não recuperado.
+
+17) CRQ-MG — PROMEDICON 2027 (International Conference and Exhibition on Progressive Medicinal Chemistry). 12–14/04/2027. Agenda CRQ-MG:
+https://www.crqmg.org.br/eventos
+Página individual do organizador, local e inscrição não recuperados.
+
+------------------------------------------------------------
+SPRINT 22 — MANUTENÇÃO INDUSTRIAL, CONFIABILIDADE, SEGURANÇA E FACILITIES
+------------------------------------------------------------
+1) SQL Brasil — Análise de Falhas na Prática. 16, 18, 23 e 25/02/2027, online ao vivo, 12h, 19h–22h. Agenda com botão de inscrição:
+https://www.sqlbrasil.com.br/cursos
+Preço não identificado.
+
+2) SQL Brasil — Introdução ao RCM na Prática. 09, 11, 16 e 18/03/2027, online ao vivo, 12h, 9h–12h:
+https://www.sqlbrasil.com.br/cursos
+
+3) SQL Brasil — Análise de Falhas na Prática. 06, 08, 13 e 15/04/2027, online ao vivo, 12h, 19h–22h:
+https://www.sqlbrasil.com.br/cursos
+
+4) SQL Brasil — Formação Facilitador RCM. 26–30/04/2027, presencial, 40h, 8h–17h:
+https://www.sqlbrasil.com.br/cursos
+Local e preço devem ser confirmados na inscrição.
+
+5) SQL Brasil — Gestão de Riscos na Prática. 04, 06, 11 e 13/05/2027, online ao vivo, 12h, 19h–22h:
+https://www.sqlbrasil.com.br/cursos
+
+6) SQL Brasil — Gestão de Ativos na Prática. 01, 03, 08 e 10/06/2027, online ao vivo, 12h, 19h–22h:
+https://www.sqlbrasil.com.br/cursos
+
+7) SQL Brasil — Semana de Confiabilidade. 14–18/06/2027, presencial: Análise de Falhas (14–15/06) e Confiabilidade Avançada (16–18/06), 8h–17h. Cada curso tem inscrição própria:
+https://www.sqlbrasil.com.br/cursos
+
+8) SQL Brasil — Formação Facilitador RCM. 23–27/08/2027, presencial, 40h, 8h–17h:
+https://www.sqlbrasil.com.br/cursos
+
+9) SQL Brasil — Semana de Confiabilidade. 13–17/09/2027, presencial: Análise de Falhas (13–14/09) e Confiabilidade Avançada (15–17/09), 8h–17h:
+https://www.sqlbrasil.com.br/cursos
+
+10) SQL Brasil — Introdução ao RCM na Prática. 05, 07, 14 e 19/10/2027, online ao vivo, 12h, 19h–22h:
+https://www.sqlbrasil.com.br/cursos
+
+11) SQL Brasil — Gestão de Ativos na Prática. 19, 21, 26 e 28/10/2027, online ao vivo, 12h, 9h–12h:
+https://www.sqlbrasil.com.br/cursos
+
+12) SPE Comitê Técnico O&M — 1º Workshop de Transformação Digital em O&M. 17–18/02/2027, local a definir. IoT, gêmeos digitais, analytics e automação. Agenda oficial:
+https://www.spectom.org/eventos
+Link “Saiba mais” individual não recuperado; preço não divulgado.
+
+13) SPE Comitê Técnico O&M — Simpósio de Segurança Operacional. 20–21/04/2027, local a definir. Segurança de processos, barreiras, riscos e cultura de segurança. Agenda:
+https://www.spectom.org/eventos
+Link individual e preço pendentes.
+
+14) IFM Summit São Paulo 2027. 08/04/2027, 09h30–18h, AMCHAM Business Center, São Paulo/SP. Gestão de facilities na era dos agentes de IA, palestras, workshops e startups. Agenda HUB RBM:
+https://www.omfhub.com/eventos
+Inscrição pelo cadastro do HUB; landing page externa individual e preço não identificados.
+
+15) Expo Proteção e Emergência 2027. 24–26/08/2027, São Paulo Expo, São Paulo/SP. Feira de SST, emergência e proteção contra incêndio, com seminários. Organizada por Proteção Publicações, apoio ANIMASEG e ABRASEG. Fonte de agenda:
+https://www.grmengenharia.com/agenda
+Página oficial/inscrição não recuperada; validar com organizador.
+
+16) EXPOMAFE 2027. 04–08/05/2027, São Paulo Expo, São Paulo/SP. Feira de máquinas-ferramenta e automação, robótica, soldagem, corte e metrologia. Informa Markets, iniciativa ABIMAQ. Fonte:
+https://www.grmengenharia.com/agenda
+Consultar o organizador para credenciamento; não é curso de manutenção.
+
+17) Tubotech 2027. 27–29/10/2027, São Paulo Expo, São Paulo/SP. Feira de tubos, válvulas, bombas, conexões e componentes, com área de soldagem. Fiera Milano Brasil. Fonte:
+https://www.grmengenharia.com/agenda
+Landing page individual e credenciamento não recuperados.
+
+18) SQL Brasil — Gestão de Risco na Prática. 08, 10, 15 e 17/12/2026, online ao vivo, 12h, 19h–22h. Agenda:
+https://www.sqlbrasil.com.br/cursos
+Preço não identificado.
+
+------------------------------------------------------------
+RESUMO EXECUTIVO DO CICLO 20–22
+------------------------------------------------------------
+- Sprint 20: Metalurgia, SPCI-XIV, EXPOSIBRAM, ENTMME, BRASMIN, CBMINA, Seminário de Minerais Críticos, Tailings Brazil, DIVERSIBRAM, Marmomac e Congresso de Direito Minerário.
+- Sprint 21: curso IFA ABiquifi/Racine; Sindusfarma; FCE Pharma; FCE Cosmetique; Congresso Consulfarma; BIS; Biomedicina in Rio; 12º CBCTP; ITAL Cultivo Celular; PROMEDICON.
+- Sprint 22: SQL Brasil (RCM, falhas, riscos e ativos); SPE O&M; IFM Summit; Expo Proteção; EXPOMAFE; Tubotech.
+- Páginas individuais identificadas: Metalurgia 2027; EXPOSIBRAM 2027; ENTMME 2027; Biomedicina in Rio; 12º CBCTP; Congresso Consulfarma; BIS; FCE Pharma Arena Talk Science; FCE Cosmetique; Tailings Brazil; DIVERSIBRAM.
+- Calendários sem permalink individual: Sindusfarma, SQL Brasil, SPE O&M, IBRAM para CBMINA e Seminário de Minerais Críticos, CRQ-MG/PROMEDICON.
+- Fontes secundárias de radar: Agenda Mineral, CRQ-MG e GRM Engenharia. Não usar como link de inscrição.
+- Preços confirmados/estimados: Sindusfarma Jornada dos Medicamentos (R$ 3.600 associados / R$ 7.200 não associados); Biomedicina in Rio lote 1 (R$ 200 estudantes não associados / R$ 450 profissionais não associados); ITAL Cultivo Celular (estimado R$ 750). Demais valores não publicados ou não recuperados.
+- Nenhum arquivo fontes.json ou eventos.json foi alterado. Somente o relatório TXT cumulativo foi atualizado.
