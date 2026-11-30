@@ -1,0 +1,200 @@
+[
+ {
+  "instituicao": "ABES",
+  "tema": "Engenharia sanitária e ambiental; saneamento; CBESA",
+  "vertical": "Meio Ambiente e Sustentabilidade",
+  "formato": "Webinar/Evento",
+  "modo": "presencial",
+  "selo": "verificar",
+  "certificado": "A confirmar",
+  "url": "https://abes-dn.org.br/calendar/",
+  "destaque": false
+ },
+ {
+  "instituicao": "CBIC",
+  "tema": "Indústria da construção; Conexão CBIC; ENIC",
+  "vertical": "Construção Civil e Estruturas",
+  "formato": "Webinar/Evento",
+  "modo": "presencial",
+  "selo": "verificar",
+  "certificado": "A confirmar",
+  "url": "https://cbic.org.br/",
+  "destaque": false
+ },
+ {
+  "instituicao": "ABIPLAST",
+  "tema": "Plásticos; reciclagem; Plastics Recycling Show; Encontro Nacional do Plástico",
+  "vertical": "Química e Materiais",
+  "formato": "Webinar/Evento",
+  "modo": "presencial",
+  "selo": "verificar",
+  "certificado": "A confirmar",
+  "url": "https://www.abiplast.org.br/eventos/",
+  "destaque": false
+ },
+ {
+  "instituicao": "CIGRE-Brasil",
+  "tema": "Setor elétrico; SNPTEE; colóquios técnicos",
+  "vertical": "Energia e Eletricidade",
+  "formato": "Webinar/Evento",
+  "modo": "presencial",
+  "selo": "verificar",
+  "certificado": "A confirmar",
+  "url": "https://cigre.org.br/proximos-eventos/eventos-nacionais/",
+  "destaque": false
+ },
+ {
+  "instituicao": "SAE BRASIL",
+  "tema": "Engenharia automotiva e mobilidade; simpósios; cursos",
+  "vertical": "Automotivo e Mobilidade",
+  "formato": "EAD + Webinar/Evento",
+  "modo": "presencial",
+  "selo": "verificar",
+  "certificado": "A confirmar",
+  "url": "https://saebrasil.org.br/agenda-geral/",
+  "destaque": false
+ },
+ {
+  "instituicao": "IPETEC",
+  "tema": "Inspeção não destrutiva; qualificação profissional",
+  "vertical": "Manutenção e Confiabilidade",
+  "formato": "EAD + Webinar/Evento",
+  "modo": "online",
+  "selo": "pago",
+  "certificado": "A confirmar",
+  "url": "https://profissional.ipetec.com.br/curso/qualificacao-profissional-em-inspecao-nao-destrutiva-em-equipamentos-e-estruturas/",
+  "destaque": false
+ },
+ {
+  "instituicao": "Tractian",
+  "tema": "Manutenção preditiva; monitoramento; webinars",
+  "vertical": "Manutenção e Confiabilidade",
+  "formato": "Webinar/Evento",
+  "modo": "online",
+  "selo": "verificar",
+  "certificado": "A confirmar",
+  "url": "https://tractian.com/events/hub",
+  "destaque": false
+ },
+ {
+  "instituicao": "WEG (CentroWEG / CTC)",
+  "tema": "Motores; inversores; painéis; formação técnica",
+  "vertical": "Eletrônica de Potência e Acionamentos",
+  "formato": "EAD + Webinar/Evento",
+  "modo": "online",
+  "selo": "verificar",
+  "certificado": "A confirmar",
+  "url": "https://www.weg.net/institutional/BR/pt/news/corporativo/centroweg-abre-inscricoes-para-novos-cursos-de-formacao-profissional",
+  "destaque": false
+ },
+ {
+  "instituicao": "Schneider Electric (Centro de Treinamento)",
+  "tema": "Automação; distribuição elétrica; energia crítica; refrigeração",
+  "vertical": "Automação Industrial",
+  "formato": "EAD + Webinar/Evento",
+  "modo": "online",
+  "selo": "verificar",
+  "certificado": "A confirmar",
+  "url": "https://www.se.com/br/pt/work/services/training/cooling-offers/",
+  "destaque": false
+ },
+ {
+  "instituicao": "Rockwell Automation (Brasil)",
+  "tema": "Automação; catálogo de cursos; Learning+",
+  "vertical": "Automação Industrial",
+  "formato": "EAD + Webinar/Evento",
+  "modo": "online",
+  "selo": "verificar",
+  "certificado": "A confirmar",
+  "url": "https://www.rockwellautomation.com/pt-br/support/workforce-development-training/training-course-catalog.html",
+  "destaque": false
+ },
+ {
+  "instituicao": "IMAM",
+  "tema": "Logística; supply chain; S&OP; estoques; microlearning",
+  "vertical": "Logística e Movimentação",
+  "formato": "EAD + Webinar/Evento",
+  "modo": "online",
+  "selo": "verificar",
+  "certificado": "A confirmar",
+  "url": "https://www.imam.com.br/",
+  "destaque": false
+ },
+ {
+  "instituicao": "ABTCP",
+  "tema": "Celulose e papel; Universidade Setorial; congresso",
+  "vertical": "Papel e Celulose",
+  "formato": "EAD + Webinar/Evento",
+  "modo": "presencial",
+  "selo": "pago",
+  "certificado": "A confirmar",
+  "url": "https://www.abtcp.org.br/",
+  "destaque": false
+ },
+ {
+  "instituicao": "iBEM (Congresso Internacional de Engenharia de Manutenção)",
+  "tema": "Engenharia de manutenção; confiabilidade",
+  "vertical": "Manutenção e Confiabilidade",
+  "formato": "Webinar/Evento",
+  "modo": "presencial",
+  "selo": "verificar",
+  "certificado": "A confirmar",
+  "url": "https://ibemenergy.com/pt/release/",
+  "destaque": false
+ },
+ {
+  "instituicao": "Informa Markets (EXPOMAFE, FEIMEC, Intermodal, Fispal Tecnologia)",
+  "tema": "Feiras industriais: máquinas, logística, alimentos",
+  "vertical": "Automação Industrial",
+  "formato": "Presencial",
+  "modo": "presencial",
+  "selo": "verificar",
+  "certificado": "A confirmar",
+  "url": "https://www.expomafe.com.br/",
+  "destaque": false
+ },
+ {
+  "instituicao": "Messe Brasil (Metalurgia, Intermach)",
+  "tema": "Feiras industriais em Joinville: metalurgia, usinagem, plásticos",
+  "vertical": "Siderurgia, Metalurgia e Fundição",
+  "formato": "Presencial",
+  "modo": "presencial",
+  "selo": "verificar",
+  "certificado": "A confirmar",
+  "url": "https://messebrasil.com.br/",
+  "destaque": false
+ },
+ {
+  "instituicao": "NürnbergMesse Brasil (FCE Pharma)",
+  "tema": "Feira da indústria farmacêutica",
+  "vertical": "Química e Materiais",
+  "formato": "Presencial",
+  "modo": "presencial",
+  "selo": "verificar",
+  "certificado": "A confirmar",
+  "url": "https://fcepharma.com.br/",
+  "destaque": false
+ },
+ {
+  "instituicao": "The smarter E South America (Intersolar)",
+  "tema": "Energia solar e armazenamento; feira e congresso",
+  "vertical": "Energia e Eletricidade",
+  "formato": "Presencial",
+  "modo": "presencial",
+  "selo": "verificar",
+  "certificado": "A confirmar",
+  "url": "https://www.intersolar.net.br/inicio",
+  "destaque": false
+ },
+ {
+  "instituicao": "Martin Group (Brasil Oil & Gas Summit)",
+  "tema": "Petróleo e gás; summit",
+  "vertical": "Óleo, Gás e Offshore",
+  "formato": "Presencial",
+  "modo": "presencial",
+  "selo": "verificar",
+  "certificado": "A confirmar",
+  "url": "https://brasiloilandgassummit.com/",
+  "destaque": false
+ }
+]
