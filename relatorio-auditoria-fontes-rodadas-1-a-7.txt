@@ -1,0 +1,185 @@
+RELATORIO DE AUDITORIA DE FONTES — EVENTOS INDUSTRIAIS
+Repositorio: projetoindustrial/eventos-industriais
+Data de referencia do levantamento: 30/11/2026
+Escopo: verificacao de cursos, webinars, treinamentos e eventos ligados a fontes cadastradas em fontes.json.
+Status: relatorio intermediario consolidado das rodadas 1 a 7.
+Observacao metodologica: homepage, agenda geral e catalogo nao sao tratados como pagina individual de evento. Quando nao foi localizada uma pagina individual, isso e indicado como pendencia. Datas passadas nao devem ser apresentadas como oportunidades futuras.
+Nenhum registro de fontes.json ou eventos.json foi alterado por este relatorio.
+
+============================================================
+RODADA 1
+============================================================
+ABCP — Programacao de cursos do 2o semestre de 2026; cursos online sobre concreto em setembro, outubro e novembro.
+Pagina de programacao: https://abcp.org.br/cursos-segundo-semestre-2026/
+ABENDI — 9o Encontro Profissionais N3, 13–14/11/2026, Sao Paulo; pago (R$ 60 a R$ 300).
+Pagina do evento: https://eventos.abendi.org.br/?pagina=evento&slug=9-encontro-profissionais-n3
+ABM — Curso online Siderurgia para Nao Siderurgistas, 03–30/11/2026, Teams.
+Pagina do curso: https://www.abmbrasil.com.br/curso/online-siderurgia-para-nao-siderurgistas-1
+CBCA — Cursos de estruturas de aco, vento e galpoes logisticos; cursos identificados em novembro/2026, valores R$ 460–600. A URL encontrada e agenda/listagem, nao pagina individual:
+https://www.cbca-acobrasil.org.br/site/cursos-ao-vivo.php
+ABRAVA — Webinar Sistemas de Exaustao para Churrasqueiras e Chamines em 24/11/2026. Pagina de agenda mensal:
+https://abrava.com.br/compromissos/categoria/eventos-abrava/2026-11/
+3M — Learning Academy global; nao comprova atividade especifica no Brasil.
+ABDI, ABIMAQ/INFORMAQ, ABRAMAN e ABRINSTAL — sem pagina individual de atividade futura confirmada nesta rodada; manter como pendentes, nao como fontes invalidas.
+
+============================================================
+RODADA 2
+============================================================
+CCEE — Webinar sobre liquidacao financeira em 27/11 e Encontro PLD em 30/11/2026; agenda institucional consultada.
+CETEM — Seminario Inovacao sem Muros, 12/11/2026, Rio de Janeiro; vagas limitadas, preco nao confirmado.
+CETESB — Curso Tecnicas de Investigacao de Areas Contaminadas: Agua Subterranea, 23/11–04/12/2026, R$ 1.500.
+CNI — Seminario em 11/11/2026; calendario com inconsistencias de apresentacao.
+Cognex — Cursos de visao de maquina; datas brasileiras pendentes.
+Danfoss — Portal e-lessons, cursos e webinars; calendario brasileiro pendente.
+Endress+Hauser — Event finder com ofertas tambem internacionais; atividade brasileira pendente.
+Fundacao Vanzolini — Turmas de cursos a partir de 30/11 e 01/12/2026; preco por turma nao confirmado.
+IBEC — Cursos de engenharia de custos, MS Project e BIM; ICEC World Congress em 24/11, Rio de Janeiro.
+IBP/UnIBP — 28o Encontro de Asfalto em 09/12/2026 e agenda de cursos/eventos 2027.
+
+============================================================
+RODADA 3
+============================================================
+Inmetro — Curso Validacao de Metodos Analiticos, 16/11–02/12/2026, online, R$ 900; inscricoes encerradas.
+IPT — Palestras online sobre agentes de IA em 30/11 e 07/12/2026; divulgadas como gratuitas.
+ISA Sao Paulo — Encontros/cursos em 02/12 e 07/12/2026; preco nao verificado.
+ITAL — Agenda de cursos e seminarios em outubro/novembro; atividades identificadas ja passadas.
+Noria — Calendario global; turma brasileira nao identificada.
+ONS — 1o Simposio Nacional de Transformacao Energetica e Digital, 30/11–02/12/2026, presencial, Rio de Janeiro.
+PROFIBUS/PI Brasil — Cursos certificados CPNE e CPNE PA, 30/11–04/12/2026, INATEL; preco nao verificado.
+Parker — Curso Hidraulica Industrial online, 07–09/12/2026; divulgacao corporativa localizada, pagina de inscricao pendente.
+Prysmian — Webinar BESS em 26/11/2026, divulgado como gratuito.
+RNP — WTR-RJ, 10–12/11/2026; realizado.
+
+============================================================
+RODADA 4
+============================================================
+RDC Cursos — Cursos farmaceuticos; programa PIIF gravado por R$ 599; cursos de outubro/novembro ja passados.
+Rede Metrologica RS — Ensaios de Prof ciencia e Exigencias para Laboratorios em 15/12/2026; preco nao confirmado.
+SENAI CIMATEC — CIMATEC Business Arena, 16/11–10/12/2026, Salvador. Evento PMI-BA de 05/12 ocorre no CIMATEC, mas e organizado pelo PMI-BA.
+UFSC — XXI Expolouro em 30/11/2026, gratuito e aberto ao publico; Mostra Cientec em 03/12.
+USF — Demo Day PIEMP em 03/12, Braganca Paulista. RL&Associados e organizacao distinta; Green Belt anunciado em 12 parcelas de R$ 58,25.
+USP/PMT — sem evento especifico futuro localizado.
+AACE Brasil — agenda consultada sem atividade futura identificada.
+ABAL — AluHub webinar Novas Tecnologias em Prensas de Extrusao, 02/12, 11h–12h, gratuito online; cursos pagos tambem identificados.
+ABEEolica — agenda consultada com atividades de maio/junho de 2026, sem atividade futura localizada.
+ABEGAS — Qualificae/SENAI Bahia com cursos gratuitos previstos a partir de 23/11; workshop SCGAS em 18/11 ja passado.
+
+============================================================
+RODADA 5
+============================================================
+ABIA — agenda institucional; Global Food Pro previsto para 13–15/05/2027, India; sem evento individual futuro proprio confirmado.
+ABIFA — 26a Festa do Fundidor em 04/12/2026, 17h–22h, Engenheiro Coelho/SP; participacao por cotas de patrocinio. URL localizada e pagina geral de eventos, nao pagina individual: https://abifa.org.br/site/eventos/
+ABIQUIM — Formacao Auditor Interno SASSMAQ Rodoviario, 27–29/01/2027; R$ 1.430 associado e R$ 2.140 nao associado. Catalogo/listagem, nao pagina individual: https://abiquim.org.br/academia/cursos/
+ABMS — Tunnel Day em 04/12, Sao Paulo, gratuito e com vagas limitadas. Pagina individual: https://www.abms.com.br/evento/tunnel-day-2026 ; inscricao: https://appticket.com.br/tunnel-day-2026
+ABMS — Geo-Carioca em 26–27/11/2026, pago. Pagina individual: https://www.abms.com.br/evento/geo-carioca-2026-rio-de-janeiro
+ABNT/UniABNT — NR-12 Apreciacao de Riscos em Maquinas e Equipamentos, 03–04/12, online, R$ 1.570 nao associado: https://www.uniabnt.com.br/Apreciacao_Riscos_NR_12
+ABNT/UniABNT — Gestao de Riscos ISO 31000, 03–04/12, R$ 1.570: https://www.uniabnt.com.br/Gestao_De_Riscos_31000
+ABRACO — Curso Encarregado de Pintura Industrial, 01–15/12, online; R$ 1.740,93 socio e R$ 2.187,04 nao socio. Pagina individual: https://abraco.org.br/cursos/cursos-abraco/curso-para-encarregado-de-pintura-industrial-online-periodo-noturno-7/
+ABRACO — 8o Seminario Corrosao Interna e Externa de Dutos e Equipamentos, 09/12, Rio. Pagina individual: https://abraco.org.br/eventos/eventos-abraco/8o-seminario-de-corrosao-interna-e-externa-de-dutos-e-equipamentos/
+ABRADEE — sem evento individual futuro localizado.
+ABRAFATI — Curso Tecnologia em Tintas: https://abrafati.com.br/curso/curso-de-tecnologia-em-tintas/ . Abrafati Show previsto para setembro/2027, mas pagina geral da feira.
+ABESCO — calendario sem atividade futura confirmada.
+
+============================================================
+RODADA 6
+============================================================
+AHK Brasil — AHK Capital Day, 02/12/2026, 13h30–17h, presencial em Sao Paulo. Pagina individual:
+https://www.ahkbrasilien.com.br/br/eventos2/2026/ahk-capital-day-financiamento-para-a-descarbonizacao
+AWS Treina Brasil — programa gratuito de capacitacao em IA e cloud, 10 mil vagas; portal de inscricao:
+https://awstreinabrasil.ontidwit.com/InstitutoGabrielGastal . Sem calendario de eventos ao vivo.
+Acoem — Webinar Educacao, Instrumentacao e Manutencao Preditiva com Manutencao 4.0, sob demanda; acesso gratuito, certificado por R$ 12,90:
+https://www.even3.com.br/conteudos/webinar-educacao-instrumentacao-e-manutencao-preditiva-com-manutencao-40-502617/
+Armacell — pagina de treinamentos e webinars regulares, sem atividade brasileira datada confirmada:
+https://www.armacell.com/pt-BR/treinamentos
+Atlas Copco — Webinar Solucoes em Caldeiras de Vapor em 08/10/2026, data passada. Pagina individual:
+https://www.atlascopco.com/pt-br/rental/locallanding/webinar-vapor-2026
+Atlas Copco — calendario de treinamentos para clientes:
+https://www.atlascopco.com/pt-br/compressors/treinamentos-para-clientes
+CEBDS — Encontro Presencial da CTSocial, 4a Reuniao Ordinaria e Comunidade de Boas Praticas, 01/12, 9h–17h. Pagina individual:
+https://cebds.org/evento/encontro-presencial-da-ctsocial-4a-reuniao-ordinaria-e-comunidade-de-boas-praticas/
+CIBiogas — cursos gratuitos sob demanda; matriculas esgotadas nos cursos identificados:
+https://cibiogas.eadplataforma.app/curso/curso
+https://cibiogas.eadplataforma.app/curso/teste-1
+Chemours — webinars gratuitos sobre manutencao e fluidos refrigerantes em 22/09 e 10/11/2026, datas passadas. Noticias:
+https://blogdofrio.com.br/chemours-promovera-webinar-gratuito-sobre-retrofit-de-fluidos-refrigerantes/
+https://blogdofrio.com.br/chemours-promove-webinar-sobre-manutencao-e-fluidos-refrigerantes/
+EPLAN — Webcast Engenharia Inteligente: Plataforma Eplan 2027 e Eplan Copilot, 17/09/2026, data passada. Inscricao:
+https://events.teams.microsoft.com/event/fb91701d-a98f-41db-980f-bc2be3731a52@aeab5f51-607e-46c1-bf54-07c6006f62ed/registration
+Elgin — Caravana Elgin 2026, roadshow tecnico AVAC-R gratuito com certificado; etapas de marco a junho/2026, todas passadas. Landing page:
+https://caravana.elgin.com.br/
+Emerson — sem pagina individual de evento/treinamento futuro brasileiro localizada.
+Even3 — plataforma de eventos, nao organizadora; atribuir cada evento ao organizador real.
+FNQ — cursos e calendario 2026/27; catalogo:
+https://fnq.org.br/cursos/
+Fluke — webinars sob demanda:
+https://www.fluke.com/pt-br/saiba-mais/webinarios
+Video individual Power Quality:
+https://players.brightcove.net/5229431846001/default_default/index.html?videoId=6187025845001
+Fracttal — Congresso Herois da Manutencao 2026; pagina especifica:
+https://herois.fracttal.com/pt-br/
+Webinars gravados:
+https://www.fracttal.com/pt-br/webinar
+IFRS — fonte cadastrada direciona ao ingresso/vestibular, nao a eventos; sem atividade industrial futura verificada.
+IFSC — I Congresso Brasileiro de Agrimensura, Geotecnologias e Regularizacao Fundiaria, 30/11–01/12/2026, Florianopolis. Pagina:
+https://sites.florianopolis.ifsc.edu.br/agrimensura/congresso/
+Portal/inscricoes ainda em construcao na verificacao.
+IFSP — lista publica SUAP com atividades, incluindo gestao de residuos industriais em 27/11–02/12 e XII IFLOG em 30/11–04/12. A URL e listagem geral, nao pagina individual:
+https://diplomas.ifsp.edu.br/eventos/inscricao_publica/
+Ibracon — Webinar Pessoas como Diferencial, 01/12/2026, 14h–15h30, online. Inscricao individual:
+https://online.crcsp.org.br/comum/complementares/cursos/info_cursos.aspx?lo=codcur97063
+Agenda:
+https://www.ibracon.com.br/eventos/
+Ibram/Unibram — cursos online gratuitos com certificado; catalogo com Gerenciamento de Seguranca de Processos na Mineracao e PROX na Pratica:
+https://2026.ibram.org.br/unibram/?accept=N
+Pagina individual dos cursos nao obtida.
+
+============================================================
+RODADA 7
+============================================================
+Instituto Aco Brasil — evento do setor identificado: 10o Congresso Brasileiro do Cimento & EXPOCIMENTO 2027, previsto para 03/05/2027. Evento organizado pela ABCP com apoio do Aco Brasil; nao atribuir como evento proprio do Instituto. Resultado e agenda, nao pagina individual.
+Jungheinrich — centro de treinamento latino-americano em Itupeva, com formacao teorica/pratica; noticia historica de 2019, sem turma atual confirmada:
+https://www.jungheinrich.com.br/sobre-n%C3%B3s/imprensa-eventos/comunicados-a-imprensa/novo-centro-de-treinamento-para-a-am%C3%A9rica-latina-644350
+KUKA — KUKA College oferece cursos de robotica e automacao, seminarios e E-learning. Catalogo geral, turma brasileira individual pendente:
+https://www.kuka.com/pt-br/services/kuka-college/
+Lincoln Electric — area de calendario de treinamentos e conteudo tecnico; sem pagina individual de turma futura confirmada:
+https://www.lincolnelectric.com.br/
+MSA Safety — webinar sobre solucoes para trabalho em altura/NR-35 em 08/11/2026; data passada, conteudo sob demanda:
+https://br.msasafety.com/webinar-solucoestrabalhoemaltura?default=1&locale=pt
+Mitsubishi Electric — noticia institucional de janeiro/2026 anunciou cursos online e webinars gratuitos ao longo do ano; sem pagina individual futura confirmada.
+Mobil Industrial — sem atividade brasileira futura com pagina individual verificavel localizada.
+Moxa — sem webinar/treinamento brasileiro futuro com pagina individual verificavel localizado.
+ODVA — treinamentos EtherNet/IP e CIP Security; treinamento presencial localizado em 11/11/2026 em Ann Arbor, EUA, portanto nao brasileiro e data passada. Paginas:
+https://www.odva.org/communities/developer-hub/training/
+https://www.odva.org/events/ethernet-ip-hands-on-training-ann-arbor-michigan-usa/
+PMI Sao Paulo — cursos online em andamento ate dezembro/2026, incluindo Formacao em Pratica de Gerenciamento de Projetos ate 10/12 e Preparatório PMP ate 15/12. PMI-SP Summit 2026 em 02–03/12, Transamerica Expo Center. Paginas de cursos/eventos:
+https://pmisp.org.br/
+Petrobras — Canal Fornecedor tem agenda de eventos, com itens de setembro/novembro ja realizados. Programa Fortalecer com inscricoes ate 31/12/2026 e capacitacao para empresas selecionadas; nao e evento aberto convencional:
+https://canalfornecedor.petrobras.com.br/
+Phoenix Contact — pagina de eventos e noticias, sem webinar tecnico brasileiro futuro com inscricao individual confirmado:
+https://www.phoenixcontact.com/pt-br/eventos-e-noticias
+Prefeitura de Vacaria/Projeto Evoluir — noticia historica de cursos gratuitos em comandos eletricos, soldagem MIG/MAG, controle de producao, torno e usinagem, publicada em 2022; nova edicao nao confirmada:
+https://www.vacaria.rs.gov.br/noticia/4646/sem-titulo/
+Prefeitura de Xaxim/SENAI — sem pagina individual de curso/evento futuro confirmada.
+SENAI-RS/CMPC — sem pagina individual verificavel de atividade futura vinculada a parceria.
+SICK — catalogo global de treinamentos e webinars gravados; agenda brasileira datada nao localizada:
+https://www.sick.com/in/en/trainings/w/trainings
+SKA — Encontro de Usuarios de WorkNC previsto para 14/11/2026 em Joinville, data passada; pagina geral de eventos:
+https://www.ska.com.br/eventos/
+SLB/Next Training — sem curso brasileiro futuro com pagina individual de inscricao confirmada.
+Siemens — agenda global de feiras e webinars; eventos de novembro encontrados ja realizados e sem data individual brasileira futura confirmada:
+https://www.siemens.com/pt-br/events/
+Slimstock — link de webinar sobre elementos-chave para incorporar S&OP na cadeia de suprimentos; data futura/inscricao ativa nao revalidada:
+https://www.slimstock.com/es/eventos/webinar-elementos-claves-incorporar-sop-en-supply-chain/
+Sympla — plataforma de eventos, nao organizadora; atribuir eventos ao organizador real:
+https://www.sympla.com.br
+Tetra Pak — sem evento ou treinamento brasileiro futuro com pagina individual verificavel localizado.
+
+============================================================
+NOTAS DE CONSOLIDACAO
+============================================================
+1. Este documento consolida os apontamentos disponiveis das rodadas 1 a 7, nao substitui a verificacao final de cada URL antes da publicacao.
+2. Alguns registros sao paginas de agenda, catalogo, noticia ou plataforma; estao identificados como tal e nao devem ser tratados como paginas individuais de inscricao.
+3. Atividades com data anterior a 30/11/2026 estao marcadas como passadas ou historicas.
+4. Fontes sem evento individual confirmado permanecem pendentes; ausencia de resultado nao prova ausencia de oferta.
+5. Ha nomes/entidades duplicados no cadastro original (por exemplo ABRAMAN, ABRAVA, ABAL, IBP/UnIBP e ISA). A contagem por rodada nao equivale a contagem de instituicoes unicas.
+6. Nenhuma alteracao foi feita em fontes.json ou eventos.json durante a criacao deste relatorio.
