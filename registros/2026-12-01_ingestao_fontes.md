@@ -51,3 +51,11 @@ Arquivo de entrada: `staging/candidatos_2026-12-01_lote3.json`
 | ADICIONADA | #1 ABEMI | NOVO-221 |
 | ADICIONADA | #2 ILOS (Fórum ILOS) | NOVO-222 |
 | ADICIONADA | #3 ANFAVEA | NOVO-223 |
+
+
+# Ingestão de fontes — 2026-12-01T08:29:46
+Arquivo de entrada: `staging/candidatos_2026-12-01_lote4.json`
+
+| Situação | Item | Detalhe |
+|---|---|---|
+| ADICIONADA | #1 Instituto Aço Brasil | NOVO-224 |

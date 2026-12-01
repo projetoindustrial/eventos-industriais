@@ -8,4 +8,4 @@ Divergência a corrigir no JSON: "41º CBMGA" aparece como 2025; o 41º foi em 2
 
 ## Andamento (lote 3, passo 1)
 Resolvidas e ingeridas: ABEMI (abemi.org.br, confirmada na busca), ILOS (forumilos.com.br, do TXT de auditoria), ANFAVEA (anfavea.com.br, confirmada na busca). ABIQUIM já estava cadastrada.
-Ainda sem URL confirmada (cada busca devolve muito texto; seguem em fila): ABRAGE, SINAVAL, ABIT, ABAG, AIAB, ABPol, SBPC, SNIC, ABINOX, Instituto Aço Brasil.
+Ainda sem URL confirmada (cada busca devolve muito texto; seguem em fila): ABRAGE, SINAVAL, ABIT, ABAG, AIAB, ABPol, SBPC, SNIC, ABINOX. Instituto Aço Brasil resolvido (acobrasil.org.br) no lote 4.
