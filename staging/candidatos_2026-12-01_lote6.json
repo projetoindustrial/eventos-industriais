@@ -1,0 +1,145 @@
+[
+ {
+  "instituicao": "CREA-RJ",
+  "tema": "Eventos técnicos de engenharia no Rio de Janeiro",
+  "vertical": "Gestão, Projetos e Lean",
+  "formato": "Webinar/Evento",
+  "modo": "presencial",
+  "selo": "verificar",
+  "certificado": "A confirmar",
+  "url": "https://www.crea-rj.org.br/eventos/",
+  "destaque": false
+ },
+ {
+  "instituicao": "Grupo Lean",
+  "tema": "Lean; eventos e formação",
+  "vertical": "Gestão, Projetos e Lean",
+  "formato": "Webinar/Evento",
+  "modo": "presencial",
+  "selo": "verificar",
+  "certificado": "A confirmar",
+  "url": "https://grupolean.com.br/eventos/",
+  "destaque": false
+ },
+ {
+  "instituicao": "Label&Pack Expo",
+  "tema": "Feira de embalagem, rótulos e impressão",
+  "vertical": "Química e Materiais",
+  "formato": "Presencial",
+  "modo": "presencial",
+  "selo": "verificar",
+  "certificado": "A confirmar",
+  "url": "https://labelpackexpo.com.br/",
+  "destaque": false
+ },
+ {
+  "instituicao": "ABIHPEC",
+  "tema": "Higiene pessoal, perfumaria e cosméticos; agenda",
+  "vertical": "Química e Materiais",
+  "formato": "Webinar/Evento",
+  "modo": "presencial",
+  "selo": "verificar",
+  "certificado": "A confirmar",
+  "url": "https://abihpec.org.br/",
+  "destaque": false
+ },
+ {
+  "instituicao": "CRQ-MG",
+  "tema": "Química; eventos do conselho regional",
+  "vertical": "Química e Materiais",
+  "formato": "Webinar/Evento",
+  "modo": "presencial",
+  "selo": "verificar",
+  "certificado": "A confirmar",
+  "url": "https://www.crqmg.org.br/eventos",
+  "destaque": false
+ },
+ {
+  "instituicao": "ABRAGEL",
+  "tema": "Geração de energia; eventos",
+  "vertical": "Energia e Eletricidade",
+  "formato": "Webinar/Evento",
+  "modo": "presencial",
+  "selo": "verificar",
+  "certificado": "A confirmar",
+  "url": "https://abragel.org.br/",
+  "destaque": false
+ },
+ {
+  "instituicao": "Editora Brasil Energia",
+  "tema": "Eventos de energia e óleo e gás",
+  "vertical": "Energia e Eletricidade",
+  "formato": "Webinar/Evento",
+  "modo": "presencial",
+  "selo": "verificar",
+  "certificado": "A confirmar",
+  "url": "https://www.editorabrasilenergia.com/eventos",
+  "destaque": false
+ },
+ {
+  "instituicao": "ABICAB",
+  "tema": "Chocolates, cacau, amendoim e balas; eventos do setor",
+  "vertical": "Alimentos e Bebidas",
+  "formato": "Webinar/Evento",
+  "modo": "presencial",
+  "selo": "verificar",
+  "certificado": "A confirmar",
+  "url": "https://abicab.org.br/eventos/",
+  "destaque": false
+ },
+ {
+  "instituicao": "Simpósio de Confiabilidade",
+  "tema": "Confiabilidade e manutenção; simpósio",
+  "vertical": "Manutenção e Confiabilidade",
+  "formato": "Webinar/Evento",
+  "modo": "presencial",
+  "selo": "verificar",
+  "certificado": "A confirmar",
+  "url": "https://simposiodeconfiabilidade.com.br/",
+  "destaque": false
+ },
+ {
+  "instituicao": "INTRA-LOG Expo South America",
+  "tema": "Intralogística; armazém; fórum",
+  "vertical": "Logística e Movimentação",
+  "formato": "Presencial",
+  "modo": "presencial",
+  "selo": "verificar",
+  "certificado": "A confirmar",
+  "url": "https://intralogexpo.com.br/",
+  "destaque": false
+ },
+ {
+  "instituicao": "Brasil Manufacturing Summit",
+  "tema": "Manufatura; Indústria 4.0; summit",
+  "vertical": "Indústria 4.0 e IIoT",
+  "formato": "Webinar/Evento",
+  "modo": "presencial",
+  "selo": "verificar",
+  "certificado": "A confirmar",
+  "url": "https://brasilmanufacturingsummit.com/",
+  "destaque": false
+ },
+ {
+  "instituicao": "ENTMME",
+  "tema": "Tratamento de minérios e metalurgia extrativa; encontro nacional",
+  "vertical": "Siderurgia, Metalurgia e Fundição",
+  "formato": "Webinar/Evento",
+  "modo": "presencial",
+  "selo": "verificar",
+  "certificado": "A confirmar",
+  "url": "https://www.entmme.org/",
+  "destaque": false
+ },
+ {
+  "instituicao": "IFAT Brasil",
+  "tema": "Feira de tecnologias ambientais e saneamento",
+  "vertical": "Meio Ambiente e Sustentabilidade",
+  "formato": "Presencial",
+  "modo": "presencial",
+  "selo": "verificar",
+  "certificado": "A confirmar",
+  "url": "https://ifatbrasil.com.br/",
+  "destaque": false
+ }
+]

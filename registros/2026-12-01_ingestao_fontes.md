@@ -67,3 +67,23 @@ Arquivo de entrada: `staging/candidatos_2026-12-01_lote5.json`
 | Situação | Item | Detalhe |
 |---|---|---|
 | ADICIONADA | #1 ABPol (Associação Brasileira de Polímeros) | NOVO-225 |
+
+
+# Ingestão de fontes — 2026-12-01T20:06:32
+Arquivo de entrada: `staging/candidatos_2026-12-01_lote6.json`
+
+| Situação | Item | Detalhe |
+|---|---|---|
+| ADICIONADA | #1 CREA-RJ | NOVO-226 |
+| ADICIONADA | #2 Grupo Lean | NOVO-227 |
+| ADICIONADA | #3 Label&Pack Expo | NOVO-228 |
+| ADICIONADA | #4 ABIHPEC | NOVO-229 |
+| ADICIONADA | #5 CRQ-MG | NOVO-230 |
+| ADICIONADA | #6 ABRAGEL | NOVO-231 |
+| ADICIONADA | #7 Editora Brasil Energia | NOVO-232 |
+| ADICIONADA | #8 ABICAB | NOVO-233 |
+| ADICIONADA | #9 Simpósio de Confiabilidade | NOVO-234 |
+| ADICIONADA | #10 INTRA-LOG Expo South America | NOVO-235 |
+| ADICIONADA | #11 Brasil Manufacturing Summit | NOVO-236 |
+| ADICIONADA | #12 ENTMME | NOVO-237 |
+| ADICIONADA | #13 IFAT Brasil | NOVO-238 |
