@@ -1,0 +1,189 @@
+[
+ {
+  "id": "esp-0001",
+  "nome": "Loran Mariano",
+  "cargo": "CEO and Founder",
+  "empresa": "Martin Group",
+  "evento_origem": "Brasil Oil & Gas Summit 2027",
+  "evento_id": "evt-0009",
+  "tema": "Petróleo e gás / Eventos",
+  "data_evidencia": "2027-04-13",
+  "evidencia_url": "https://brasiloilandgassummit.com/"
+ },
+ {
+  "id": "esp-0002",
+  "nome": "Susanna Frankel",
+  "cargo": "HSE Executive",
+  "empresa": "Petronas",
+  "evento_origem": "Brasil Oil & Gas Summit 2027",
+  "evento_id": "evt-0009",
+  "tema": "HSE / Segurança de processos",
+  "data_evidencia": "2027-04-13",
+  "evidencia_url": "https://brasiloilandgassummit.com/"
+ },
+ {
+  "id": "esp-0003",
+  "nome": "Henrique Osorio",
+  "cargo": "Diretor",
+  "empresa": "SACOR Siderotecnica SA",
+  "evento_origem": "Brasil Oil & Gas Summit 2027",
+  "evento_id": "evt-0009",
+  "tema": "Siderurgia",
+  "data_evidencia": "2027-04-13",
+  "evidencia_url": "https://brasiloilandgassummit.com/"
+ },
+ {
+  "id": "esp-0004",
+  "nome": "Marco Mello",
+  "cargo": "Digital Technology Manager",
+  "empresa": "Shell",
+  "evento_origem": "Brasil Oil & Gas Summit 2027",
+  "evento_id": "evt-0009",
+  "tema": "Transformação digital",
+  "data_evidencia": "2027-04-13",
+  "evidencia_url": "https://brasiloilandgassummit.com/"
+ },
+ {
+  "id": "esp-0005",
+  "nome": "Sergio Abud",
+  "cargo": "Latam Senior Application Engineer",
+  "empresa": "3M",
+  "evento_origem": "Brasil Oil & Gas Summit 2027",
+  "evento_id": "evt-0009",
+  "tema": "Química de poços / Fluífos",
+  "data_evidencia": "2027-04-13",
+  "evidencia_url": "https://brasiloilandgassummit.com/"
+ },
+ {
+  "id": "esp-0006",
+  "nome": "Gabriel Kropsch",
+  "cargo": "Fundador e Conselheiro",
+  "empresa": "Sinergás",
+  "evento_origem": "Brasil Oil & Gas Summit 2027",
+  "evento_id": "evt-0009",
+  "tema": "GNL / Biometano / Logística",
+  "data_evidencia": "2027-04-13",
+  "evidencia_url": "https://brasiloilandgassummit.com/"
+ },
+ {
+  "id": "esp-0007",
+  "nome": "Felipe Gabriel Kuhn",
+  "cargo": "Engineer",
+  "empresa": "Shape Digital",
+  "evento_origem": "Brasil Oil & Gas Summit 2027",
+  "evento_id": "evt-0009",
+  "tema": "Digital twins / Descarbonização",
+  "data_evidencia": "2027-04-13",
+  "evidencia_url": "https://brasiloilandgassummit.com/"
+ },
+ {
+  "id": "esp-0008",
+  "nome": "Giuliano Iorio",
+  "cargo": "Head of Risk Management",
+  "empresa": "Petrobras",
+  "evento_origem": "Brasil Oil & Gas Summit 2027",
+  "evento_id": "evt-0009",
+  "tema": "Gestão de riscos / Compliance ANP",
+  "data_evidencia": "2027-04-13",
+  "evidencia_url": "https://brasiloilandgassummit.com/"
+ },
+ {
+  "id": "esp-0009",
+  "nome": "Adriana Carneiro",
+  "cargo": "Head of Operational Excellence",
+  "empresa": "Supergasbras",
+  "evento_origem": "Brasil Oil & Gas Summit 2027",
+  "evento_id": "evt-0009",
+  "tema": "Lean / Excelência operacional",
+  "data_evidencia": "2027-04-13",
+  "evidencia_url": "https://brasiloilandgassummit.com/"
+ },
+ {
+  "id": "esp-0010",
+  "nome": "Hamilton Port",
+  "cargo": "Business Development Director",
+  "empresa": "OSF Digital",
+  "evento_origem": "Brasil Oil & Gas Summit 2027",
+  "evento_id": "evt-0009",
+  "tema": "Cloud / Salesforce industrial",
+  "data_evidencia": "2027-04-13",
+  "evidencia_url": "https://brasiloilandgassummit.com/"
+ },
+ {
+  "id": "esp-0011",
+  "nome": "Carlos Vicente",
+  "cargo": "VP Marketing & Alliances",
+  "empresa": "OSF Digital",
+  "evento_origem": "Brasil Oil & Gas Summit 2027",
+  "evento_id": "evt-0009",
+  "tema": "Cloud / Salesforce industrial",
+  "data_evidencia": "2027-04-13",
+  "evidencia_url": "https://brasiloilandgassummit.com/"
+ },
+ {
+  "id": "esp-0012",
+  "nome": "Thiago Valejo",
+  "cargo": "Gerente de Projetos",
+  "empresa": "Firjan",
+  "evento_origem": "Brasil Oil & Gas Summit 2027",
+  "evento_id": "evt-0009",
+  "tema": "Supply chain / Transição energética",
+  "data_evidencia": "2027-04-13",
+  "evidencia_url": "https://brasiloilandgassummit.com/"
+ },
+ {
+  "id": "esp-0013",
+  "nome": "Rodrigo M. Gandra",
+  "cargo": "Analista de Portfólio Sênior",
+  "empresa": "Ecopetrol",
+  "evento_origem": "Brasil Oil & Gas Summit 2027",
+  "evento_id": "evt-0009",
+  "tema": "Engenharia de investimentos",
+  "data_evidencia": "2027-04-13",
+  "evidencia_url": "https://brasiloilandgassummit.com/"
+ },
+ {
+  "id": "esp-0014",
+  "nome": "Renan Silva",
+  "cargo": "Customer Success",
+  "empresa": "PARS",
+  "evento_origem": "Brasil Oil & Gas Summit 2027",
+  "evento_id": "evt-0009",
+  "tema": "Recomissionamento de poços",
+  "data_evidencia": "2027-04-13",
+  "evidencia_url": "https://brasiloilandgassummit.com/"
+ },
+ {
+  "id": "esp-0015",
+  "nome": "Carolina Bicalho",
+  "cargo": "Sales Executive",
+  "empresa": "PARS",
+  "evento_origem": "Brasil Oil & Gas Summit 2027",
+  "evento_id": "evt-0009",
+  "tema": "Recomissionamento de poços",
+  "data_evidencia": "2027-04-13",
+  "evidencia_url": "https://brasiloilandgassummit.com/"
+ },
+ {
+  "id": "esp-0016",
+  "nome": "Rivaldo Moreira",
+  "cargo": "Senior Director",
+  "empresa": "Alvarez & Marsal",
+  "evento_origem": "Brasil Oil & Gas Summit 2027",
+  "evento_id": "evt-0009",
+  "tema": "Transição energética",
+  "data_evidencia": "2027-04-13",
+  "evidencia_url": "https://brasiloilandgassummit.com/"
+ },
+ {
+  "id": "esp-0017",
+  "nome": "Sergio Araújo",
+  "cargo": "Presidente Executivo",
+  "empresa": "Abicom",
+  "evento_origem": "Brasil Oil & Gas Summit 2027",
+  "evento_id": "evt-0009",
+  "tema": "Combustíveis / Regulação",
+  "data_evidencia": "2027-04-13",
+  "evidencia_url": "https://brasiloilandgassummit.com/"
+ }
+]

@@ -29,3 +29,9 @@ Use `staging/eventos_modelo.json` e `ingerir-eventos`. Exige: `fonte_id` existen
 
 ## Mineração de relatórios (achar mais fontes)
 `python3 scripts/minerar.py ARQUIVOS... --saida staging/mineracao_AAAA-MM-DD` lê PDF (pdftotext), TXT, JSON, CSV e MD, extrai links e domínios, religa URLs quebradas em fim de linha de PDF e compara com `fontes.json`/`eventos.json`. Saídas: `dominios.csv` (situação: ja_cadastrado, plataforma, imprensa, referencia, candidato), `candidatos_auto.json` (esqueleto, exige revisão de nome/vertical) e `resumo.md`. Regras: plataforma de inscrição (Even3, Sympla) nunca é organizador; imprensa/agregador é pista, não fonte; domínio alternativo de instituição já cadastrada (ex.: abramanoficial.org.br = ABRAMAN) é revisado à mão. Depois da curadoria, o lote segue o ciclo normal (`ingerir-fontes`, `ingerir-eventos`).
+
+## Esquema v2 (01/12/2026)
+Campos opcionais em fontes e eventos, mais `especialistas.json`, `origens.json` e `historico.json`. Detalhes em `docs/ESQUEMA_V2_PROPOSTA.md`.
+- `python3 scripts/rotina.py ingerir-especialistas ARQ.csv [--aplicar]` (colunas: nome, cargo, empresa, evento_origem, tema, data_evento, evidencia_url; exige evidencia_url; o vínculo vale só para a data da evidência).
+- `python3 scripts/rotina.py registrar-origem ARQ... --data AAAA-MM-DD --nota "texto"` guarda o hash de todo relatório recebido (rodar em cada lote novo).
+- `python3 scripts/rotina.py arquivar [--aplicar]` move eventos encerrados para `historico.json` (rodar de tempos em tempos).

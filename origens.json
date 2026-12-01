@@ -1,0 +1,82 @@
+[
+ {
+  "id": "org-0001",
+  "arquivo": "Inteligencia_x5f_Mercado_x5f_Industrial_x5f_Documento_x5f_Unico_x5f_Links_x5f_por_x5f_Extenso.pdf",
+  "sha256": "6b10f12ed1b6095625d29e7671221eed9d6e68391e21d34bb2f813b93de40d7b",
+  "bytes": 161753,
+  "recebido_em": "2026-11-30",
+  "nota": "Documento único (Sprints 1-3 + complemento), 50 págs.",
+  "itens_gerados": [
+   "lotes 1-6 de fontes e eventos (ver registros/ e staging/)"
+  ]
+ },
+ {
+  "id": "org-0002",
+  "arquivo": "Inteligência_Industrial_B2B_Multissetorial_rodada_2.pdf",
+  "sha256": "64c369cc311a51b4c3e864c2e83fbdcd51cf4cdafaff33cf1f933c8375dce68a",
+  "bytes": 411628,
+  "recebido_em": "2026-11-30",
+  "nota": "Rodada 2 ampliada, 22 págs.",
+  "itens_gerados": [
+   "lotes 1-6 de fontes e eventos (ver registros/ e staging/)"
+  ]
+ },
+ {
+  "id": "org-0003",
+  "arquivo": "Inteligência_Industrial_B2B_Multissetorial.pdf",
+  "sha256": "4300bd9bdfde345acd95dbef2f449e78c9ed3b53e2e6ea8378ebcbabd063e9b0",
+  "bytes": 466601,
+  "recebido_em": "2026-11-30",
+  "nota": "Relatório multissetorial, 26 págs.",
+  "itens_gerados": [
+   "lotes 1-6 de fontes e eventos (ver registros/ e staging/)"
+  ]
+ },
+ {
+  "id": "org-0004",
+  "arquivo": "sprint1_base_inteligencia_4_.csv",
+  "sha256": "1bce7e293c1a6c654ce03fe4dbfdb2bf8cec0044921ea20f71e423d31093d569",
+  "bytes": 13901,
+  "recebido_em": "2026-11-30",
+  "nota": "Base estruturada de atividades e especialistas (sprint 1 de eventos).",
+  "itens_gerados": [
+   "especialistas.json (17)",
+   "eventos do lote 1 (Brasil Oil & Gas Summit, iBEM27 etc.)"
+  ]
+ },
+ {
+  "id": "org-0005",
+  "arquivo": "sprint1_base_inteligencia_1_.json",
+  "sha256": "550db6a7623f68c03f79ba9f4fcce5d55dd5dbf818ed7e51cea19dcf0930d299",
+  "bytes": 25136,
+  "recebido_em": "2026-11-30",
+  "nota": "Base estruturada de atividades e especialistas (sprint 1 de eventos).",
+  "itens_gerados": [
+   "especialistas.json (17)",
+   "eventos do lote 1 (Brasil Oil & Gas Summit, iBEM27 etc.)"
+  ]
+ },
+ {
+  "id": "org-0006",
+  "arquivo": "sprint1_especialistas_1_.csv",
+  "sha256": "de35f66fe27ba896c299715b3323da4f7b0047e998cf35c9e32e052e1014bc20",
+  "bytes": 2643,
+  "recebido_em": "2026-11-30",
+  "nota": "Base estruturada de atividades e especialistas (sprint 1 de eventos).",
+  "itens_gerados": [
+   "especialistas.json (17)",
+   "eventos do lote 1 (Brasil Oil & Gas Summit, iBEM27 etc.)"
+  ]
+ },
+ {
+  "id": "org-0007",
+  "arquivo": "relatorio-auditoria-fontes-rodadas-1-a-7.txt",
+  "sha256": "2c5771f03b468c79e0dde5486258f0c4dd61047452e58dfac15e934427d0b68a",
+  "bytes": 141713,
+  "recebido_em": "2026-11-27",
+  "nota": "Auditoria do repositório (rodadas e sprints 1-28), editada pelo ChatGPT.",
+  "itens_gerados": [
+   "lotes 1-6 de fontes e eventos (ver registros/ e staging/)"
+  ]
+ }
+]

@@ -1,4 +1,4 @@
-# Proposta de esquema v2 (NÃO aplicada — `fontes.json` e `eventos.json` seguem no formato atual)
+# Esquema v2 — APLICADO em 01/12/2026 (campos opcionais; a página atual não mudou)
 
 Motivo: os relatórios trazem mais dados do que o esquema atual guarda (organizador x apoiador x plataforma, edição, preço, carga horária, especialistas, histórico, evidência).
 
@@ -19,3 +19,10 @@ Princípio: só **acrescentar campos opcionais**. A página atual (`index.html`)
 1. `rotina.py validar` passa a aceitar os campos novos (lista branca).
 2. `ingerir-*` aceita colunas novas quando presentes.
 3. Páginas novas (especialistas, histórico) são opcionais e só depois ligadas ao `index.html`.
+
+## Situação em 01/12/2026
+- `rotina.py validar` checa os campos opcionais (enums de `tipo`, `escopo`, `status_url`, `status`), avisa campo desconhecido e confere `evento_id` dos especialistas.
+- `ingerir-fontes` e `ingerir-eventos` aceitam os campos novos (listas em CSV separadas por `;`).
+- Novos comandos: `ingerir-especialistas`, `registrar-origem`, `arquivar` (move eventos encerrados para `historico.json`).
+- Dados: `especialistas.json` (17, do CSV enviado; vínculo só na data da evidência), `origens.json` (7 arquivos recebidos, com SHA-256), `historico.json` ainda não criado (nenhum evento encerrado). 12 fontes com `dominios_alternativos`; eventos do lote 1 e 2 com `status` e `evidencia`.
+- `index.html` não foi alterado: ele ignora os campos novos. Páginas de especialistas e histórico ficam como etapa futura.

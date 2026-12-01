@@ -9,7 +9,8 @@
   "link": "https://www.ibp.org.br/en/events/agenda/",
   "selo": "verificar",
   "verificado_em": "2026-11-27",
-  "cidade": "Rio de Janeiro/RJ"
+  "cidade": "Rio de Janeiro/RJ",
+  "status": "futuro"
  },
  {
   "id": "evt-0002",
@@ -21,7 +22,8 @@
   "link": "https://www.ibp.org.br/en/events/agenda/",
   "selo": "verificar",
   "verificado_em": "2026-11-27",
-  "cidade": "Rio de Janeiro/RJ"
+  "cidade": "Rio de Janeiro/RJ",
+  "status": "futuro"
  },
  {
   "id": "evt-0003",
@@ -33,7 +35,8 @@
   "link": "https://www.ibp.org.br/en/events/agenda/",
   "selo": "verificar",
   "verificado_em": "2026-11-27",
-  "cidade": "Rio de Janeiro/RJ"
+  "cidade": "Rio de Janeiro/RJ",
+  "status": "futuro"
  },
  {
   "id": "evt-0004",
@@ -45,7 +48,8 @@
   "cidade": "São Paulo/SP",
   "link": "https://www.febrava.com.br/pt-br/o-evento/sobre-a-febrava.html",
   "selo": "verificar",
-  "verificado_em": "2026-11-27"
+  "verificado_em": "2026-11-27",
+  "status": "futuro"
  },
  {
   "id": "evt-0005",
@@ -58,7 +62,9 @@
   "selo": "gratuito",
   "vertical": "Construção Civil e Estruturas",
   "verificado_em": "2026-11-30",
-  "cidade": "Brasília/DF"
+  "cidade": "Brasília/DF",
+  "status": "futuro",
+  "evidencia": "relatórios de 30/11/2026 e auditoria do repositório; página oficial a reabrir (org-0001, org-0002, org-0003, org-0004, org-0005)"
  },
  {
   "id": "evt-0006",
@@ -71,7 +77,9 @@
   "selo": "gratuito",
   "vertical": "Manutenção e Confiabilidade",
   "verificado_em": "2026-11-30",
-  "cidade": "Salvador/BA"
+  "cidade": "Salvador/BA",
+  "status": "futuro",
+  "evidencia": "relatórios de 30/11/2026 e auditoria do repositório; página oficial a reabrir (org-0001, org-0002, org-0003, org-0004, org-0005)"
  },
  {
   "id": "evt-0007",
@@ -84,7 +92,9 @@
   "selo": "verificar",
   "vertical": "Química e Materiais",
   "verificado_em": "2026-11-30",
-  "cidade": "São Paulo/SP"
+  "cidade": "São Paulo/SP",
+  "status": "futuro",
+  "evidencia": "relatórios de 30/11/2026 e auditoria do repositório; página oficial a reabrir (org-0001, org-0002, org-0003, org-0004, org-0005)"
  },
  {
   "id": "evt-0008",
@@ -97,7 +107,9 @@
   "selo": "verificar",
   "vertical": "Logística e Movimentação",
   "verificado_em": "2026-11-30",
-  "cidade": "São Paulo/SP"
+  "cidade": "São Paulo/SP",
+  "status": "futuro",
+  "evidencia": "relatórios de 30/11/2026 e auditoria do repositório; página oficial a reabrir (org-0001, org-0002, org-0003, org-0004, org-0005)"
  },
  {
   "id": "evt-0009",
@@ -110,7 +122,9 @@
   "selo": "verificar",
   "vertical": "Óleo, Gás e Offshore",
   "verificado_em": "2026-11-30",
-  "cidade": "Rio de Janeiro/RJ"
+  "cidade": "Rio de Janeiro/RJ",
+  "status": "futuro",
+  "evidencia": "relatórios de 30/11/2026 e auditoria do repositório; página oficial a reabrir (org-0001, org-0002, org-0003, org-0004, org-0005)"
  },
  {
   "id": "evt-0010",
@@ -123,7 +137,9 @@
   "selo": "inscricao",
   "vertical": "Automação Industrial",
   "verificado_em": "2026-11-30",
-  "cidade": "São Paulo/SP"
+  "cidade": "São Paulo/SP",
+  "status": "futuro",
+  "evidencia": "relatórios de 30/11/2026 e auditoria do repositório; página oficial a reabrir (org-0001, org-0002, org-0003, org-0004, org-0005)"
  },
  {
   "id": "evt-0011",
@@ -136,7 +152,9 @@
   "selo": "verificar",
   "vertical": "Automação Industrial",
   "verificado_em": "2026-11-30",
-  "cidade": "São Paulo/SP"
+  "cidade": "São Paulo/SP",
+  "status": "futuro",
+  "evidencia": "relatórios de 30/11/2026 e auditoria do repositório; página oficial a reabrir (org-0001, org-0002, org-0003, org-0004, org-0005)"
  },
  {
   "id": "evt-0012",
@@ -149,7 +167,9 @@
   "selo": "verificar",
   "vertical": "Química e Materiais",
   "verificado_em": "2026-11-30",
-  "cidade": "Fortaleza/CE"
+  "cidade": "Fortaleza/CE",
+  "status": "futuro",
+  "evidencia": "relatórios de 30/11/2026 e auditoria do repositório; página oficial a reabrir (org-0001, org-0002, org-0003, org-0004, org-0005)"
  },
  {
   "id": "evt-0013",
@@ -162,7 +182,9 @@
   "selo": "verificar",
   "vertical": "Química e Materiais",
   "verificado_em": "2026-11-30",
-  "cidade": "São Paulo/SP"
+  "cidade": "São Paulo/SP",
+  "status": "futuro",
+  "evidencia": "relatórios de 30/11/2026 e auditoria do repositório; página oficial a reabrir (org-0001, org-0002, org-0003, org-0004, org-0005)"
  },
  {
   "id": "evt-0014",
@@ -175,7 +197,9 @@
   "selo": "verificar",
   "vertical": "Química e Materiais",
   "verificado_em": "2026-11-30",
-  "cidade": "São Paulo/SP"
+  "cidade": "São Paulo/SP",
+  "status": "futuro",
+  "evidencia": "relatórios de 30/11/2026 e auditoria do repositório; página oficial a reabrir (org-0001, org-0002, org-0003, org-0004, org-0005)"
  },
  {
   "id": "evt-0015",
@@ -188,7 +212,9 @@
   "selo": "verificar",
   "vertical": "Alimentos e Bebidas",
   "verificado_em": "2026-11-30",
-  "cidade": "São Paulo/SP"
+  "cidade": "São Paulo/SP",
+  "status": "futuro",
+  "evidencia": "relatórios de 30/11/2026 e auditoria do repositório; página oficial a reabrir (org-0001, org-0002, org-0003, org-0004, org-0005)"
  },
  {
   "id": "evt-0016",
@@ -201,7 +227,9 @@
   "selo": "pago",
   "vertical": "Meio Ambiente e Sustentabilidade",
   "verificado_em": "2026-11-30",
-  "cidade": "João Pessoa/PB"
+  "cidade": "João Pessoa/PB",
+  "status": "futuro",
+  "evidencia": "relatórios de 30/11/2026 e auditoria do repositório; página oficial a reabrir (org-0001, org-0002, org-0003, org-0004, org-0005)"
  },
  {
   "id": "evt-0017",
@@ -214,7 +242,9 @@
   "selo": "verificar",
   "vertical": "Energia e Eletricidade",
   "verificado_em": "2026-11-30",
-  "cidade": "São Paulo/SP"
+  "cidade": "São Paulo/SP",
+  "status": "futuro",
+  "evidencia": "relatórios de 30/11/2026 e auditoria do repositório; página oficial a reabrir (org-0001, org-0002, org-0003, org-0004, org-0005)"
  },
  {
   "id": "evt-0018",
@@ -227,7 +257,9 @@
   "selo": "verificar",
   "vertical": "Manutenção e Confiabilidade",
   "verificado_em": "2026-11-30",
-  "cidade": "São Paulo/SP"
+  "cidade": "São Paulo/SP",
+  "status": "futuro",
+  "evidencia": "relatórios de 30/11/2026 e auditoria do repositório; página oficial a reabrir (org-0001, org-0002, org-0003, org-0004, org-0005)"
  },
  {
   "id": "evt-0019",
@@ -240,7 +272,9 @@
   "selo": "verificar",
   "vertical": "Siderurgia, Metalurgia e Fundição",
   "verificado_em": "2026-11-30",
-  "cidade": "Joinville/SC"
+  "cidade": "Joinville/SC",
+  "status": "futuro",
+  "evidencia": "relatórios de 30/11/2026 e auditoria do repositório; página oficial a reabrir (org-0001, org-0002, org-0003, org-0004, org-0005)"
  },
  {
   "id": "evt-0020",
@@ -253,7 +287,9 @@
   "selo": "verificar",
   "vertical": "Energia e Eletricidade",
   "verificado_em": "2026-11-30",
-  "cidade": "São Paulo/SP"
+  "cidade": "São Paulo/SP",
+  "status": "futuro",
+  "evidencia": "relatórios de 30/11/2026 e auditoria do repositório; página oficial a reabrir (org-0001, org-0002, org-0003, org-0004, org-0005)"
  },
  {
   "id": "evt-0021",
@@ -266,7 +302,9 @@
   "selo": "verificar",
   "vertical": "Energia e Eletricidade",
   "verificado_em": "2026-11-30",
-  "cidade": "Foz do Iguaçu/PR"
+  "cidade": "Foz do Iguaçu/PR",
+  "status": "futuro",
+  "evidencia": "relatórios de 30/11/2026 e auditoria do repositório; página oficial a reabrir (org-0001, org-0002, org-0003, org-0004, org-0005)"
  },
  {
   "id": "evt-0022",
@@ -279,7 +317,9 @@
   "selo": "verificar",
   "vertical": "Energia e Eletricidade",
   "verificado_em": "2026-12-01",
-  "cidade": "Rio de Janeiro/RJ"
+  "cidade": "Rio de Janeiro/RJ",
+  "status": "futuro",
+  "evidencia": "relatórios de 30/11/2026 e auditoria do repositório; página oficial a reabrir (org-0001, org-0002, org-0003, org-0004, org-0005)"
  },
  {
   "id": "evt-0023",
@@ -292,7 +332,9 @@
   "selo": "verificar",
   "vertical": "Energia e Eletricidade",
   "verificado_em": "2026-12-01",
-  "cidade": "Rio de Janeiro/RJ"
+  "cidade": "Rio de Janeiro/RJ",
+  "status": "futuro",
+  "evidencia": "relatórios de 30/11/2026 e auditoria do repositório; página oficial a reabrir (org-0001, org-0002, org-0003, org-0004, org-0005)"
  },
  {
   "id": "evt-0024",
@@ -305,7 +347,9 @@
   "selo": "verificar",
   "vertical": "Meio Ambiente e Sustentabilidade",
   "verificado_em": "2026-12-01",
-  "cidade": "Bento Gonçalves/RS"
+  "cidade": "Bento Gonçalves/RS",
+  "status": "futuro",
+  "evidencia": "relatórios de 30/11/2026 e auditoria do repositório; página oficial a reabrir (org-0001, org-0002, org-0003, org-0004, org-0005)"
  },
  {
   "id": "evt-0025",
@@ -318,7 +362,9 @@
   "selo": "gratuito",
   "vertical": "Automotivo e Mobilidade",
   "verificado_em": "2026-12-01",
-  "cidade": "São Paulo/SP"
+  "cidade": "São Paulo/SP",
+  "status": "futuro",
+  "evidencia": "relatórios de 30/11/2026 e auditoria do repositório; página oficial a reabrir (org-0001, org-0002, org-0003, org-0004, org-0005)"
  },
  {
   "id": "evt-0026",
@@ -331,7 +377,9 @@
   "selo": "verificar",
   "vertical": "Automotivo e Mobilidade",
   "verificado_em": "2026-12-01",
-  "cidade": "São Paulo/SP"
+  "cidade": "São Paulo/SP",
+  "status": "futuro",
+  "evidencia": "relatórios de 30/11/2026 e auditoria do repositório; página oficial a reabrir (org-0001, org-0002, org-0003, org-0004, org-0005)"
  },
  {
   "id": "evt-0027",
@@ -344,7 +392,9 @@
   "selo": "verificar",
   "vertical": "Automotivo e Mobilidade",
   "verificado_em": "2026-12-01",
-  "cidade": "São Paulo/SP"
+  "cidade": "São Paulo/SP",
+  "status": "futuro",
+  "evidencia": "relatórios de 30/11/2026 e auditoria do repositório; página oficial a reabrir (org-0001, org-0002, org-0003, org-0004, org-0005)"
  },
  {
   "id": "evt-0028",
@@ -357,7 +407,9 @@
   "selo": "verificar",
   "vertical": "Óleo, Gás e Offshore",
   "verificado_em": "2026-12-01",
-  "cidade": "Rio de Janeiro/RJ"
+  "cidade": "Rio de Janeiro/RJ",
+  "status": "futuro",
+  "evidencia": "relatórios de 30/11/2026 e auditoria do repositório; página oficial a reabrir (org-0001, org-0002, org-0003, org-0004, org-0005)"
  },
  {
   "id": "evt-0029",
@@ -370,7 +422,9 @@
   "selo": "verificar",
   "vertical": "Óleo, Gás e Offshore",
   "verificado_em": "2026-12-01",
-  "cidade": "Rio de Janeiro/RJ"
+  "cidade": "Rio de Janeiro/RJ",
+  "status": "futuro",
+  "evidencia": "relatórios de 30/11/2026 e auditoria do repositório; página oficial a reabrir (org-0001, org-0002, org-0003, org-0004, org-0005)"
  },
  {
   "id": "evt-0030",
@@ -383,7 +437,9 @@
   "selo": "verificar",
   "vertical": "Óleo, Gás e Offshore",
   "verificado_em": "2026-12-01",
-  "cidade": "Belém/PA"
+  "cidade": "Belém/PA",
+  "status": "futuro",
+  "evidencia": "relatórios de 30/11/2026 e auditoria do repositório; página oficial a reabrir (org-0001, org-0002, org-0003, org-0004, org-0005)"
  },
  {
   "id": "evt-0031",
@@ -396,6 +452,8 @@
   "selo": "verificar",
   "vertical": "Automação Industrial",
   "verificado_em": "2026-12-01",
-  "cidade": "Fortaleza/CE"
+  "cidade": "Fortaleza/CE",
+  "status": "futuro",
+  "evidencia": "relatórios de 30/11/2026 e auditoria do repositório; página oficial a reabrir (org-0001, org-0002, org-0003, org-0004, org-0005)"
  }
 ]

@@ -6,7 +6,10 @@ Uso (na raiz do repositório):
   python3 scripts/rotina.py ingerir-fontes   staging/candidatos.json [--aplicar] [--aceitar-vertical-nova]
   python3 scripts/rotina.py ingerir-eventos  staging/eventos_novos.json [--aplicar]
   python3 scripts/rotina.py sincronizar
-  python3 scripts/rotina.py checar-links [--so-novas]
+  python3 scripts/rotina.py checar-links [--ultimas N]
+  python3 scripts/rotina.py ingerir-especialistas ARQ [--aplicar]
+  python3 scripts/rotina.py registrar-origem ARQ... [--data AAAA-MM-DD] [--nota TEXTO]
+  python3 scripts/rotina.py arquivar [--aplicar]
 
 Sem --aplicar, tudo roda em modo simulação (nada é gravado).
 Só biblioteca padrão do Python 3.8+.
@@ -25,8 +28,44 @@ CAMPOS_FONTE = ["id", "instituicao", "tema", "vertical", "formato", "modo", "sel
                 "certificado", "url", "destaque"]
 OBRIG_FONTE = ["instituicao", "tema", "vertical", "formato", "modo", "selo", "url"]
 OBRIG_EVENTO = ["fonte_id", "titulo", "inicio", "modo", "link", "selo", "verificado_em"]
+TIPOS_FONTE = {"organizador", "plataforma", "agregador", "imprensa"}
+ESCOPOS = {"nacional", "regional", "internacional"}
+STATUS_URL = {"ok", "quebrada", "bloqueio_robo", "sem_url"}
+TIPOS_EVENTO = {"feira", "congresso", "seminario", "webinar", "curso", "treinamento", "simposio", "summit"}
+STATUS_EVENTO = {"futuro", "realizado", "cancelado", "adiado"}
+OPC_FONTE = ["tipo", "dominios_alternativos", "escopo", "verificado_em", "evidencia", "status_url"]
+OPC_EVENTO = ["tipo", "edicao", "organizador_id", "apoiadores", "preco", "carga_horaria", "certificado", "status", "evidencia"]
+BASE_EVENTO = ["id", "fonte_id", "titulo", "inicio", "fim", "modo", "link", "selo", "vertical", "verificado_em", "cidade", "org"]
+LISTAS = {"dominios_alternativos", "apoiadores"}
+ESPEC, HIST, ORIG = RAIZ / "especialistas.json", RAIZ / "historico.json", RAIZ / "origens.json"
 ISO = re.compile(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(:\d{2})?([+-]\d{2}:\d{2}|Z)$")
 DATA = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+
+
+def erros_opcionais(x, fonte, prefixo):
+    """Valida os campos opcionais do esquema v2 (todos opcionais; só checa o que estiver presente)."""
+    er = []
+    if fonte:
+        if x.get("tipo") and x["tipo"] not in TIPOS_FONTE: er.append(f"{prefixo}: tipo inválido '{x['tipo']}'")
+        if x.get("escopo") and x["escopo"] not in ESCOPOS: er.append(f"{prefixo}: escopo inválido '{x['escopo']}'")
+        if x.get("status_url") and x["status_url"] not in STATUS_URL: er.append(f"{prefixo}: status_url inválido '{x['status_url']}'")
+    else:
+        if x.get("tipo") and x["tipo"] not in TIPOS_EVENTO: er.append(f"{prefixo}: tipo inválido '{x['tipo']}'")
+        if x.get("status") and x["status"] not in STATUS_EVENTO: er.append(f"{prefixo}: status inválido '{x['status']}'")
+    for k in LISTAS:
+        if k in x and not isinstance(x[k], list): er.append(f"{prefixo}: '{k}' deve ser lista")
+    if x.get("verificado_em") and not DATA.match(x["verificado_em"]): er.append(f"{prefixo}: verificado_em deve ser AAAA-MM-DD")
+    return er
+
+
+def opcionais_de(c, campos):
+    out = {}
+    for k in campos:
+        v = c.get(k)
+        if v in (None, "", []): continue
+        if k in LISTAS and isinstance(v, str): v = [t.strip() for t in v.split(";") if t.strip()]
+        out[k] = v
+    return out
 
 
 def carregar(p):
@@ -96,6 +135,10 @@ def problemas_base():
             erros.append(f"fontes.json {x.get('id')}: url inválida")
         if not x.get("url"):
             avisos.append(f"fontes.json {x.get('id')} ({x.get('instituicao')}): sem URL")
+        erros += erros_opcionais(x, True, f"fontes.json {x.get('id')}")
+        for k in x:
+            if k not in CAMPOS_FONTE + OPC_FONTE:
+                avisos.append(f"fontes.json {x.get('id')}: campo desconhecido '{k}'")
     vistos = {}
     for x in fontes:
         k = chave_url(x.get("url"))
@@ -112,6 +155,18 @@ def problemas_base():
         erros += erros_evento(e, set(ids), prefixo=f"eventos.json {e.get('id')}", exigir_cidade=False)
         if e.get("modo") in ("presencial", "hibrido") and not e.get("cidade"):
             avisos.append(f"eventos.json {e.get('id')}: presencial sem 'cidade'")
+        erros += erros_opcionais(e, False, f"eventos.json {e.get('id')}")
+        for k in e:
+            if k not in BASE_EVENTO + OPC_EVENTO:
+                avisos.append(f"eventos.json {e.get('id')}: campo desconhecido '{k}'")
+    ids_ev = {e.get("id") for e in eventos}
+    for arq, nome in ((ESPEC, "especialistas.json"), (HIST, "historico.json")):
+        if arq.exists():
+            for x in carregar(arq):
+                if nome == "especialistas.json" and x.get("evento_id") and x["evento_id"] not in ids_ev | {h.get("id") for h in (carregar(HIST) if HIST.exists() else [])}:
+                    erros.append(f"{nome} {x.get('id')}: evento_id '{x['evento_id']}' não existe")
+                if nome == "especialistas.json" and not (x.get("nome") and x.get("evidencia_url")):
+                    erros.append(f"{nome} {x.get('id')}: nome e evidencia_url são obrigatórios")
     return erros, avisos
 
 
@@ -202,7 +257,12 @@ def cmd_ingerir_fontes(a):
         aviso = ""
         if c["formato"] not in formatos:
             aviso = f" (formato novo '{c['formato']}')"
+        er_o = erros_opcionais(c, True, "")
+        if er_o:
+            rel.append(("REJEITADA", rot, "; ".join(x.lstrip(": ") for x in er_o)))
+            continue
         reg = {k2: c.get(k2) for k2 in CAMPOS_FONTE if k2 != "id"}
+        reg.update(opcionais_de(c, OPC_FONTE))
         reg = {"id": f"NOVO-{prox:03d}", **reg}
         prox += 1
         novos.append(reg)
@@ -223,7 +283,9 @@ def cmd_ingerir_eventos(a):
     for i, c in enumerate(cand, 1):
         c = {k: (v.strip() if isinstance(v, str) else v) for k, v in c.items() if v not in (None, "")}
         rot = f"#{i} {c.get('titulo') or '(sem título)'}"
-        er = erros_evento(c, ids, prefixo="")
+        for k in LISTAS:
+            if isinstance(c.get(k), str): c[k] = [t.strip() for t in c[k].split(";") if t.strip()]
+        er = erros_evento(c, ids, prefixo="") + erros_opcionais(c, False, "")
         if er:
             rel.append(("REJEITADO", rot, "; ".join(x.lstrip(": ") for x in er)))
             continue
@@ -313,6 +375,81 @@ def cmd_checar_links(a):
     return 0
 
 
+# ------------------------------------------------- especialistas / origens / histórico
+def _prox(lista, pref):
+    n = max((int(m.group(1)) for x in lista if (m := re.search(r"(\d+)$", x.get("id", "")))), default=0)
+    return n + 1
+
+
+def _lista(p):
+    return carregar(p) if p.exists() else []
+
+
+def cmd_ingerir_especialistas(a):
+    """Colunas aceitas: nome, cargo, empresa, evento_origem, tema, data_evento, evidencia_url.
+    Regra: o vínculo vale só para a data da evidência; nunca é inferido para o presente."""
+    esp, eventos = _lista(ESPEC), carregar(EVENTOS) + _lista(HIST)
+    por_titulo = {chave_nome(e["titulo"]): e["id"] for e in eventos}
+    vistos = {(chave_nome(x["nome"]), chave_nome(x.get("evento_origem", ""))) for x in esp}
+    n = _prox(esp, "esp")
+    novos, rel = [], []
+    for i, c in enumerate(ler_entrada(a.arquivo), 1):
+        c = {k: (v.strip() if isinstance(v, str) else v) for k, v in c.items()}
+        rot = f"#{i} {c.get('nome') or '(sem nome)'}"
+        if not c.get("nome") or not url_ok(c.get("evidencia_url", "")):
+            rel.append(("REJEITADO", rot, "nome e evidencia_url (http/https) são obrigatórios")); continue
+        k = (chave_nome(c["nome"]), chave_nome(c.get("evento_origem", "")))
+        if k in vistos:
+            rel.append(("DUPLICADO", rot, "mesmo nome e evento")); continue
+        reg = {"id": f"esp-{n:04d}", "nome": c["nome"], "cargo": c.get("cargo") or None, "empresa": c.get("empresa") or None,
+               "evento_origem": c.get("evento_origem") or None, "evento_id": por_titulo.get(chave_nome(c.get("evento_origem", ""))) or None,
+               "tema": c.get("tema") or None, "data_evidencia": c.get("data_evento") or None, "evidencia_url": c["evidencia_url"],
+               "papel": c.get("papel") or None}
+        n += 1; vistos.add(k); novos.append({kk: vv for kk, vv in reg.items() if vv is not None})
+        rel.append(("ADICIONADO", rot, reg["id"] + ("" if reg["evento_id"] else " (evento não encontrado em eventos.json)")))
+    return fechar_ingestao("especialistas", a, rel, novos, esp, ESPEC)
+
+
+def cmd_registrar_origem(a):
+    """Registra um arquivo recebido (hash, data) em origens.json para ligar registros à evidência."""
+    import hashlib
+    orig = _lista(ORIG)
+    for caminho in a.arquivos:
+        p = Path(caminho)
+        h = hashlib.sha256(p.read_bytes()).hexdigest()
+        if any(o.get("sha256") == h for o in orig):
+            print(f"JÁ REGISTRADO {p.name}"); continue
+        reg = {"id": f"org-{_prox(orig, 'org'):04d}", "arquivo": p.name, "sha256": h, "bytes": p.stat().st_size,
+               "recebido_em": a.data or dt.date.today().isoformat(), "nota": a.nota or "", "itens_gerados": []}
+        orig.append(reg); print(f"REGISTRADO {reg['id']} {p.name}")
+    gravar(ORIG, orig)
+    return 0
+
+
+def cmd_arquivar(a):
+    """Move eventos já encerrados de eventos.json para historico.json (preserva, não apaga)."""
+    ev, hist = carregar(EVENTOS), _lista(HIST)
+    ref = dt.datetime.now(dt.timezone.utc)
+    mantem, mover = [], []
+    for e in ev:
+        fim = e.get("fim") or e.get("inicio")
+        try:
+            passou = dt.datetime.fromisoformat(fim.replace("Z", "+00:00")) < ref
+        except Exception:
+            passou = False
+        (mover if passou else mantem).append(e)
+    for e in mover:
+        e = dict(e); e["status"] = e.get("status") if e.get("status") in ("cancelado", "adiado") else "realizado"
+        hist.append(e)
+    print(f"{len(mover)} evento(s) encerrado(s) para arquivar; {len(mantem)} permanecem.")
+    for e in mover: print("  ->", e["id"], e["titulo"])
+    if a.aplicar and mover:
+        gravar(EVENTOS, mantem); gravar(HIST, hist); print("Gravado eventos.json e historico.json.")
+    elif not a.aplicar:
+        print("Simulação: nada gravado. Use --aplicar.")
+    return 0
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sp = p.add_subparsers(dest="cmd", required=True)
@@ -324,6 +461,9 @@ def main():
         s.add_argument("--aceitar-vertical-nova", action="store_true")
         s.set_defaults(fn=fn)
     sp.add_parser("sincronizar").set_defaults(fn=cmd_sincronizar)
+    s2 = sp.add_parser("ingerir-especialistas"); s2.add_argument("arquivo"); s2.add_argument("--aplicar", action="store_true"); s2.add_argument("--aceitar-vertical-nova", action="store_true"); s2.set_defaults(fn=cmd_ingerir_especialistas)
+    s3 = sp.add_parser("registrar-origem"); s3.add_argument("arquivos", nargs="+"); s3.add_argument("--data"); s3.add_argument("--nota"); s3.set_defaults(fn=cmd_registrar_origem)
+    s4 = sp.add_parser("arquivar"); s4.add_argument("--aplicar", action="store_true"); s4.set_defaults(fn=cmd_arquivar)
     s = sp.add_parser("checar-links")
     s.add_argument("--ultimas", type=int, default=0, help="checa só as N últimas fontes")
     s.set_defaults(fn=cmd_checar_links)

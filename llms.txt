@@ -23,3 +23,5 @@ A agenda com datas (`eventos.json`) é preenchida por rodadas de coleta e pode e
 
 Índice geral: [Projeto Industrial](https://projetoindustrial.github.io/)
 <!-- relacionados:fim -->
+
+Arquivos de dados adicionais: especialistas.json (palestrantes e instrutores com evidência e data), origens.json (relatórios recebidos, com hash) e historico.json (eventos encerrados, quando houver). Campos extras de fontes.json e eventos.json são opcionais.
