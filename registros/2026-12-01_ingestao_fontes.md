@@ -41,3 +41,13 @@ Arquivo de entrada: `staging/candidatos_2026-12-01_lote2.json`
 | ADICIONADA | #36 Automec | NOVO-218 |
 | ADICIONADA | #37 Congresso & ExpoFenabrave | NOVO-219 |
 | ADICIONADA | #38 Future Mobility Brasil | NOVO-220 |
+
+
+# Ingestão de fontes — 2026-12-01T08:29:29
+Arquivo de entrada: `staging/candidatos_2026-12-01_lote3.json`
+
+| Situação | Item | Detalhe |
+|---|---|---|
+| ADICIONADA | #1 ABEMI | NOVO-221 |
+| ADICIONADA | #2 ILOS (Fórum ILOS) | NOVO-222 |
+| ADICIONADA | #3 ANFAVEA | NOVO-223 |

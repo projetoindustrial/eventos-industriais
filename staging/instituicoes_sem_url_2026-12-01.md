@@ -5,3 +5,7 @@ O JSON enviado traz setores, instituições e eventos por nome, sem nenhum link.
 ABEMI, ABIQUIM (já tem página de academia no TXT), ABRAGE, SINAVAL, ABIT, ABAG, ILOS, ANFAVEA, AIAB, ABPol, SBPC, SNIC, ABINOX, Instituto Aço Brasil, WPO, ITA, Web Summit / Campus Party (fora do escopo industrial).
 Eventos citados sem data/link: Congresso Aço Brasil 2026, ABSOLAR Meeting, ENASOL+, Seminário UHR, Fórum ABRE, Fórum ILOS 32º, ANFAVEA VISIONS 2027, LAAD 2027, CBPol 19º (2027), Reunião Anual SBPC 78ª, Seminário de Gás Natural IBP 20º.
 Divergência a corrigir no JSON: "41º CBMGA" aparece como 2025; o 41º foi em 27–29/10/2026.
+
+## Andamento (lote 3, passo 1)
+Resolvidas e ingeridas: ABEMI (abemi.org.br, confirmada na busca), ILOS (forumilos.com.br, do TXT de auditoria), ANFAVEA (anfavea.com.br, confirmada na busca). ABIQUIM já estava cadastrada.
+Ainda sem URL confirmada (cada busca devolve muito texto; seguem em fila): ABRAGE, SINAVAL, ABIT, ABAG, AIAB, ABPol, SBPC, SNIC, ABINOX, Instituto Aço Brasil.

@@ -1,0 +1,35 @@
+[
+ {
+  "instituicao": "ABEMI",
+  "tema": "Engenharia industrial; empreendimentos; compliance e ESG; cursos",
+  "vertical": "Gestão, Projetos e Lean",
+  "formato": "Webinar/Evento",
+  "modo": "presencial",
+  "selo": "verificar",
+  "certificado": "A confirmar",
+  "url": "https://abemi.org.br/",
+  "destaque": false
+ },
+ {
+  "instituicao": "ILOS (Fórum ILOS)",
+  "tema": "Logística e supply chain; Fórum ILOS; cursos e eventos",
+  "vertical": "Logística e Movimentação",
+  "formato": "Webinar/Evento",
+  "modo": "presencial",
+  "selo": "verificar",
+  "certificado": "A confirmar",
+  "url": "https://forumilos.com.br/",
+  "destaque": false
+ },
+ {
+  "instituicao": "ANFAVEA",
+  "tema": "Indústria automotiva; estatísticas; ANFAVEA Visions",
+  "vertical": "Automotivo e Mobilidade",
+  "formato": "Webinar/Evento",
+  "modo": "presencial",
+  "selo": "verificar",
+  "certificado": "A confirmar",
+  "url": "https://www.anfavea.com.br/",
+  "destaque": false
+ }
+]
