@@ -6,7 +6,7 @@ Site: https://projetoindustrial.github.io/eventos-industriais/
 
 ## Arquivos
 - `index.html`: página única (Agenda, Fontes, Sobre).
-- `fontes.json`: 166 fontes de programação (instituição, tema, vertical, formato, selo de acesso, link).
+- `fontes.json`: 167 fontes de programação (instituição, tema, vertical, formato, selo de acesso, link).
 - `eventos.json`: eventos com data. Começa vazio e é preenchido por rodadas de coleta.
 
 ## Formato de `eventos.json`

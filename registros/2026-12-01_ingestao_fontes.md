@@ -59,3 +59,11 @@ Arquivo de entrada: `staging/candidatos_2026-12-01_lote4.json`
 | Situação | Item | Detalhe |
 |---|---|---|
 | ADICIONADA | #1 Instituto Aço Brasil | NOVO-224 |
+
+
+# Ingestão de fontes — 2026-12-01T20:05:05
+Arquivo de entrada: `staging/candidatos_2026-12-01_lote5.json`
+
+| Situação | Item | Detalhe |
+|---|---|---|
+| ADICIONADA | #1 ABPol (Associação Brasileira de Polímeros) | NOVO-225 |

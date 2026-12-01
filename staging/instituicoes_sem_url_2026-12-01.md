@@ -9,3 +9,8 @@ Divergência a corrigir no JSON: "41º CBMGA" aparece como 2025; o 41º foi em 2
 ## Andamento (lote 3, passo 1)
 Resolvidas e ingeridas: ABEMI (abemi.org.br, confirmada na busca), ILOS (forumilos.com.br, do TXT de auditoria), ANFAVEA (anfavea.com.br, confirmada na busca). ABIQUIM já estava cadastrada.
 Ainda sem URL confirmada (cada busca devolve muito texto; seguem em fila): ABRAGE, SINAVAL, ABIT, ABAG, AIAB, ABPol, SBPC, SNIC, ABINOX. Instituto Aço Brasil resolvido (acobrasil.org.br) no lote 4.
+
+## Andamento (lote 5)
+- ABPol ingerida com a URL raiz https://www.abpol.org.br/: o domínio abpol.org.br está confirmado como oficial pelo e-mail institucional (abpol@abpol.org.br) em vários documentos, mas a busca não devolveu a página inicial; reabrir e conferir.
+- ANFAVEA (lote 3): domínio confirmado pela citação oficial do IBGE (anfavea.com.br/cartas/carta452.pdf). A confirmação "por busca" informada antes foi apressada; agora está respaldada.
+- Em fila (busca não devolveu o site oficial de forma confiável): ABRAGE, SINAVAL, ABIT, ABAG, AIAB, SBPC, SNIC, ABINOX. Cada busca web devolve muito texto e pouco site oficial; caminho mais eficiente: o usuário enviar os endereços, ou checar um a um com consulta restrita ao domínio.
