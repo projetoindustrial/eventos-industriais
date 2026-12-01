@@ -26,3 +26,6 @@ Use `staging/eventos_modelo.json` e `ingerir-eventos`. Exige: `fonte_id` existen
 - `modo`: online, presencial, hibrido
 - `certificado`: Sim, Não, Parcial, A confirmar, Declaração
 - `formato` (existentes): Webinar/Evento, EAD + Webinar/Evento, Presencial
+
+## Mineração de relatórios (achar mais fontes)
+`python3 scripts/minerar.py ARQUIVOS... --saida staging/mineracao_AAAA-MM-DD` lê PDF (pdftotext), TXT, JSON, CSV e MD, extrai links e domínios, religa URLs quebradas em fim de linha de PDF e compara com `fontes.json`/`eventos.json`. Saídas: `dominios.csv` (situação: ja_cadastrado, plataforma, imprensa, referencia, candidato), `candidatos_auto.json` (esqueleto, exige revisão de nome/vertical) e `resumo.md`. Regras: plataforma de inscrição (Even3, Sympla) nunca é organizador; imprensa/agregador é pista, não fonte; domínio alternativo de instituição já cadastrada (ex.: abramanoficial.org.br = ABRAMAN) é revisado à mão. Depois da curadoria, o lote segue o ciclo normal (`ingerir-fontes`, `ingerir-eventos`).
