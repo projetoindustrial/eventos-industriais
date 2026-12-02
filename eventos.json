@@ -130,16 +130,16 @@
   "id": "evt-0010",
   "fonte_id": "NOVO-178",
   "titulo": "EXPOMAFE 2027",
-  "inicio": "2027-05-04T00:00:00-03:00",
-  "fim": "2027-05-08T23:59:00-03:00",
+  "inicio": "2027-05-04T10:00:00-03:00",
+  "fim": "2027-05-08T17:00:00-03:00",
   "modo": "presencial",
   "link": "https://www.expomafe.com.br/",
   "selo": "inscricao",
   "vertical": "Automação Industrial",
-  "verificado_em": "2026-11-30",
+  "verificado_em": "2026-12-01",
   "cidade": "São Paulo/SP",
   "status": "futuro",
-  "evidencia": "relatórios de 30/11/2026 e auditoria do repositório; página oficial a reabrir (org-0001, org-0002, org-0003, org-0004, org-0005)"
+  "evidencia": "página oficial reaberta em 01/12/2026: 04–08/05/2027, ter–sex 10h–19h e sáb 9h–17h, São Paulo Expo; inscrição gratuita anunciada"
  },
  {
   "id": "evt-0011",
@@ -280,16 +280,16 @@
   "id": "evt-0020",
   "fonte_id": "IE-023",
   "titulo": "Brazil Windpower 2027",
-  "inicio": "2027-10-19T00:00:00-03:00",
-  "fim": "2027-10-21T23:59:00-03:00",
+  "inicio": "2027-10-19T10:00:00-03:00",
+  "fim": "2027-10-21T20:00:00-03:00",
   "modo": "presencial",
   "link": "https://www.brazilwindpower.com.br/en/",
   "selo": "verificar",
   "vertical": "Energia e Eletricidade",
-  "verificado_em": "2026-11-30",
+  "verificado_em": "2026-12-01",
   "cidade": "São Paulo/SP",
   "status": "futuro",
-  "evidencia": "relatórios de 30/11/2026 e auditoria do repositório; página oficial a reabrir (org-0001, org-0002, org-0003, org-0004, org-0005)"
+  "evidencia": "página oficial reaberta em 01/12/2026: 18ª edição, 19–21/10/2027, 10h–20h, São Paulo Expo"
  },
  {
   "id": "evt-0021",
