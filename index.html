@@ -49,7 +49,7 @@ section p{max-width:62ch}
 <body>
 <div class="w">
 <h1>Eventos industriais</h1>
-<p class="lead">Palestras, webinars e treinamentos para quem trabalha ou estuda para a indústria. Cada item mostra se o acesso é gratuito. A agenda com datas é preenchida por rodadas de coleta; enquanto estiver vazia, use as fontes de programação.</p>
+<p class="lead">Palestras, webinars e treinamentos para quem trabalha ou estuda para a indústria. Cada item mostra se o acesso é gratuito. A agenda lista eventos com data publicados nas páginas das instituições; as fontes reúnem quem promove formação técnica. Tudo é atualizado por rodadas de coleta.</p>
 <nav aria-label="Seções"><a href="#agenda">Agenda</a><a href="#fontes">Fontes</a><a href="#sobre">Sobre</a></nav>
 <div id="bar">
 <select id="per" aria-label="Período"><option value="">Todo o período</option><option value="hoje">Hoje</option><option value="7">Próximos 7 dias</option><option value="30">Próximos 30 dias</option></select>
@@ -61,7 +61,7 @@ section p{max-width:62ch}
 <main id="main"></main>
 <section id="sobre" hidden>
 <p>Esta agenda reúne eventos de formação técnica industrial e as instituições que os promovem. Entram eventos online, presenciais e híbridos, cada um com um selo de acesso.</p>
-<p><span class="b gratuito">Gratuito</span> aberto ao público. <span class="b inscricao">Inscrição</span> pede cadastro ou tem custo a confirmar. <span class="b seletivo">Seletivo</span> depende de edital ou seleção. <span class="b restrito">Restrito</span> é para clientes, associados ou empresas. <span class="b verificar">A verificar</span> ainda não confirmado.</p>
+<p><span class="b gratuito">Gratuito</span> aberto ao público. <span class="b inscricao">Inscrição</span> pede cadastro ou tem custo a confirmar. <span class="b seletivo">Seletivo</span> depende de edital ou seleção. <span class="b pago">Pago</span> tem custo. <span class="b restrito">Restrito</span> é para clientes, associados ou empresas. <span class="b verificar">A verificar</span> ainda não confirmado.</p>
 <p>Confirme data, horário e vagas na página oficial antes de se inscrever. Os selos refletem a última verificação do catálogo. Nomes e links pertencem às instituições citadas.</p>
 </section>
 <footer>Dados do catálogo unificado de fontes de formação técnica industrial.</footer>
@@ -96,7 +96,7 @@ document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.getAttri
 $('#per').hidden=r!=='agenda';$('#bar').hidden=r==='sobre';$('#main').hidden=r==='sobre';$('#sobre').hidden=r!=='sobre';
 if(r==='agenda')agenda();else if(r==='fontes')fontes()}
 Promise.all([fetch('eventos.json').then(r=>r.json()),fetch('fontes.json').then(r=>r.json())]).then(([e,f])=>{
-EV=e;FO=f;
+EV=e;FO=f;{const d=EV.map(x=>x.verificado_em).filter(Boolean).sort().pop();if(d)$('footer').textContent+=' Última verificação: '+d.split('-').reverse().join('/')+'.'}
 fill('#modo',FO.map(x=>x.modo),v=>MODO[v]||v);fill('#aces',FO.map(x=>x.selo),v=>SELO[v]||v);fill('#vert',FO.map(x=>x.vertical));
 ['per','modo','aces','vert','q'].forEach(i=>$('#'+i).addEventListener('input',rota));
 addEventListener('hashchange',rota);rota()
