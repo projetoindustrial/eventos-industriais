@@ -52,21 +52,6 @@
   "status": "futuro"
  },
  {
-  "id": "evt-0005",
-  "fonte_id": "NOVO-166",
-  "titulo": "Conexão CBIC 2026",
-  "inicio": "2026-12-01T13:30:00-03:00",
-  "fim": "2026-12-01T19:00:00-03:00",
-  "modo": "presencial",
-  "link": "https://cbic.org.br/conexao-cbic-inscricoes-entram-na-reta-final-para-encontro-sobre-o-futuro-da-construcao/",
-  "selo": "gratuito",
-  "vertical": "Construção Civil e Estruturas",
-  "verificado_em": "2026-11-30",
-  "cidade": "Brasília/DF",
-  "status": "futuro",
-  "evidencia": "relatórios de 30/11/2026 e auditoria do repositório; página oficial a reabrir (org-0001, org-0002, org-0003, org-0004, org-0005)"
- },
- {
   "id": "evt-0006",
   "fonte_id": "NOVO-177",
   "titulo": "iBEM27 — Congresso Internacional de Engenharia de Manutenção",

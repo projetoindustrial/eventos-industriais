@@ -42,6 +42,8 @@ select,input{font:inherit;color:var(--tx);background:var(--sf);border:1px solid 
 .vz a{color:var(--ac)}
 footer{color:var(--mu);font-size:.85rem;margin-top:20px}
 section p{max-width:62ch}
+.yr{margin:16px 0 8px;font:600 .95rem/1.2 "IBM Plex Sans Condensed",sans-serif;color:var(--mu)}
+.st-realizado{color:var(--ok)}.st-cancelado{color:var(--no)}.st-adiado{color:var(--wa)}
 </style>
 <link rel="canonical" href="https://projetoindustrial.github.io/eventos-industriais/">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Eventos industriais: palestras, webinars e treinamentos", "description": "Agenda e fontes de palestras, webinars e eventos de formação técnica para a indústria brasileira.", "url": "https://projetoindustrial.github.io/eventos-industriais/", "inLanguage": "pt-BR", "isAccessibleForFree": true, "isPartOf": {"@type": "WebSite", "name": "Projeto Industrial", "url": "https://projetoindustrial.github.io/"}}</script>
@@ -50,18 +52,20 @@ section p{max-width:62ch}
 <div class="w">
 <h1>Eventos industriais</h1>
 <p class="lead">Palestras, webinars e treinamentos para quem trabalha ou estuda para a indústria. Cada item mostra se o acesso é gratuito. A agenda lista eventos com data publicados nas páginas das instituições; as fontes reúnem quem promove formação técnica. Tudo é atualizado por rodadas de coleta.</p>
-<nav aria-label="Seções"><a href="#agenda">Agenda</a><a href="#fontes">Fontes</a><a href="#sobre">Sobre</a></nav>
+<nav aria-label="Seções"><a href="#agenda">Agenda</a><a href="#fontes">Fontes</a><a href="#especialistas">Especialistas</a><a href="#historico">Histórico</a><a href="#sobre">Sobre</a></nav>
 <div id="bar">
 <select id="per" aria-label="Período"><option value="">Todo o período</option><option value="hoje">Hoje</option><option value="7">Próximos 7 dias</option><option value="30">Próximos 30 dias</option></select>
 <select id="modo" aria-label="Formato"><option value="">Qualquer formato</option></select>
 <select id="aces" aria-label="Acesso"><option value="">Qualquer acesso</option></select>
+<select id="sit" aria-label="Situação" hidden><option value="">Qualquer situação</option><option value="realizado">Realizado</option><option value="cancelado">Cancelado</option><option value="adiado">Adiado</option></select>
 <select id="vert" aria-label="Vertical"><option value="">Todas as verticais</option></select>
-<input id="q" type="search" placeholder="Buscar por instituição ou tema" aria-label="Buscar">
+<input id="q" type="search" placeholder="Buscar por nome, instituição ou tema" aria-label="Buscar">
 </div>
 <main id="main"></main>
 <section id="sobre" hidden>
 <p>Esta agenda reúne eventos de formação técnica industrial e as instituições que os promovem. Entram eventos online, presenciais e híbridos, cada um com um selo de acesso.</p>
 <p><span class="b gratuito">Gratuito</span> aberto ao público. <span class="b inscricao">Inscrição</span> pede cadastro ou tem custo a confirmar. <span class="b seletivo">Seletivo</span> depende de edital ou seleção. <span class="b pago">Pago</span> tem custo. <span class="b restrito">Restrito</span> é para clientes, associados ou empresas. <span class="b verificar">A verificar</span> ainda não confirmado.</p>
+<p><b>Especialistas</b> lista palestrantes e instrutores com a evidência de cada vínculo. O vínculo vale só para a data indicada, nunca para hoje por inferência. <b>Histórico</b> guarda eventos encerrados, cancelados e adiados, que saem da agenda mas não são apagados.</p>
 <p>Confirme data, horário e vagas na página oficial antes de se inscrever. Os selos refletem a última verificação do catálogo. Nomes e links pertencem às instituições citadas.</p>
 </section>
 <footer>Dados do catálogo unificado de fontes de formação técnica industrial.</footer>
@@ -71,7 +75,8 @@ const $=s=>document.querySelector(s),TZ='America/Sao_Paulo';
 const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const SELO={gratuito:'Gratuito',inscricao:'Inscrição',seletivo:'Seletivo',restrito:'Restrito',pago:'Pago',verificar:'A verificar'};
 const MODO={online:'Online',presencial:'Presencial',hibrido:'Híbrido'};
-let EV=[],FO=[];
+let EV=[],FO=[],ES=[],HI=[];
+const dmy=s=>s?String(s).slice(0,10).split('-').reverse().join('/'):'';
 const dia=d=>d.toLocaleDateString('sv-SE',{timeZone:TZ});
 const url=u=>/^https?:\/\//.test(u||'')?u:'';
 const sel=(k,t)=>`<span class="b ${k}">${esc(t)}</span>`;
@@ -90,15 +95,28 @@ $('#main').innerHTML=l.map(e=>`<article class="card"><div class="dt"><b>${esc(e.
 function fontes(){
 const l=FO.map(f=>({...f,titulo:f.instituicao,org:f.tema})).filter(passa);
 $('#main').innerHTML=l.length?`<p class="m">${l.length} fontes de programação</p>`+l.map(f=>`<article class="card"><div class="cd"><h3>${esc(f.titulo)}</h3><p>${esc(f.org)}</p>${sel(f.selo,SELO[f.selo])}${sel('m',MODO[f.modo])}${f.certificado==='Sim'?sel('m','Certificado'):''}<br>${link(f.url,'Página de programação')}</div></article>`).join(''):'<div class="vz">Nenhuma fonte com esses filtros.</div>'}
+function especialistas(){
+const q=$('#q').value.toLowerCase();
+const l=ES.filter(x=>!q||[x.nome,x.cargo,x.empresa,x.tema,x.evento_origem].join(' ').toLowerCase().includes(q)).sort((a,b)=>a.nome.localeCompare(b.nome,'pt-BR'));
+$('#main').innerHTML=l.length?`<p class="m">${l.length} especialistas com evidência</p>`+l.map(x=>`<article class="card"><div class="cd"><h3>${esc(x.nome)}</h3><p>${esc([x.cargo,x.empresa].filter(Boolean).join(', '))}</p>${x.tema?`<p>Tema: ${esc(x.tema)}</p>`:''}${x.evento_origem?sel('m',x.evento_origem):''}${x.data_evidencia?sel('m','Vínculo em '+dmy(x.data_evidencia)):''}<br>${link(x.evidencia_url,'Ver evidência')}</div></article>`).join(''):'<div class="vz">Nenhum especialista com esses filtros.</div>'}
+function historico(){
+const fo=Object.fromEntries(FO.map(f=>[f.id,f])),sit=$('#sit').value;
+let l=HI.map(e=>{const f=fo[e.fonte_id]||{};return{...e,titulo:e.titulo,org:f.instituicao||e.org||'',vertical:e.vertical||f.vertical}}).filter(passa).filter(e=>!sit||e.status===sit).sort((a,b)=>String(b.inicio).localeCompare(String(a.inicio)));
+if(!l.length){$('#main').innerHTML='<div class="vz">'+(HI.length?'Nenhum evento com esses filtros.':'Ainda não há eventos encerrados registrados.')+'</div>';return}
+const ST={realizado:'Realizado',cancelado:'Cancelado',adiado:'Adiado'};let ano='',h='';
+l.forEach(e=>{const a=String(e.inicio).slice(0,4);if(a!==ano){ano=a;h+=`<h2 class="yr">${esc(a)}</h2>`}
+h+=`<article class="card"><div class="dt"><b>${esc(String(e.inicio).slice(8,10))}</b>${esc(dmy(e.inicio).slice(3,5))}/${esc(a.slice(2))}</div><div class="cd"><h3>${esc(e.titulo)}</h3><p>${esc(e.org)}${e.cidade?'<br>'+esc(e.cidade):''}</p>${sel('st-'+(e.status||'realizado'),ST[e.status]||'Realizado')}${e.selo?sel(e.selo,SELO[e.selo]):''}<br>${link(e.link,'Página do evento')}</div></article>`});
+$('#main').innerHTML=h}
 function rota(){
 const r=(location.hash||'#agenda').slice(1);
 document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+r));
-$('#per').hidden=r!=='agenda';$('#bar').hidden=r==='sobre';$('#main').hidden=r==='sobre';$('#sobre').hidden=r!=='sobre';
-if(r==='agenda')agenda();else if(r==='fontes')fontes()}
-Promise.all([fetch('eventos.json').then(r=>r.json()),fetch('fontes.json').then(r=>r.json())]).then(([e,f])=>{
-EV=e;FO=f;{const d=EV.map(x=>x.verificado_em).filter(Boolean).sort().pop();if(d)$('footer').textContent+=' Última verificação: '+d.split('-').reverse().join('/')+'.'}
+$('#per').hidden=r!=='agenda';$('#sit').hidden=r!=='historico';['modo','aces','vert'].forEach(i=>$('#'+i).hidden=r==='especialistas');$('#bar').hidden=r==='sobre';$('#main').hidden=r==='sobre';$('#sobre').hidden=r!=='sobre';
+if(r==='agenda')agenda();else if(r==='fontes')fontes();else if(r==='especialistas')especialistas();else if(r==='historico')historico()}
+const opc=u=>fetch(u).then(r=>r.ok?r.json():[]).catch(()=>[]);
+Promise.all([fetch('eventos.json').then(r=>r.json()),fetch('fontes.json').then(r=>r.json()),opc('especialistas.json'),opc('historico.json')]).then(([e,f,es,hi])=>{
+EV=e;FO=f;ES=es;HI=hi;{const d=EV.map(x=>x.verificado_em).filter(Boolean).sort().pop();if(d)$('footer').textContent+=' Última verificação: '+d.split('-').reverse().join('/')+'.'}
 fill('#modo',FO.map(x=>x.modo),v=>MODO[v]||v);fill('#aces',FO.map(x=>x.selo),v=>SELO[v]||v);fill('#vert',FO.map(x=>x.vertical));
-['per','modo','aces','vert','q'].forEach(i=>$('#'+i).addEventListener('input',rota));
+['per','modo','aces','vert','sit','q'].forEach(i=>$('#'+i).addEventListener('input',rota));
 addEventListener('hashchange',rota);rota()
 }).catch(()=>{$('#main').innerHTML='<div class="vz">Não foi possível carregar os dados. Recarregue a página.</div>'});
 </script>
