@@ -25,3 +25,8 @@ Origem: relatórios enviados em 30/11/2026 (3 PDFs de inteligência B2B, CSV/JSO
 - Webinar WRI/LawInfra (01/12/2026), Tractian (03/12/2026), ABIMAQ (dez/2026): fonte do evento sem cadastro em fontes.json (WRI) ou página de hub (Tractian). Tractian já entrou como fonte.
 - Especialistas (sprint1_especialistas_1_.csv, 16 nomes): o site não tem campo de especialista; mantidos no pacote de origem.
 - Eventos fora do Brasil (Maintenance Poland, Mercury Training, WASET, AMPP): fora do escopo nacional.
+
+## Atualização de 04/12/2026
+- Brasil Oil & Gas Summit 2027 (Martin Group): RETIRADO da agenda. Não localizada página oficial nem data confirmada na busca. Volta quando houver página e data.
+- iBEM27: título e setor corrigidos (é encontro de energia, não de manutenção). Data 24–26/02/2027 e local Salvador confirmados por notícia; site oficial pendente de leitura.
+- Especialistas ligados ao Brasil Oil & Gas Summit (4, do CSV): permanecem em especialistas.json com evento_origem, mas o evento não está na agenda até ser confirmado.
