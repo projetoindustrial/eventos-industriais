@@ -1,176 +1,6 @@
 [
  {
   "id": "esp-0001",
-  "nome": "Loran Mariano",
-  "cargo": "CEO and Founder",
-  "empresa": "Martin Group",
-  "evento_origem": "Brasil Oil & Gas Summit 2027",
-  "tema": "Petróleo e gás / Eventos",
-  "data_evidencia": "2027-04-13",
-  "evidencia_url": "https://brasiloilandgassummit.com/"
- },
- {
-  "id": "esp-0002",
-  "nome": "Susanna Frankel",
-  "cargo": "HSE Executive",
-  "empresa": "Petronas",
-  "evento_origem": "Brasil Oil & Gas Summit 2027",
-  "tema": "HSE / Segurança de processos",
-  "data_evidencia": "2027-04-13",
-  "evidencia_url": "https://brasiloilandgassummit.com/"
- },
- {
-  "id": "esp-0003",
-  "nome": "Henrique Osorio",
-  "cargo": "Diretor",
-  "empresa": "SACOR Siderotecnica SA",
-  "evento_origem": "Brasil Oil & Gas Summit 2027",
-  "tema": "Siderurgia",
-  "data_evidencia": "2027-04-13",
-  "evidencia_url": "https://brasiloilandgassummit.com/"
- },
- {
-  "id": "esp-0004",
-  "nome": "Marco Mello",
-  "cargo": "Digital Technology Manager",
-  "empresa": "Shell",
-  "evento_origem": "Brasil Oil & Gas Summit 2027",
-  "tema": "Transformação digital",
-  "data_evidencia": "2027-04-13",
-  "evidencia_url": "https://brasiloilandgassummit.com/"
- },
- {
-  "id": "esp-0005",
-  "nome": "Sergio Abud",
-  "cargo": "Latam Senior Application Engineer",
-  "empresa": "3M",
-  "evento_origem": "Brasil Oil & Gas Summit 2027",
-  "tema": "Química de poços / Fluífos",
-  "data_evidencia": "2027-04-13",
-  "evidencia_url": "https://brasiloilandgassummit.com/"
- },
- {
-  "id": "esp-0006",
-  "nome": "Gabriel Kropsch",
-  "cargo": "Fundador e Conselheiro",
-  "empresa": "Sinergás",
-  "evento_origem": "Brasil Oil & Gas Summit 2027",
-  "tema": "GNL / Biometano / Logística",
-  "data_evidencia": "2027-04-13",
-  "evidencia_url": "https://brasiloilandgassummit.com/"
- },
- {
-  "id": "esp-0007",
-  "nome": "Felipe Gabriel Kuhn",
-  "cargo": "Engineer",
-  "empresa": "Shape Digital",
-  "evento_origem": "Brasil Oil & Gas Summit 2027",
-  "tema": "Digital twins / Descarbonização",
-  "data_evidencia": "2027-04-13",
-  "evidencia_url": "https://brasiloilandgassummit.com/"
- },
- {
-  "id": "esp-0008",
-  "nome": "Giuliano Iorio",
-  "cargo": "Head of Risk Management",
-  "empresa": "Petrobras",
-  "evento_origem": "Brasil Oil & Gas Summit 2027",
-  "tema": "Gestão de riscos / Compliance ANP",
-  "data_evidencia": "2027-04-13",
-  "evidencia_url": "https://brasiloilandgassummit.com/"
- },
- {
-  "id": "esp-0009",
-  "nome": "Adriana Carneiro",
-  "cargo": "Head of Operational Excellence",
-  "empresa": "Supergasbras",
-  "evento_origem": "Brasil Oil & Gas Summit 2027",
-  "tema": "Lean / Excelência operacional",
-  "data_evidencia": "2027-04-13",
-  "evidencia_url": "https://brasiloilandgassummit.com/"
- },
- {
-  "id": "esp-0010",
-  "nome": "Hamilton Port",
-  "cargo": "Business Development Director",
-  "empresa": "OSF Digital",
-  "evento_origem": "Brasil Oil & Gas Summit 2027",
-  "tema": "Cloud / Salesforce industrial",
-  "data_evidencia": "2027-04-13",
-  "evidencia_url": "https://brasiloilandgassummit.com/"
- },
- {
-  "id": "esp-0011",
-  "nome": "Carlos Vicente",
-  "cargo": "VP Marketing & Alliances",
-  "empresa": "OSF Digital",
-  "evento_origem": "Brasil Oil & Gas Summit 2027",
-  "tema": "Cloud / Salesforce industrial",
-  "data_evidencia": "2027-04-13",
-  "evidencia_url": "https://brasiloilandgassummit.com/"
- },
- {
-  "id": "esp-0012",
-  "nome": "Thiago Valejo",
-  "cargo": "Gerente de Projetos",
-  "empresa": "Firjan",
-  "evento_origem": "Brasil Oil & Gas Summit 2027",
-  "tema": "Supply chain / Transição energética",
-  "data_evidencia": "2027-04-13",
-  "evidencia_url": "https://brasiloilandgassummit.com/"
- },
- {
-  "id": "esp-0013",
-  "nome": "Rodrigo M. Gandra",
-  "cargo": "Analista de Portfólio Sênior",
-  "empresa": "Ecopetrol",
-  "evento_origem": "Brasil Oil & Gas Summit 2027",
-  "tema": "Engenharia de investimentos",
-  "data_evidencia": "2027-04-13",
-  "evidencia_url": "https://brasiloilandgassummit.com/"
- },
- {
-  "id": "esp-0014",
-  "nome": "Renan Silva",
-  "cargo": "Customer Success",
-  "empresa": "PARS",
-  "evento_origem": "Brasil Oil & Gas Summit 2027",
-  "tema": "Recomissionamento de poços",
-  "data_evidencia": "2027-04-13",
-  "evidencia_url": "https://brasiloilandgassummit.com/"
- },
- {
-  "id": "esp-0015",
-  "nome": "Carolina Bicalho",
-  "cargo": "Sales Executive",
-  "empresa": "PARS",
-  "evento_origem": "Brasil Oil & Gas Summit 2027",
-  "tema": "Recomissionamento de poços",
-  "data_evidencia": "2027-04-13",
-  "evidencia_url": "https://brasiloilandgassummit.com/"
- },
- {
-  "id": "esp-0016",
-  "nome": "Rivaldo Moreira",
-  "cargo": "Senior Director",
-  "empresa": "Alvarez & Marsal",
-  "evento_origem": "Brasil Oil & Gas Summit 2027",
-  "tema": "Transição energética",
-  "data_evidencia": "2027-04-13",
-  "evidencia_url": "https://brasiloilandgassummit.com/"
- },
- {
-  "id": "esp-0017",
-  "nome": "Sergio Araújo",
-  "cargo": "Presidente Executivo",
-  "empresa": "Abicom",
-  "evento_origem": "Brasil Oil & Gas Summit 2027",
-  "tema": "Combustíveis / Regulação",
-  "data_evidencia": "2027-04-13",
-  "evidencia_url": "https://brasiloilandgassummit.com/"
- },
- {
-  "id": "esp-0018",
   "nome": "Laerce de Paula Nunes",
   "cargo": "Eng. metalurgista, consultor e instrutor (ex-Petrobras)",
   "empresa": "IEC Engenharia",
@@ -181,7 +11,7 @@
   "papel": "Palestrante"
  },
  {
-  "id": "esp-0019",
+  "id": "esp-0002",
   "nome": "Laerce de Paula Nunes",
   "cargo": "Eng. metalurgista, consultor e instrutor (ex-Petrobras)",
   "empresa": "IEC Engenharia",
@@ -192,7 +22,7 @@
   "papel": "Palestrante"
  },
  {
-  "id": "esp-0020",
+  "id": "esp-0003",
   "nome": "Christian Canales",
   "evento_origem": "Minievento ABRACO — Sinergia da pintura anticorrosiva",
   "tema": "Pintura anticorrosiva",
@@ -201,7 +31,7 @@
   "papel": "Palestrante"
  },
  {
-  "id": "esp-0021",
+  "id": "esp-0004",
   "nome": "Laerce de Paula Nunes",
   "cargo": "Docente",
   "empresa": "UnIBP",
@@ -212,7 +42,7 @@
   "papel": "Docente"
  },
  {
-  "id": "esp-0022",
+  "id": "esp-0005",
   "nome": "Ildemar Nunes",
   "cargo": "Presidente do Conselho Deliberativo",
   "empresa": "ABRAMAN",
@@ -224,7 +54,7 @@
   "papel": "Abertura oficial"
  },
  {
-  "id": "esp-0023",
+  "id": "esp-0006",
   "nome": "André Passos Cordeiro",
   "cargo": "Presidente-executivo",
   "empresa": "ABIQUIM",
@@ -235,7 +65,7 @@
   "papel": "Palestrante"
  },
  {
-  "id": "esp-0024",
+  "id": "esp-0007",
   "nome": "Fernanda Thais Bencke",
   "cargo": "Chefe de Vendas EV-Charging",
   "empresa": "WEG",
@@ -246,7 +76,7 @@
   "papel": "Palestrante"
  },
  {
-  "id": "esp-0025",
+  "id": "esp-0008",
   "nome": "Antonio Carlos Barbosa Martins",
   "cargo": "Diretor Técnico",
   "empresa": "CIGRE-Brasil",
@@ -258,7 +88,7 @@
   "papel": "Direção"
  },
  {
-  "id": "esp-0026",
+  "id": "esp-0009",
   "nome": "André Luiz Mustafá",
   "cargo": "Diretor Financeiro",
   "empresa": "CIGRE-Brasil",
@@ -270,7 +100,7 @@
   "papel": "Direção"
  },
  {
-  "id": "esp-0027",
+  "id": "esp-0010",
   "nome": "Rodrigo Lira",
   "cargo": "Coordenador Geral do evento",
   "empresa": "CIGRE-Brasil",
@@ -282,7 +112,7 @@
   "papel": "Coordenador geral"
  },
  {
-  "id": "esp-0028",
+  "id": "esp-0011",
   "nome": "João Carlos Mello",
   "cargo": "Diretor-Presidente",
   "empresa": "CIGRE-Brasil",
@@ -294,7 +124,7 @@
   "papel": "Direção"
  },
  {
-  "id": "esp-0029",
+  "id": "esp-0012",
   "nome": "Rodrigo Sauaia",
   "cargo": "CEO",
   "empresa": "ABSOLAR",
@@ -305,7 +135,7 @@
   "papel": "Analista"
  },
  {
-  "id": "esp-0030",
+  "id": "esp-0013",
   "nome": "Thiago Stetner",
   "cargo": "Senior Manager, Manufacturing Engineering",
   "empresa": "Embraer",
@@ -316,7 +146,7 @@
   "papel": "Palestrante"
  },
  {
-  "id": "esp-0031",
+  "id": "esp-0014",
   "nome": "Marcos Fonseca Oliveira",
   "cargo": "Vice President & COO",
   "empresa": "Hyundai Motor Brasil",
@@ -327,7 +157,7 @@
   "papel": "Palestrante"
  },
  {
-  "id": "esp-0032",
+  "id": "esp-0015",
   "nome": "Armando Ceccato",
   "cargo": "Vice-Presidente de Engenharia e Qualidade",
   "empresa": "Tupy",
@@ -338,7 +168,7 @@
   "papel": "Palestrante"
  },
  {
-  "id": "esp-0033",
+  "id": "esp-0016",
   "nome": "Andreia Pinto",
   "cargo": "Diretora de Compras",
   "empresa": "Volvo do Brasil Veículos Ltda",
@@ -349,7 +179,7 @@
   "papel": "Palestrante"
  },
  {
-  "id": "esp-0034",
+  "id": "esp-0017",
   "nome": "Juliana Aere",
   "cargo": "Factory Manager Montenegro",
   "empresa": "John Deere",
@@ -360,7 +190,7 @@
   "papel": "Palestrante"
  },
  {
-  "id": "esp-0035",
+  "id": "esp-0018",
   "nome": "Robert Pavani",
   "cargo": "Americas Head of Operational Excellence & Quality",
   "empresa": "Astemo",
@@ -371,7 +201,7 @@
   "papel": "Palestrante"
  },
  {
-  "id": "esp-0036",
+  "id": "esp-0019",
   "nome": "Renato Kazuo Murakami",
   "cargo": "Senior Plant Manager",
   "empresa": "KION South America",
@@ -382,7 +212,7 @@
   "papel": "Palestrante"
  },
  {
-  "id": "esp-0037",
+  "id": "esp-0020",
   "nome": "Rafael Vagliatti",
   "cargo": "Gerente Técnico",
   "empresa": "Tramontina",
@@ -393,7 +223,7 @@
   "papel": "Palestrante"
  },
  {
-  "id": "esp-0038",
+  "id": "esp-0021",
   "nome": "Ricardo Urbano",
   "cargo": "Plant Executive Director (Gravataí)",
   "empresa": "General Motors South America",

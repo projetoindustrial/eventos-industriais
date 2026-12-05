@@ -1,7 +1,7 @@
 name: validar-dados
 on:
   push:
-    paths: ["fontes.json", "eventos.json", "scripts/**"]
+    paths: ["fontes.json", "eventos.json", "especialistas.json", "historico.json", "origens.json", "index.html", "scripts/**"]
   pull_request:
 jobs:
   validar:

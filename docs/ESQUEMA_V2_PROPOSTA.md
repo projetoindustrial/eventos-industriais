@@ -28,6 +28,6 @@ Princípio: só **acrescentar campos opcionais**. A página atual (`index.html`)
 - `index.html` não foi alterado: ele ignora os campos novos. Páginas de especialistas e histórico ficam como etapa futura.
 
 ## Páginas novas no site (03/12/2026)
-- Abas **Especialistas** (38 nomes, todos com evidência e data de vínculo) e **Histórico** (13 eventos encerrados, agrupados por ano; filtro de situação: realizado, cancelado, adiado).
+- Abas **Especialistas** (21 nomes, todos com evidência e data de vínculo) e **Histórico** (13 eventos encerrados, agrupados por ano; filtro de situação: realizado, cancelado, adiado).
 - Fora do ar por falta de data ou de URL de evidência (não entraram em especialistas.json): palestrantes do Congresso SST 2026 e do CBTox (sem data), palestrantes dos relatórios da ISA, ABENS e ABEEólica (só domínio, sem URL), e o JSON do Parte 4 (sem URL por pessoa).
 - Cancelados e adiados dos relatórios (20º Congresso da ABTB, junho/2024; Empower South America 2020) não entraram no histórico: o relatório dá só o mês ou o ano, e a rotina exige data completa. Cadastrar quando houver data.
