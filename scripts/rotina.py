@@ -318,7 +318,8 @@ def fechar_ingestao(tipo, a, rel, novos, base, destino):
     if novos:
         gravar(destino, base + novos)
         print(f"Gravado {destino.name}: +{len(novos)} registro(s).")
-    reg = RAIZ / "registros" / f"{dt.date.today().isoformat()}_ingestao_{tipo}.md"
+    reg = RAIZ / "registros_local" / f"{dt.date.today().isoformat()}_ingestao_{tipo}.md"
+    reg.parent.mkdir(exist_ok=True)
     linhas = [f"# Ingestão de {tipo} — {dt.datetime.now().isoformat(timespec='seconds')}",
               f"Arquivo de entrada: `{a.arquivo}`", "", "| Situação | Item | Detalhe |", "|---|---|---|"]
     linhas += [f"| {s} | {r.replace('|', '/')} | {m.replace('|', '/')} |" for s, r, m in rel]
