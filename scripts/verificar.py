@@ -6,7 +6,7 @@ Pensado para rodar no GitHub Actions (rede aberta). Só biblioteca padrão.
 Uso:
   python3 scripts/verificar.py [--aplicar] [--so-eventos] [--limite N] [--autoteste]
 
-  (sem --aplicar)  só imprime e grava o relatório em registros/
+  (sem --aplicar)  só imprime e grava o relatório em registros_local/ (fora do Git)
   --aplicar        grava status_url/link_status e ultima_checagem em fontes.json/eventos.json
   --autoteste      testa a detecção de datas com textos de exemplo (não usa rede)
 
@@ -175,11 +175,11 @@ def main():
     ruins = [r for r in res_f if r["status_url"] != "ok"]
     L += ["", f"## Fontes com problema ({len(ruins)})", "", "| Fonte | HTTP | Situação | URL |", "|---|---|---|---|"]
     L += [f"| {r['instituicao'][:50].replace('|','/')} | {r['http']} | {r['status_url']} | {r['url']} |" for r in ruins]
-    rel = RAIZ / "registros" / f"verificacao_{hoje}"
-    (RAIZ / "registros").mkdir(exist_ok=True)
+    rel = RAIZ / "registros_local" / f"verificacao_{hoje}"
+    (RAIZ / "registros_local").mkdir(exist_ok=True)
     rel.with_suffix(".md").write_text("\n".join(L) + "\n", encoding="utf-8")
     rel.with_suffix(".json").write_text(json.dumps({"data": hoje, "eventos": res_e, "fontes": res_f}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    print("\n".join(L[:6])); print(f"Relatório: registros/verificacao_{hoje}.md")
+    print("\n".join(L[:6])); print(f"Relatório: registros_local/verificacao_{hoje}.md")
     if a.aplicar:
         pe = {r["id"]: r for r in res_e}; pf = {r["id"]: r for r in res_f}
         for e in eventos:
