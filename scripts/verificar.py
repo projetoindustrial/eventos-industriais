@@ -45,7 +45,7 @@ def texto_visivel(h):
 
 def _nome_mes(m):
     pt, en = MESES[m - 1], MESES_EN[m - 1]
-    return [pt, pt[:3], en, en[:3]]
+    return list(dict.fromkeys([pt, pt[:3], en, en[:3]] + (["sept"] if m == 9 else [])))
 
 
 def acha_dia(t, d, m, a):
@@ -67,12 +67,22 @@ def acha_dia(t, d, m, a):
     return False
 
 
+def acha_intervalo(t, d1, d2, m):
+    """Dois dias do mesmo mês próximos entre si e perto do nome do mês, em qualquer ordem textual."""
+    for nm in _nome_mes(m):
+        if re.search(rf"\b0?{d1}\b.{{0,40}}?\b0?{d2}\b[^\d]{{0,14}}\b{nm}\b", t): return True
+        if re.search(rf"\b{nm}\b[^\d]{{0,14}}\b0?{d1}\b.{{0,40}}?\b0?{d2}\b", t): return True
+    return False
+
+
 def confere_datas(texto, inicio, fim):
     """Devolve (situacao, detalhe) comparando o texto da página com início/fim do evento."""
     t = sem_acento(texto)
     di = dt.datetime.fromisoformat(inicio[:19]); df = dt.datetime.fromisoformat((fim or inicio)[:19])
     ok_i = acha_dia(t, di.day, di.month, di.year)
     ok_f = acha_dia(t, df.day, df.month, df.year)
+    if not (ok_i and ok_f) and di.month == df.month and di.day != df.day and acha_intervalo(t, di.day, df.day, di.month):
+        ok_i = ok_f = True
     mesmo = (di.date() == df.date())
     ano = str(di.year) in t
     if (ok_i and ok_f) or (mesmo and ok_i):
@@ -98,7 +108,7 @@ def baixa(url, limite=1_500_000):
 def classe_status(cod):
     if isinstance(cod, int):
         if cod < 400: return "ok"
-        if cod in (401, 403, 429, 999, 503): return "bloqueio_robo"
+        if cod in (401, 403, 405, 429, 999, 503): return "bloqueio_robo"
         return "quebrada"
     return "quebrada"
 
@@ -137,6 +147,9 @@ def autoteste():
         ("13 a 15 de abril de 2027 Distrito Anhembi", "2027-04-13T13:00:00", "2027-04-15T21:00:00", "data_ok"),
         ("04 a 08 de maio de 2027", "2027-05-04T10:00:00", "2027-05-08T17:00:00", "data_ok"),
         ("21 de setembro de 2027 abertura", "2027-09-21T00:00:00", "2027-09-24T23:59:00", "data_parcial"),
+        ("MAY 18 | 19 | 20 | 21, 2027 Fortaleza", "2027-05-18T00:00:00", "2027-05-21T23:59:00", "data_ok"),
+        ("19 | 20 | 21 outubro 2027", "2027-10-19T10:00:00", "2027-10-21T20:00:00", "data_ok"),
+        ("20 - 24 Sept 2027 Belém", "2027-09-20T00:00:00", "2027-09-24T23:59:00", "data_ok"),
         ("Sem data divulgada ainda 2027", "2027-09-21T00:00:00", "2027-09-24T23:59:00", "data_nao_achada"),
         ("evento em 5 de outubro", "2027-10-26T00:00:00", "2027-10-28T23:59:00", "data_nao_achada"),
         ("2027-10-19 a 2027-10-21 São Paulo", "2027-10-19T10:00:00", "2027-10-21T20:00:00", "data_ok"),
@@ -183,7 +196,7 @@ def main():
     if a.aplicar:
         pe = {r["id"]: r for r in res_e}; pf = {r["id"]: r for r in res_f}
         for e in eventos:
-            if e["id"] in pe: e["link_status"] = pe[e["id"]]["link_status"]; e["ultima_checagem"] = hoje
+            if e["id"] in pe: e["link_status"] = pe[e["id"]]["link_status"]; e["data_status"] = pe[e["id"]]["resultado"]; e["ultima_checagem"] = hoje
         for f in fontes:
             if f["id"] in pf: f["status_url"] = pf[f["id"]]["status_url"]; f["ultima_checagem"] = hoje
         (RAIZ / "eventos.json").write_text(json.dumps(eventos, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

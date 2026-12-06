@@ -34,8 +34,9 @@ STATUS_URL = {"ok", "quebrada", "bloqueio_robo", "sem_url"}
 TIPOS_EVENTO = {"feira", "congresso", "seminario", "webinar", "curso", "treinamento", "simposio", "summit"}
 STATUS_EVENTO = {"futuro", "realizado", "cancelado", "adiado"}
 VERIFICACOES = {"pagina_oficial", "catalogo_terceiro", "relatorio"}
+DATA_STATUS = {"data_ok", "data_parcial", "data_nao_achada", "sem_texto", "link_quebrado", "bloqueio_robo"}
 OPC_FONTE = ["tipo", "dominios_alternativos", "escopo", "verificado_em", "evidencia", "status_url", "ultima_checagem"]
-OPC_EVENTO = ["tipo", "edicao", "organizador_id", "apoiadores", "preco", "carga_horaria", "certificado", "status", "evidencia", "verificacao", "link_status", "ultima_checagem"]
+OPC_EVENTO = ["tipo", "edicao", "organizador_id", "apoiadores", "preco", "carga_horaria", "certificado", "status", "evidencia", "verificacao", "link_status", "data_status", "ultima_checagem"]
 BASE_EVENTO = ["id", "fonte_id", "titulo", "inicio", "fim", "modo", "link", "selo", "vertical", "verificado_em", "cidade", "org"]
 LISTAS = {"dominios_alternativos", "apoiadores"}
 ESPEC, HIST, ORIG = RAIZ / "especialistas.json", RAIZ / "historico.json", RAIZ / "origens.json"
@@ -53,6 +54,7 @@ def erros_opcionais(x, fonte, prefixo):
     else:
         if x.get("tipo") and x["tipo"] not in TIPOS_EVENTO: er.append(f"{prefixo}: tipo inválido '{x['tipo']}'")
         if x.get("status") and x["status"] not in STATUS_EVENTO: er.append(f"{prefixo}: status inválido '{x['status']}'")
+        if x.get("data_status") and x["data_status"] not in DATA_STATUS: er.append(f"{prefixo}: data_status inválido '{x['data_status']}'")
         if x.get("link_status") and x["link_status"] not in STATUS_URL: er.append(f"{prefixo}: link_status inválido '{x['link_status']}'")
         if x.get("verificacao") and x["verificacao"] not in VERIFICACOES: er.append(f"{prefixo}: verificacao inválida '{x['verificacao']}' (use {sorted(VERIFICACOES)})")
     for k in LISTAS:
