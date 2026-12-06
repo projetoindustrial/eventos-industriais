@@ -1,0 +1,46 @@
+name: verificar-links
+on:
+  schedule:
+    - cron: "0 9 * * 1"   # toda segunda, 09:00 UTC
+  workflow_dispatch:
+    inputs:
+      so_eventos:
+        description: "Só eventos (mais rápido)"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: verificar-links
+  cancel-in-progress: false
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Autoteste da detecção de datas
+        run: python3 scripts/verificar.py --autoteste
+      - name: Verificar links e datas
+        run: python3 scripts/verificar.py --aplicar ${{ inputs.so_eventos && '--so-eventos' || '' }}
+      - name: Validar dados
+        run: python3 scripts/rotina.py validar
+      - name: Resumo no painel do Actions
+        run: cat "$(ls registros/verificacao_*.md | tail -1)" >> "$GITHUB_STEP_SUMMARY"
+      - name: Gravar resultado no repositório
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "sem mudanças"; exit 0; fi
+          git commit -m "chore: verificação de links e datas ($(date -u +%F))"
+          for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && break || sleep 5; done
+      - name: Disparar publicação do Pages
+        continue-on-error: true
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds"
+        env:
+          GH_TOKEN: ${{ github.token }}
