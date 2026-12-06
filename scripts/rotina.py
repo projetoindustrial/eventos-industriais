@@ -33,8 +33,9 @@ ESCOPOS = {"nacional", "regional", "internacional"}
 STATUS_URL = {"ok", "quebrada", "bloqueio_robo", "sem_url"}
 TIPOS_EVENTO = {"feira", "congresso", "seminario", "webinar", "curso", "treinamento", "simposio", "summit"}
 STATUS_EVENTO = {"futuro", "realizado", "cancelado", "adiado"}
+VERIFICACOES = {"pagina_oficial", "catalogo_terceiro", "relatorio"}
 OPC_FONTE = ["tipo", "dominios_alternativos", "escopo", "verificado_em", "evidencia", "status_url"]
-OPC_EVENTO = ["tipo", "edicao", "organizador_id", "apoiadores", "preco", "carga_horaria", "certificado", "status", "evidencia"]
+OPC_EVENTO = ["tipo", "edicao", "organizador_id", "apoiadores", "preco", "carga_horaria", "certificado", "status", "evidencia", "verificacao"]
 BASE_EVENTO = ["id", "fonte_id", "titulo", "inicio", "fim", "modo", "link", "selo", "vertical", "verificado_em", "cidade", "org"]
 LISTAS = {"dominios_alternativos", "apoiadores"}
 ESPEC, HIST, ORIG = RAIZ / "especialistas.json", RAIZ / "historico.json", RAIZ / "origens.json"
@@ -52,6 +53,7 @@ def erros_opcionais(x, fonte, prefixo):
     else:
         if x.get("tipo") and x["tipo"] not in TIPOS_EVENTO: er.append(f"{prefixo}: tipo inválido '{x['tipo']}'")
         if x.get("status") and x["status"] not in STATUS_EVENTO: er.append(f"{prefixo}: status inválido '{x['status']}'")
+        if x.get("verificacao") and x["verificacao"] not in VERIFICACOES: er.append(f"{prefixo}: verificacao inválida '{x['verificacao']}' (use {sorted(VERIFICACOES)})")
     for k in LISTAS:
         if k in x and not isinstance(x[k], list): er.append(f"{prefixo}: '{k}' deve ser lista")
     if x.get("verificado_em") and not DATA.match(x["verificado_em"]): er.append(f"{prefixo}: verificado_em deve ser AAAA-MM-DD")
@@ -285,6 +287,7 @@ def cmd_ingerir_eventos(a):
         rot = f"#{i} {c.get('titulo') or '(sem título)'}"
         for k in LISTAS:
             if isinstance(c.get(k), str): c[k] = [t.strip() for t in c[k].split(";") if t.strip()]
+        c.setdefault("verificacao", "relatorio")
         er = erros_evento(c, ids, prefixo="") + erros_opcionais(c, False, "")
         if er:
             rel.append(("REJEITADO", rot, "; ".join(x.lstrip(": ") for x in er)))
