@@ -29,8 +29,6 @@ jobs:
         run: python3 scripts/verificar.py --aplicar ${{ inputs.so_eventos && '--so-eventos' || '' }}
       - name: Validar dados
         run: python3 scripts/rotina.py validar
-      - name: Resumo no painel do Actions
-        run: cat "$(ls registros/verificacao_*.md | tail -1)" >> "$GITHUB_STEP_SUMMARY"
       - name: Gravar resultado no repositório
         run: |
           git config user.name "github-actions[bot]"
