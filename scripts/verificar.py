@@ -93,6 +93,16 @@ def confere_datas(texto, inicio, fim):
 
 
 def baixa(url, limite=1_500_000):
+    import time
+    r = _baixa1(url, limite)
+    if (isinstance(r[0], str) and r[0].startswith("erro:")) or (isinstance(r[0], int) and r[0] >= 500):
+        time.sleep(3); r2 = _baixa1(url, limite)
+        if not (isinstance(r2[0], str) or r2[0] >= 500): return r2
+        return r2 if isinstance(r2[0], int) else r
+    return r
+
+
+def _baixa1(url, limite=1_500_000):
     rq = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "text/html,application/xhtml+xml,*/*;q=0.8", "Accept-Language": "pt-BR,pt;q=0.9,en;q=0.5"})
     try:
         with urllib.request.urlopen(rq, timeout=25) as r:
@@ -116,7 +126,7 @@ def classe_status(cod):
 def checa_evento(e):
     cod, final, corpo, tipo = baixa(e["link"])
     st = classe_status(cod)
-    r = {"id": e["id"], "titulo": e["titulo"], "link": e["link"], "http": cod, "final": final, "link_status": st}
+    r = {"id": e["id"], "titulo": e["titulo"], "link": e["link"], "http": cod, "final": final, "link_status": st, "detalhe_http": str(cod)}
     if st != "ok":
         r["resultado"] = "bloqueio_robo" if st == "bloqueio_robo" else "link_quebrado"; r["detalhe"] = str(cod); return r
     if "pdf" in tipo:
@@ -134,7 +144,7 @@ def checa_evento(e):
 
 def checa_fonte(f):
     cod, final, _, _ = baixa(f["url"], limite=20_000)
-    return {"id": f["id"], "instituicao": f["instituicao"], "url": f["url"], "http": cod, "final": final, "status_url": classe_status(cod)}
+    return {"id": f["id"], "instituicao": f["instituicao"], "url": f["url"], "http": cod, "final": final, "status_url": classe_status(cod), "detalhe": str(cod)}
 
 
 def autoteste():
@@ -196,9 +206,9 @@ def main():
     if a.aplicar:
         pe = {r["id"]: r for r in res_e}; pf = {r["id"]: r for r in res_f}
         for e in eventos:
-            if e["id"] in pe: e["link_status"] = pe[e["id"]]["link_status"]; e["data_status"] = pe[e["id"]]["resultado"]; e["ultima_checagem"] = hoje
+            if e["id"] in pe: e["link_status"] = pe[e["id"]]["link_status"]; e["data_status"] = pe[e["id"]]["resultado"]; e["status_detalhe"] = pe[e["id"]]["detalhe_http"]; e["ultima_checagem"] = hoje
         for f in fontes:
-            if f["id"] in pf: f["status_url"] = pf[f["id"]]["status_url"]; f["ultima_checagem"] = hoje
+            if f["id"] in pf: f["status_url"] = pf[f["id"]]["status_url"]; f["status_detalhe"] = pf[f["id"]]["detalhe"]; f["ultima_checagem"] = hoje
         (RAIZ / "eventos.json").write_text(json.dumps(eventos, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
         (RAIZ / "fontes.json").write_text(json.dumps(fontes, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
         print("Gravado status em eventos.json e fontes.json.")
