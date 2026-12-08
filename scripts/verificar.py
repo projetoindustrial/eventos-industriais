@@ -116,6 +116,8 @@ def _baixa1(url, limite=1_500_000):
 
 
 def classe_status(cod):
+    if isinstance(cod, str) and any(k in cod for k in ("RemoteDisconnected", "ConnectionReset")):
+        return "bloqueio_robo"  # o servidor derrubou a conexão: típico de bloqueio a robôs
     if isinstance(cod, int):
         if cod < 400: return "ok"
         if cod in (401, 403, 405, 429, 999, 503): return "bloqueio_robo"
