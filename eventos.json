@@ -13,7 +13,7 @@
   "status": "futuro",
   "verificacao": "pagina_oficial",
   "link_status": "ok",
-  "ultima_checagem": "2026-12-08",
+  "ultima_checagem": "2026-12-09",
   "evidencia": "verificação automática de 06/12/2026 (GitHub Actions): início, fim e cidade encontrados na página do link",
   "data_status": "data_ok",
   "status_detalhe": "200"
@@ -32,7 +32,7 @@
   "status": "futuro",
   "verificacao": "pagina_oficial",
   "link_status": "ok",
-  "ultima_checagem": "2026-12-08",
+  "ultima_checagem": "2026-12-09",
   "evidencia": "verificação automática de 06/12/2026 (GitHub Actions): início, fim e cidade encontrados na página do link",
   "data_status": "data_ok",
   "status_detalhe": "200"
@@ -51,7 +51,7 @@
   "status": "futuro",
   "verificacao": "pagina_oficial",
   "link_status": "ok",
-  "ultima_checagem": "2026-12-08",
+  "ultima_checagem": "2026-12-09",
   "evidencia": "verificação automática de 06/12/2026 (GitHub Actions): início, fim e cidade encontrados na página do link",
   "data_status": "data_ok",
   "status_detalhe": "200"
@@ -70,7 +70,7 @@
   "status": "futuro",
   "verificacao": "pagina_oficial",
   "link_status": "ok",
-  "ultima_checagem": "2026-12-08",
+  "ultima_checagem": "2026-12-09",
   "evidencia": "verificação automática de 06/12/2026 (GitHub Actions): início, fim e cidade encontrados na página do link",
   "data_status": "data_ok",
   "status_detalhe": "200"
@@ -91,7 +91,7 @@
   "evidencia": "verificação automática de 06/12/2026 (GitHub Actions): início, fim e cidade encontrados na página do link",
   "verificacao": "pagina_oficial",
   "link_status": "ok",
-  "ultima_checagem": "2026-12-08",
+  "ultima_checagem": "2026-12-09",
   "data_status": "data_ok",
   "status_detalhe": "200"
  },
@@ -111,7 +111,7 @@
   "evidencia": "página oficial reaberta em 04/12/2026: 15–19/03/2027, seg–qui 11h–20h e sex 11h–19h, São Paulo Expo; página oferece compra de ingresso e ingresso com desconto (selo mantido em 'verificar')",
   "verificacao": "pagina_oficial",
   "link_status": "ok",
-  "ultima_checagem": "2026-12-08",
+  "ultima_checagem": "2026-12-09",
   "data_status": "data_ok",
   "status_detalhe": "200"
  },
@@ -131,7 +131,7 @@
   "evidencia": "página oficial reaberta em 04/12/2026: 13–15/04/2027, 13h–21h, Distrito Anhembi, São Paulo",
   "verificacao": "pagina_oficial",
   "link_status": "ok",
-  "ultima_checagem": "2026-12-08",
+  "ultima_checagem": "2026-12-09",
   "data_status": "data_ok",
   "status_detalhe": "200"
  },
@@ -151,7 +151,7 @@
   "evidencia": "página oficial reaberta em 01/12/2026: 04–08/05/2027, ter–sex 10h–19h e sáb 9h–17h, São Paulo Expo; inscrição gratuita anunciada",
   "verificacao": "pagina_oficial",
   "link_status": "ok",
-  "ultima_checagem": "2026-12-08",
+  "ultima_checagem": "2026-12-09",
   "data_status": "data_ok",
   "status_detalhe": "200"
  },
@@ -171,7 +171,7 @@
   "evidencia": "verificação automática de 06/12/2026 (GitHub Actions): início, fim e cidade encontrados na página do link",
   "verificacao": "pagina_oficial",
   "link_status": "ok",
-  "ultima_checagem": "2026-12-08",
+  "ultima_checagem": "2026-12-09",
   "data_status": "data_ok",
   "status_detalhe": "200"
  },
@@ -191,7 +191,7 @@
   "evidencia": "verificação automática de 2026-12-06 (GitHub Actions): início, fim e cidade encontrados na página do link",
   "verificacao": "pagina_oficial",
   "link_status": "ok",
-  "ultima_checagem": "2026-12-08",
+  "ultima_checagem": "2026-12-09",
   "data_status": "data_ok",
   "status_detalhe": "200"
  },
@@ -211,7 +211,7 @@
   "evidencia": "verificação automática de 06/12/2026 (GitHub Actions): início, fim e cidade encontrados na página do link",
   "verificacao": "pagina_oficial",
   "link_status": "ok",
-  "ultima_checagem": "2026-12-08",
+  "ultima_checagem": "2026-12-09",
   "data_status": "data_ok",
   "status_detalhe": "200"
  },
@@ -231,7 +231,7 @@
   "evidencia": "página oficial reaberta em 04/12/2026: 08–10/06/2027, 11h–19h, São Paulo Expo; credenciamento gratuito para profissionais",
   "verificacao": "pagina_oficial",
   "link_status": "ok",
-  "ultima_checagem": "2026-12-08",
+  "ultima_checagem": "2026-12-09",
   "data_status": "data_ok",
   "status_detalhe": "200"
  },
@@ -251,7 +251,7 @@
   "evidencia": "página oficial reaberta em 04/12/2026: 22–25/06/2027, São Paulo Expo; visitação ter–qui 13h–20h e sex 13h–18h",
   "verificacao": "pagina_oficial",
   "link_status": "ok",
-  "ultima_checagem": "2026-12-08",
+  "ultima_checagem": "2026-12-09",
   "data_status": "data_ok",
   "status_detalhe": "200"
  },
@@ -271,7 +271,7 @@
   "evidencia": "relatórios de 30/11/2026 e auditoria do repositório; página oficial a reabrir (org-0001, org-0002, org-0003, org-0004, org-0005)",
   "verificacao": "relatorio",
   "link_status": "ok",
-  "ultima_checagem": "2026-12-08",
+  "ultima_checagem": "2026-12-09",
   "data_status": "data_ok",
   "status_detalhe": "200"
  },
@@ -291,7 +291,7 @@
   "evidencia": "página oficial reaberta em 04/12/2026: feira + congresso, 24–26/08/2027, Expo Center Norte, São Paulo; horário não publicado na página",
   "verificacao": "pagina_oficial",
   "link_status": "ok",
-  "ultima_checagem": "2026-12-08",
+  "ultima_checagem": "2026-12-09",
   "data_status": "data_ok",
   "status_detalhe": "200"
  },
@@ -311,7 +311,7 @@
   "evidencia": "verificação automática de 06/12/2026 (GitHub Actions): início, fim e cidade encontrados na página do link",
   "verificacao": "pagina_oficial",
   "link_status": "ok",
-  "ultima_checagem": "2026-12-08",
+  "ultima_checagem": "2026-12-09",
   "data_status": "data_ok",
   "status_detalhe": "200"
  },
@@ -331,7 +331,7 @@
   "evidencia": "verificação automática de 06/12/2026 (GitHub Actions): início, fim e cidade encontrados na página do link",
   "verificacao": "pagina_oficial",
   "link_status": "ok",
-  "ultima_checagem": "2026-12-08",
+  "ultima_checagem": "2026-12-09",
   "data_status": "data_ok",
   "status_detalhe": "200"
  },
@@ -351,7 +351,7 @@
   "evidencia": "página oficial reaberta em 01/12/2026: 18ª edição, 19–21/10/2027, 10h–20h, São Paulo Expo",
   "verificacao": "pagina_oficial",
   "link_status": "ok",
-  "ultima_checagem": "2026-12-08",
+  "ultima_checagem": "2026-12-09",
   "data_status": "data_ok",
   "status_detalhe": "200"
  },
@@ -371,7 +371,7 @@
   "evidencia": "verificação automática de 06/12/2026 (GitHub Actions): início, fim e cidade encontrados na página do link",
   "verificacao": "pagina_oficial",
   "link_status": "ok",
-  "ultima_checagem": "2026-12-08",
+  "ultima_checagem": "2026-12-09",
   "data_status": "data_ok",
   "status_detalhe": "200"
  },
@@ -391,7 +391,7 @@
   "evidencia": "verificação automática de 06/12/2026 (GitHub Actions): início, fim e cidade encontrados na página do link",
   "verificacao": "pagina_oficial",
   "link_status": "ok",
-  "ultima_checagem": "2026-12-08",
+  "ultima_checagem": "2026-12-09",
   "data_status": "data_ok",
   "status_detalhe": "200"
  },
@@ -411,7 +411,7 @@
   "evidencia": "relatórios de 30/11/2026 e auditoria do repositório; página oficial a reabrir (org-0001, org-0002, org-0003, org-0004, org-0005)",
   "verificacao": "relatorio",
   "link_status": "ok",
-  "ultima_checagem": "2026-12-08",
+  "ultima_checagem": "2026-12-09",
   "data_status": "data_nao_achada",
   "status_detalhe": "200"
  },
@@ -431,7 +431,7 @@
   "evidencia": "verificação automática de 06/12/2026 (GitHub Actions): início, fim e cidade encontrados na página do link",
   "verificacao": "pagina_oficial",
   "link_status": "ok",
-  "ultima_checagem": "2026-12-08",
+  "ultima_checagem": "2026-12-09",
   "data_status": "data_ok",
   "status_detalhe": "200"
  },
@@ -451,7 +451,7 @@
   "evidencia": "verificação automática de 06/12/2026 (GitHub Actions): início, fim e cidade encontrados na página do link",
   "verificacao": "pagina_oficial",
   "link_status": "ok",
-  "ultima_checagem": "2026-12-08",
+  "ultima_checagem": "2026-12-09",
   "data_status": "data_ok",
   "status_detalhe": "200"
  },
@@ -471,7 +471,7 @@
   "evidencia": "verificação automática de 2026-12-06 (GitHub Actions): início, fim e cidade encontrados na página do link",
   "verificacao": "pagina_oficial",
   "link_status": "ok",
-  "ultima_checagem": "2026-12-08",
+  "ultima_checagem": "2026-12-09",
   "data_status": "data_ok",
   "status_detalhe": "200"
  },
@@ -491,7 +491,7 @@
   "evidencia": "verificação automática de 06/12/2026 (GitHub Actions): início, fim e cidade encontrados na página do link",
   "verificacao": "pagina_oficial",
   "link_status": "ok",
-  "ultima_checagem": "2026-12-08",
+  "ultima_checagem": "2026-12-09",
   "data_status": "data_ok",
   "status_detalhe": "200"
  },
@@ -511,7 +511,7 @@
   "evidencia": "relatórios de 30/11/2026 e auditoria do repositório; página oficial a reabrir (org-0001, org-0002, org-0003, org-0004, org-0005)",
   "verificacao": "relatorio",
   "link_status": "bloqueio_robo",
-  "ultima_checagem": "2026-12-08",
+  "ultima_checagem": "2026-12-09",
   "data_status": "bloqueio_robo",
   "status_detalhe": "405"
  },
@@ -531,7 +531,7 @@
   "evidencia": "verificação automática de 06/12/2026 (GitHub Actions): início, fim e cidade encontrados na página do link",
   "verificacao": "pagina_oficial",
   "link_status": "ok",
-  "ultima_checagem": "2026-12-08",
+  "ultima_checagem": "2026-12-09",
   "data_status": "data_ok",
   "status_detalhe": "200"
  },
@@ -551,7 +551,7 @@
   "evidencia": "verificação automática de 2026-12-06 (GitHub Actions): início, fim e cidade encontrados na página do link",
   "verificacao": "pagina_oficial",
   "link_status": "ok",
-  "ultima_checagem": "2026-12-08",
+  "ultima_checagem": "2026-12-09",
   "data_status": "data_ok",
   "status_detalhe": "200"
  },
@@ -571,7 +571,7 @@
   "evidencia": "verificação automática de 06/12/2026 (GitHub Actions): início, fim e cidade encontrados na página do link",
   "verificacao": "pagina_oficial",
   "link_status": "ok",
-  "ultima_checagem": "2026-12-08",
+  "ultima_checagem": "2026-12-09",
   "data_status": "data_ok",
   "status_detalhe": "200"
  }
