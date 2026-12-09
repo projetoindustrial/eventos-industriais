@@ -206,5 +206,21 @@
   "status": "realizado",
   "evidencia": "relatórios de 30/11/2026: evento já realizado",
   "verificacao": "relatorio"
+ },
+ {
+  "id": "evt-0032",
+  "fonte_id": "NOVO-239",
+  "titulo": "8º Congresso Mundial de Tribologia (WTC 2026)",
+  "inicio": "2026-09-20T00:00:00-03:00",
+  "fim": "2026-09-25T23:59:00-03:00",
+  "modo": "presencial",
+  "link": "https://www.wtc2026.org/",
+  "selo": "verificar",
+  "vertical": "Tribologia e Lubrificação",
+  "verificado_em": "2026-12-09",
+  "cidade": "Rio de Janeiro/RJ",
+  "verificacao": "catalogo_terceiro",
+  "evidencia": "datas e local (Windsor Barra, Rio) confirmados por várias fontes: International Tribology Council, MDPI, SF2M, STLE (relato de nov/2026) e KTmfk (mais de 1.000 participantes); site oficial wtc2026.org não aberto. Próximo WTC: Munique, 2030.",
+  "status": "realizado"
  }
 ]

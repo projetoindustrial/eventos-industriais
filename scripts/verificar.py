@@ -111,7 +111,9 @@ def _baixa1(url, limite=1_500_000):
             return r.status, r.geturl(), corpo.decode(cs, errors="replace"), r.headers.get_content_type()
     except urllib.error.HTTPError as e:
         return e.code, url, "", ""
-    except Exception as e:  # DNS, TLS, timeout
+    except urllib.error.URLError as e:  # DNS (gaierror), TLS (SSLError), timeout, recusa de conexão
+        return f"erro:URLError:{type(e.reason).__name__}", url, "", ""
+    except Exception as e:
         return f"erro:{type(e).__name__}", url, "", ""
 
 
