@@ -210,7 +210,10 @@ def main():
         for e in eventos:
             if e["id"] in pe: e["link_status"] = pe[e["id"]]["link_status"]; e["data_status"] = pe[e["id"]]["resultado"]; e["status_detalhe"] = pe[e["id"]]["detalhe_http"]; e["ultima_checagem"] = hoje
         for f in fontes:
-            if f["id"] in pf: f["status_url"] = pf[f["id"]]["status_url"]; f["status_detalhe"] = pf[f["id"]]["detalhe"]; f["ultima_checagem"] = hoje
+            if f["id"] in pf:
+                f["status_url"] = pf[f["id"]]["status_url"]
+                f["status_detalhe"] = pf[f["id"]]["detalhe"]
+                f["ultima_checagem"] = hoje
                 f["falhas_seguidas"] = (f.get("falhas_seguidas", 0) + 1) if f["status_url"] == "quebrada" else 0
         (RAIZ / "eventos.json").write_text(json.dumps(eventos, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
         (RAIZ / "fontes.json").write_text(json.dumps(fontes, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
