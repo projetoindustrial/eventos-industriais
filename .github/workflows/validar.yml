@@ -3,9 +3,12 @@ on:
   push:
     paths: ["fontes.json", "eventos.json", "especialistas.json", "historico.json", "origens.json", "index.html", "scripts/**"]
   pull_request:
+permissions:
+  contents: read
 jobs:
   validar:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7

@@ -1,2 +1,6 @@
 # registros de execução ficam fora do repositório público
 registros_local/
+
+# bytecode do Python gerado ao compilar os scripts
+__pycache__/
+*.pyc
