@@ -32,6 +32,12 @@ Nomes e links pertencem às instituições citadas. Confirme data, horário e va
 ## Atualização
 Veja `ROTINA.md`: ingestão de candidatos a fontes e eventos (`scripts/rotina.py`), validação e registro de cada rodada em `registros/`.
 
+## Licença
+
+- **Código** (páginas, scripts e estilos): licença MIT, ver [LICENSE](LICENSE).
+- **Organização, seleção e textos próprios** do projeto: Creative Commons Atribuição-CompartilhaIgual 4.0 Internacional (CC BY-SA 4.0), ver [LICENSE-CONTEUDO](LICENSE-CONTEUDO). Como citar: projetoindustrial, eventos-industriais, 2026, https://github.com/projetoindustrial/eventos-industriais
+- **Conteúdo de terceiros** (dados, marcas, imagens, fontes tipográficas): pertence aos respectivos titulares e segue as licenças de origem; confirme-a na fonte antes de reutilizar. As fontes tipográficas mantêm os arquivos de licença da pasta `fonts/`.
+
 <!-- relacionados:inicio -->
 ## Relacionados
 
