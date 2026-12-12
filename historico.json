@@ -222,5 +222,21 @@
   "verificacao": "catalogo_terceiro",
   "evidencia": "datas e local (Windsor Barra, Rio) confirmados por várias fontes: International Tribology Council, MDPI, SF2M, STLE (relato de nov/2026) e KTmfk (mais de 1.000 participantes); site oficial wtc2026.org não aberto. Próximo WTC: Munique, 2030.",
   "status": "realizado"
+ },
+ {
+  "id": "evt-0032",
+  "fonte_id": "IE-023",
+  "titulo": "Encontro de Negócios ABEEólica 2026 (11ª edição)",
+  "inicio": "2026-03-11T09:00:00-03:00",
+  "fim": "2026-03-11T18:00:00-03:00",
+  "modo": "presencial",
+  "link": "https://visitesaopaulo.com/evento/encontro-de-negocios-2026-abeeolica-2026/",
+  "selo": "verificar",
+  "vertical": "Energia e Eletricidade",
+  "verificado_em": "2026-12-10",
+  "cidade": "São Paulo/SP",
+  "verificacao": "catalogo_terceiro",
+  "evidencia": "11ª edição em 11/03/2026, das 9h às 18h, no espaço Unique (Av. Brigadeiro Luís Antônio, 4700), São Paulo; confirmada pelo calendário de eventos da cidade e por notícia do setor. Edições anteriores: 15/04/2025 (10ª). Não há edição de 2027 com data divulgada nas fontes abertas.",
+  "status": "realizado"
  }
 ]
