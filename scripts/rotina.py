@@ -14,7 +14,7 @@ Uso (na raiz do repositório):
 Sem --aplicar, tudo roda em modo simulação (nada é gravado).
 Só biblioteca padrão do Python 3.8+.
 """
-import argparse, csv, datetime as dt, json, re, sys, urllib.request, urllib.error
+import argparse, collections, csv, datetime as dt, json, re, sys, urllib.request, urllib.error
 from pathlib import Path
 from urllib.parse import urlsplit
 
@@ -165,6 +165,10 @@ def problemas_base():
         for k in e:
             if k not in BASE_EVENTO + OPC_EVENTO:
                 avisos.append(f"eventos.json {e.get('id')}: campo desconhecido '{k}'")
+    todos_ids = [e.get("id") for e in eventos] + [h.get("id") for h in (carregar(HIST) if HIST.exists() else [])]
+    for i, c in collections.Counter(todos_ids).items():
+        if i and c > 1:
+            erros.append(f"id de evento repetido entre eventos.json e historico.json: {i} ({c}x)")
     ids_ev = {e.get("id") for e in eventos}
     for arq, nome in ((ESPEC, "especialistas.json"), (HIST, "historico.json")):
         if arq.exists():
@@ -283,7 +287,7 @@ def cmd_ingerir_eventos(a):
     fontes, eventos = carregar(FONTES), carregar(EVENTOS)
     ids = {x["id"] for x in fontes}
     cand = ler_entrada(a.arquivo)
-    n = max((int(m.group(1)) for e in eventos if (m := re.search(r"(\d+)$", e["id"]))), default=0)
+    n = max((int(m.group(1)) for e in eventos + _lista(HIST) if (m := re.search(r"(\d+)$", e["id"]))), default=0)  # ids únicos também contra o histórico
     existentes = {(e["fonte_id"], chave_nome(e["titulo"]), e["inicio"][:10]) for e in eventos}
     novos, rel = [], []
     for i, c in enumerate(cand, 1):
