@@ -43,7 +43,7 @@ Veja `ROTINA.md`: ingestão de candidatos a fontes e eventos (`scripts/rotina.py
 ## Relacionados
 
 - [IndústriaEDU](https://projetoindustrial.github.io/industriaedu/): trilhas, perfis CNCT e empresas
-- [Catálogo de cursos gratuitos](https://projetoindustrial.github.io/catalogo-cursos-gratuitos/): 13 mil cursos em 62 trilhas
+- [Catálogo de cursos gratuitos](https://projetoindustrial.github.io/catalogo-cursos-gratuitos/): cursos gratuitos em 62 trilhas
 - [Portal Rede Federal](https://projetoindustrial.github.io/portal-rede-federal/): cursos e instituições da Rede Federal EPCT
 - [Painel de Vagas](https://projetoindustrial.github.io/vagas/): vagas e canais de candidatura do setor
 
