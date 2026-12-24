@@ -22,7 +22,7 @@ body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.5 "IBM Plex Sans"
 .w{max-width:760px;margin:0 auto;padding:16px}
 h1{font:600 1.7rem/1.15 "IBM Plex Sans Condensed","IBM Plex Sans",sans-serif;margin:8px 0 4px}
 .lead{color:var(--mu);margin:0 0 14px;max-width:60ch}
-nav{display:flex;gap:4px;border-bottom:1px solid var(--bd);margin-bottom:12px}
+nav{display:flex;flex-wrap:wrap;gap:4px;border-bottom:1px solid var(--bd);margin-bottom:12px}
 nav a{padding:10px 14px;color:var(--mu);text-decoration:none;border-bottom:3px solid transparent}
 nav a.on{color:var(--tx);border-color:var(--ac);font-weight:600}
 a:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
@@ -51,6 +51,8 @@ section p{max-width:62ch}
   <script src="/shell/v1/pi-shell.js" defer data-pi-mode="fab" data-pi-pos="br" data-pi-active="eventos-industriais"></script>
 </head>
 <body>
+<style>.pular{position:absolute;left:8px;top:-99px;z-index:100;background:#fff;color:#0b3d4f;padding:10px 14px;border:2px solid #0b3d4f;border-radius:6px}.pular:focus{top:8px}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #c77700;outline-offset:2px}</style>
+<a class="pular" href="#main" onclick="var m=document.getElementById('main');m.tabIndex=-1;m.focus();m.scrollIntoView();return false">Pular para o conteúdo</a>
 <div class="w">
 <h1>Eventos industriais</h1>
 <p class="lead">Palestras, webinars e treinamentos para quem trabalha ou estuda para a indústria. Cada item mostra se o acesso é gratuito. A agenda lista eventos com data publicados nas páginas das instituições; as fontes reúnem quem promove formação técnica. Tudo é atualizado por rodadas de coleta.</p>
